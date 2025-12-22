@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<presentation>
+  <metadata>
+    <title>Global Rail &amp; Metro Market: Deep Dive</title>
+    <report_type>market_analysis</report_type>
+    <total_slides>12</total_slides>
+    <color_scheme>professional_blue</color_scheme>
+    <audience>executive</audience>
+  </metadata>
+
+  <slide number="1" type="title" template="title_corporate_centered_v1">
+    <design>
+      <background_color>#2C3E50</background_color>
+      <accent_color>#3498DB</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title size="48" weight="bold" color="#FFFFFF" align="center">
+        Global Rail &amp; Metro Market
+      </title>
+      <subtitle size="24" color="#3498DB" align="center">
+        Metro Expansion, Light Rail &amp; Automation Trends
+      </subtitle>
+      <metadata_bar position="bottom">
+        <item>Rail Segment Analysis 2020-2030</item>
+        <item>December 2025</item>
+      </metadata_bar>
+    </content>
+  </slide>
+
+  <slide number="2" type="executive_summary" template="exec_summary_metric_hero_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#2C3E50</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title size="36" weight="bold" color="#2C3E50">Rail Market Overview</title>
+      <section position="left">
+        <metric_highlight>
+          <value size="72" weight="bold" color="#2C3E50">$123.8B</value>
+          <label size="20" color="#666666">Rail Segments Combined (2024)</label>
+          <context size="14" color="#999999">Metro: $87.3B | LRT: $24.8B | Commuter: $11.7B</context>
+        </metric_highlight>
+      </section>
+      <section position="right">
+        <bullet_points style="key_facts">
+          <point icon="chart">67.8% of total transit market</point>
+          <point icon="trend_up">Metro/Subway: 47.8% alone</point>
+          <point icon="target">CBTC/ATO becoming standard</point>
+          <point icon="globe">China + India driving expansion</point>
+        </bullet_points>
+      </section>
+    </content>
+  </slide>
+
+  <slide number="3" type="comparison" template="comparison_three_column_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#2C3E50</accent_color>
+      <layout>multi_column</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Rail Modal Segments (2024)</title>
+      <comparison_grid columns="3">
+        <item>
+          <header color="#2C3E50">Metro/Subway</header>
+          <metric><value size="48" color="#2C3E50">$87.3B</value><label>47.8%</label></metric>
+          <details>
+            <point>Largest segment</point>
+            <point>Urban mass transit</point>
+            <point>CBTC automation</point>
+          </details>
+        </item>
+        <item>
+          <header color="#3498DB">Light Rail/Tram</header>
+          <metric><value size="48" color="#3498DB">$24.8B</value><label>13.6%</label></metric>
+          <details>
+            <point>Urban extensions</point>
+            <point>Tramway revival</point>
+            <point>Lower capacity</point>
+          </details>
+        </item>
+        <item>
+          <header color="#27AE60">Commuter Rail</header>
+          <metric><value size="48" color="#27AE60">$11.7B</value><label>6.4%</label></metric>
+          <details>
+            <point>Suburban connectivity</point>
+            <point>EMU modernization</point>
+            <point>Electrification focus</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+  </slide>
+
+  <slide number="4" type="section_divider" template="section_divider_accent_v1">
+    <design>
+      <background_color>#2C3E50</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number size="120" color="#FFFFFF" opacity="0.3">01</section_number>
+      <title size="48" weight="bold" color="#FFFFFF" align="center">Metro/Subway Expansion</title>
+      <subtitle size="20" color="#3498DB" align="center">Global Buildout &amp; Major Projects</subtitle>
+    </content>
+  </slide>
+
+  <slide number="5" type="text_visual" template="text_visual_split_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#E74C3C</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold" color="#E74C3C">Asia-Pacific: Metro Expansion Engine</title>
+      <section position="left">
+        <subtitle size="20" weight="bold" color="#E74C3C">China</subtitle>
+        <bullet_points style="icon_bullets">
+          <point icon="target">14th Five-Year Plan: metro in all 3M+ cities</point>
+          <point icon="target">Tier-2/3 city expansion</point>
+          <point icon="target">~90% domestic OEM share (CRRC)</point>
+        </bullet_points>
+        <subtitle size="20" weight="bold" color="#E74C3C">India</subtitle>
+        <bullet_points style="icon_bullets">
+          <point icon="star">Delhi Metro Phase IV</point>
+          <point icon="star">Mumbai Metro expansion</point>
+          <point icon="star">Bengaluru suburban rail</point>
+        </bullet_points>
+      </section>
+      <section position="right">
+        <callout_box style="info" border_color="#E74C3C">
+          <icon>🌏</icon>
+          <title>APAC Leadership</title>
+          <text>Asia-Pacific accounts for ~55% of global metro investment. China alone operates 10,000+ km of metro lines with continued expansion in secondary cities.</text>
+        </callout_box>
+      </section>
+    </content>
+  </slide>
+
+  <slide number="6" type="table_data" template="table_clean_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#2C3E50</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Major Metro Projects (2023-2024)</title>
+      <data_table style="striped">
+        <columns>
+          <column>Project</column><column>Value</column><column>OEM</column><column>Details</column>
+        </columns>
+        <rows>
+          <row highlight="true"><cell>NYC MTA R211</cell><cell>$3B+</cell><cell>Kawasaki</cell><cell>1,075 metro cars</cell></row>
+          <row><cell>Grand Paris L18</cell><cell>€230M</cell><cell>Alstom</cell><cell>39 automated trains</cell></row>
+          <row><cell>London Piccadilly</cell><cell>£1.5B</cell><cell>Siemens</cell><cell>94 trains, 30-year maint</cell></row>
+          <row><cell>Stockholm Metro</cell><cell>SEK 12B+</cell><cell>EIB/TBD</cell><cell>Extension phases</cell></row>
+          <row><cell>Jakarta MRT Ph2</cell><cell>$2.5B</cell><cell>Consortium</cell><cell>World Bank/ADB</cell></row>
+        </rows>
+      </data_table>
+    </content>
+  </slide>
+
+  <slide number="7" type="key_insight" template="key_insight_split_metrics_v4">
+    <design>
+      <background_color>#E8F4FD</background_color>
+      <accent_color>#3498DB</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <icon size="96">🚇</icon>
+      <title size="40" weight="bold" color="#3498DB" align="center">CBTC/ATO: The New Standard</title>
+      <main_text size="22" color="#333333" align="center">
+        Communications-Based Train Control (CBTC) and Automatic Train Operation (ATO) becoming mandatory for new metro systems. Benefits include 30-40% headway reduction, energy optimization, and enhanced safety. $12.8B segment (2024) → $19.2B (2030).
+      </main_text>
+      <supporting_metrics>
+        <metric><label>Cost</label><value color="#3498DB">$3.6-9M/km</value></metric>
+        <metric><label>Capacity Gain</label><value color="#27AE60">30-40%</value></metric>
+        <metric><label>2030 Market</label><value color="#E74C3C">$19.2B</value></metric>
+      </supporting_metrics>
+    </content>
+  </slide>
+
+  <slide number="8" type="comparison" template="comparison_four_column_v3">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#2C3E50</accent_color>
+      <layout>multi_column</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Leading Rail OEMs</title>
+      <comparison_grid columns="4">
+        <item><header color="#2C3E50">Alstom</header><metric><value size="28" color="#2C3E50">€15.7B</value><label>FY24</label></metric><details><point>Bombardier integrated</point><point>Signaling strength</point></details></item>
+        <item><header color="#3498DB">Siemens</header><metric><value size="28" color="#3498DB">€10.5B</value><label>FY24</label></metric><details><point>CBTC leader</point><point>UK contracts</point></details></item>
+        <item><header color="#27AE60">Hitachi Rail</header><metric><value size="28" color="#27AE60">$8.2B</value><label>2024</label></metric><details><point>#1 signaling</point><point>Thales acquired</point></details></item>
+        <item><header color="#E74C3C">CRRC</header><metric><value size="28" color="#E74C3C">$38B</value><label>2024</label></metric><details><point>China domestic</point><point>NDAA restricted</point></details></item>
+      </comparison_grid>
+    </content>
+  </slide>
+
+  <slide number="9" type="text_visual" template="text_visual_split_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#27AE60</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold" color="#27AE60">Light Rail &amp; Commuter Rail</title>
+      <section position="left">
+        <subtitle size="20" weight="bold" color="#27AE60">Light Rail ($24.8B)</subtitle>
+        <bullet_points style="icon_bullets">
+          <point icon="star">SFMTA LRV: $1.4B (215 Siemens S200)</point>
+          <point icon="star">European tramway revival</point>
+          <point icon="star">Urban mobility integration</point>
+        </bullet_points>
+        <subtitle size="20" weight="bold" color="#27AE60">Commuter Rail ($11.7B)</subtitle>
+        <bullet_points style="icon_bullets">
+          <point icon="star">Caltrain Electrification (Stadler)</point>
+          <point icon="star">Munich S-Bahn (€2B Siemens)</point>
+          <point icon="star">EMU fleet modernization</point>
+        </bullet_points>
+      </section>
+      <section position="right">
+        <callout_box style="info" border_color="#27AE60">
+          <icon>🚃</icon>
+          <title>Electrification Wave</title>
+          <text>Commuter rail electrification projects (Caltrain, SEPTA, Metra) reducing diesel dependency and improving air quality in urban corridors.</text>
+        </callout_box>
+      </section>
+    </content>
+  </slide>
+
+  <slide number="10" type="data_visualization" template="data_viz_chart_hero_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#2C3E50</accent_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Rail Segment Forecast 2024-2030</title>
+      <visualization type="bar_chart">
+        <data_series>
+          <series name="2024" color="#2C3E50">
+            <point x="Metro/Subway" y="87.3"/>
+            <point x="Light Rail" y="24.8"/>
+            <point x="Commuter Rail" y="11.7"/>
+          </series>
+          <series name="2030F" color="#3498DB">
+            <point x="Metro/Subway" y="121.5"/>
+            <point x="Light Rail" y="34.9"/>
+            <point x="Commuter Rail" y="17.2"/>
+          </series>
+        </data_series>
+      </visualization>
+      <key_insight position="bottom_right" style="callout">
+        <text>Metro/Subway: 5.7% CAGR | LRT: 5.8% | Commuter: 6.6%</text>
+      </key_insight>
+    </content>
+  </slide>
+
+  <slide number="11" type="takeaways" template="takeaways_numbered_list_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#2C3E50</accent_color>
+      <layout>centered_list</layout>
+    </design>
+    <content>
+      <title size="36" weight="bold">Rail Market Takeaways</title>
+      <takeaway_list style="numbered_highlights">
+        <takeaway number="1"><heading color="#2C3E50">Metro Dominance</heading><text>47.8% of total market ($87.3B); APAC accounting for ~55% of global metro investment</text></takeaway>
+        <takeaway number="2"><heading color="#3498DB">CBTC/ATO Standard</heading><text>Automation becoming mandatory for new systems; $15-20B retrofit opportunity globally</text></takeaway>
+        <takeaway number="3"><heading color="#E74C3C">OEM Consolidation</heading><text>Top 4 OEMs control ~75% non-China market; Hitachi-Thales creates #1 signaling player</text></takeaway>
+        <takeaway number="4"><heading color="#27AE60">Commuter Electrification</heading><text>Major EMU procurement cycle (2024-2030); Stadler, Siemens, Alstom winning key contracts</text></takeaway>
+      </takeaway_list>
+    </content>
+  </slide>
+
+  <slide number="12" type="closing" template="closing_simple_v1">
+    <design>
+      <background_color>#2C3E50</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title size="64" weight="bold" color="#FFFFFF" align="center">Questions?</title>
+      <subtitle size="28" color="#3498DB" align="center">Thank you</subtitle>
+    </content>
+  </slide>
+
+</presentation>
+

@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<presentation>
+  <metadata>
+    <title>Italy Small Domestic Appliances Market Analysis</title>
+    <report_type>market_analysis</report_type>
+    <total_slides>10</total_slides>
+    <color_scheme>emerald_professional</color_scheme>
+    <audience>executive</audience>
+  </metadata>
+
+  <slide number="1" type="title" template="title_emerald_v7">
+    <design>
+      <background_color>#064E3B</background_color>
+      <accent_color>#6EE7B7</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title x="80" y="350" width="1760" height="150" size="50" weight="bold" color="#FFFFFF" align="center">
+        Italy SDA Market
+      </title>
+      <subtitle x="80" y="520" width="1760" height="80" size="22" color="#6EE7B7" align="center">
+        Small Domestic Appliances | 2020-2030
+      </subtitle>
+      <divider x="760" y="650" width="400" height="3" color="#6EE7B7"/>
+      <metrics_row x="380" y="740" width="1160" height="80" columns="3">
+        <metric value="€2.10B" label="2024" color="#FFFFFF"/>
+        <metric value="5.4%" label="CAGR" color="#6EE7B7"/>
+        <metric value="€2.69B" label="2030" color="#FFFFFF"/>
+      </metrics_row>
+    </content>
+  </slide>
+
+  <slide number="2" type="executive_summary" template="exec_summary_emerald_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#064E3B</accent_color>
+      <layout>metrics_grid</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="32" weight="bold" color="#064E3B">
+        Market Overview
+      </title>
+      <metrics_grid x="80" y="160" width="1760" height="260" columns="4">
+        <metric background="#064E3B" border_radius="10">
+          <value size="38" weight="bold" color="#6EE7B7">€2.10B</value>
+          <label size="11" color="#D1FAE5">2024 Value</label>
+        </metric>
+        <metric background="#047857" border_radius="10">
+          <value size="38" weight="bold" color="#FFFFFF">18.3M</value>
+          <label size="11" color="#D1FAE5">Units</label>
+        </metric>
+        <metric background="#059669" border_radius="10">
+          <value size="38" weight="bold" color="#FFFFFF">5.4%</value>
+          <label size="11" color="#D1FAE5">CAGR</label>
+        </metric>
+        <metric background="#10B981" border_radius="10">
+          <value size="38" weight="bold" color="#064E3B">€2.69B</value>
+          <label size="11" color="#064E3B">2030 Forecast</label>
+        </metric>
+      </metrics_grid>
+      <findings x="80" y="460" width="1760" height="460" background="#ECFDF5" border_left="4" border_color="#10B981">
+        <title size="18" weight="bold" color="#064E3B">Key Findings</title>
+        <bullet_points columns="2" color="#374151">
+          <point>Kitchen: 44% share (€924M)</point>
+          <point>Coffee machines: +4.6% growth</point>
+          <point>De'Longhi: Italian market leader</point>
+          <point>E-commerce: 13.2% (2024)</point>
+          <point>Replacement peak: 2026-2028</point>
+          <point>Smart appliances: 15-30% premium</point>
+        </bullet_points>
+      </findings>
+    </content>
+  </slide>
+
+  <slide number="3" type="data_visualization" template="market_chart_emerald_v1">
+    <design>
+      <background_color>#ECFDF5</background_color>
+      <accent_color>#064E3B</accent_color>
+      <layout>chart_centered</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="32" weight="bold" color="#064E3B">
+        Market Evolution (€M)
+      </title>
+      <visualization type="bar_chart" x="150" y="180" width="1620" height="550">
+        <bars>
+          <bar year="2020" value="1750" color="#064E3B"/>
+          <bar year="2021" value="1950" color="#047857"/>
+          <bar year="2022" value="2020" color="#059669"/>
+          <bar year="2023" value="2030" color="#10B981"/>
+          <bar year="2024" value="2100" color="#34D399"/>
+          <bar year="2025e" value="2060" color="#6EE7B7"/>
+        </bars>
+      </visualization>
+      <summary x="150" y="770" width="1620" height="130" background="#064E3B" border_radius="8">
+        <text size="15" color="#6EE7B7" align="center">Pandemic boom → Normalization → 2025 ASP correction (-1.9%)</text>
+      </summary>
+    </content>
+  </slide>
+
+  <slide number="4" type="comparison" template="category_emerald_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#064E3B</accent_color>
+      <layout>three_column</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="32" weight="bold" color="#064E3B">
+        Category Breakdown
+      </title>
+      <categories x="80" y="170" width="1760" height="750" columns="3">
+        <category background="#064E3B" border_radius="14">
+          <share size="52" weight="bold" color="#6EE7B7">44%</share>
+          <name size="18" weight="bold" color="#FFFFFF">Kitchen</name>
+          <value size="16" color="#A7F3D0">€924M</value>
+        </category>
+        <category background="#047857" border_radius="14">
+          <share size="52" weight="bold" color="#FFFFFF">31%</share>
+          <name size="18" weight="bold" color="#FFFFFF">Home Care</name>
+          <value size="16" color="#A7F3D0">€651M</value>
+        </category>
+        <category background="#10B981" border_radius="14">
+          <share size="52" weight="bold" color="#FFFFFF">25%</share>
+          <name size="18" weight="bold" color="#FFFFFF">Personal Care</name>
+          <value size="16" color="#D1FAE5">€525M</value>
+        </category>
+      </categories>
+    </content>
+  </slide>
+
+  <slide number="5" type="table_data" template="competitive_emerald_v1">
+    <design>
+      <background_color>#ECFDF5</background_color>
+      <accent_color>#064E3B</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="32" weight="bold" color="#064E3B">
+        Competitive Landscape
+      </title>
+      <data_table x="80" y="180" width="1760" height="620" style="emerald">
+        <header background="#064E3B" color="#6EE7B7">
+          <column width="24%">Company</column>
+          <column width="20%">Revenue</column>
+          <column width="24%">Focus</column>
+          <column width="32%">Brands</column>
+        </header>
+        <rows alternate="#FFFFFF,#ECFDF5">
+          <row highlight="true">
+            <cell weight="bold">De'Longhi</cell>
+            <cell>€3.50B</cell>
+            <cell weight="bold" color="#16A34A">Kitchen</cell>
+            <cell>De'Longhi, Kenwood</cell>
+          </row>
+          <row>
+            <cell weight="bold">Groupe SEB</cell>
+            <cell>€8.3B</cell>
+            <cell>Home Care</cell>
+            <cell>Rowenta, Tefal</cell>
+          </row>
+          <row>
+            <cell weight="bold">Versuni</cell>
+            <cell>€2.9B</cell>
+            <cell>Personal Care</cell>
+            <cell>Philips</cell>
+          </row>
+          <row>
+            <cell weight="bold">Dyson</cell>
+            <cell>£6.6B</cell>
+            <cell>Premium</cell>
+            <cell>Vacuums</cell>
+          </row>
+        </rows>
+      </data_table>
+    </content>
+  </slide>
+
+  <slide number="6" type="data_visualization" template="forecast_emerald_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#064E3B</accent_color>
+      <layout>chart_with_cards</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="32" weight="bold" color="#064E3B">
+        2025-2030 Forecast
+      </title>
+      <visualization type="area_chart" x="100" y="180" width="1180" height="450">
+        <data_series name="Base" color="#064E3B" fill="#A7F3D080">
+          <point x="2025" y="2060"/>
+          <point x="2026" y="2165"/>
+          <point x="2027" y="2280"/>
+          <point x="2028" y="2405"/>
+          <point x="2029" y="2540"/>
+          <point x="2030" y="2685"/>
+        </data_series>
+      </visualization>
+      <forecast_cards x="1320" y="180" width="520" height="450">
+        <card background="#D1FAE5" border_radius="8">
+          <label size="13" color="#166534">Base 2030</label>
+          <value size="26" weight="bold" color="#16A34A">€2.69B</value>
+          <cagr size="11" color="#14532D">5.4% CAGR</cagr>
+        </card>
+        <card background="#064E3B" border_radius="8">
+          <label size="13" color="#6EE7B7">Conservative</label>
+          <value size="26" weight="bold" color="#FFFFFF">€2.34B</value>
+          <cagr size="11" color="#A7F3D0">2.6% CAGR</cagr>
+        </card>
+        <card background="#047857" border_radius="8">
+          <label size="13" color="#A7F3D0">Optimistic</label>
+          <value size="26" weight="bold" color="#FFFFFF">€3.03B</value>
+          <cagr size="11" color="#D1FAE5">8.1% CAGR</cagr>
+        </card>
+      </forecast_cards>
+    </content>
+  </slide>
+
+  <slide number="7" type="takeaways" template="takeaways_emerald_v1">
+    <design>
+      <background_color>#ECFDF5</background_color>
+      <accent_color>#064E3B</accent_color>
+      <layout>numbered_cards</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="32" weight="bold" color="#064E3B">
+        Key Takeaways
+      </title>
+      <takeaway_cards x="80" y="170" width="1760" height="750" columns="2">
+        <card background="#064E3B" border_radius="12">
+          <number size="46" weight="bold" color="#6EE7B7">01</number>
+          <title size="16" weight="bold" color="#FFFFFF">€2.10B Market</title>
+          <text size="12" color="#A7F3D0">5.4% CAGR to €2.69B by 2030</text>
+        </card>
+        <card background="#047857" border_radius="12">
+          <number size="46" weight="bold" color="#FFFFFF">02</number>
+          <title size="16" weight="bold" color="#FFFFFF">Kitchen Leadership</title>
+          <text size="12" color="#A7F3D0">44% share; coffee culture anchor</text>
+        </card>
+        <card background="#059669" border_radius="12">
+          <number size="46" weight="bold" color="#FFFFFF">03</number>
+          <title size="16" weight="bold" color="#FFFFFF">Replacement Window</title>
+          <text size="12" color="#D1FAE5">2026-28 pandemic unit refresh</text>
+        </card>
+        <card background="#10B981" border_radius="12">
+          <number size="46" weight="bold" color="#064E3B">04</number>
+          <title size="16" weight="bold" color="#064E3B">Premiumization</title>
+          <text size="12" color="#047857">Smart &amp; efficient driving value</text>
+        </card>
+      </takeaway_cards>
+    </content>
+  </slide>
+
+  <slide number="8" type="closing" template="closing_emerald_v1">
+    <design>
+      <background_color>#064E3B</background_color>
+      <accent_color>#6EE7B7</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <divider x="760" y="350" width="400" height="3" color="#6EE7B7"/>
+      <title x="80" y="400" width="1760" height="120" size="56" weight="bold" color="#FFFFFF" align="center">
+        Questions?
+      </title>
+      <subtitle x="80" y="560" width="1760" height="80" size="18" color="#A7F3D0" align="center">
+        Italy SDA Market Analysis
+      </subtitle>
+      <closing_stat x="560" y="700" width="800" height="80" background="#FFFFFF15" border_radius="10">
+        <text size="18" weight="bold" color="#6EE7B7" align="center">€2.10B → €2.69B | 5.4% CAGR</text>
+      </closing_stat>
+    </content>
+  </slide>
+
+</presentation>
+

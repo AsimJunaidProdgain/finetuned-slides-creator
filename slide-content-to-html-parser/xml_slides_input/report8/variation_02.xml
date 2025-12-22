@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<presentation>
+  <metadata>
+    <title>Global Transit Market: Regional Deep Dive</title>
+    <report_type>market_analysis</report_type>
+    <total_slides>12</total_slides>
+    <color_scheme>vibrant_multi</color_scheme>
+    <audience>executive</audience>
+  </metadata>
+
+  <slide number="1" type="title" template="title_gradient_background_v4">
+    <design>
+      <background_color>#1A5276</background_color>
+      <accent_color>#F39C12</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title size="48" weight="bold" color="#FFFFFF" align="center">
+        Global Transit Market: Regional Analysis
+      </title>
+      <subtitle size="24" color="#F39C12" align="center">
+        Asia-Pacific, Europe, North America, Emerging Markets
+      </subtitle>
+      <metadata_bar position="bottom">
+        <item>Regional Deep Dive 2020-2030</item>
+        <item>December 2025</item>
+      </metadata_bar>
+    </content>
+  </slide>
+
+  <slide number="2" type="executive_summary" template="exec_summary_three_metrics_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1A5276</accent_color>
+      <layout>split_horizontal</layout>
+    </design>
+    <content>
+      <title size="36" weight="bold" color="#1A5276">Regional Market Snapshot</title>
+      <metrics_row>
+        <metric><value size="64" color="#E74C3C">$89.4B</value><label>Asia-Pacific (49%)</label></metric>
+        <metric><value size="64" color="#3498DB">$42.6B</value><label>Europe (23%)</label></metric>
+        <metric><value size="64" color="#27AE60">$34.5B</value><label>North America (19%)</label></metric>
+      </metrics_row>
+      <callout_box style="info" border_color="#1A5276">
+        <icon>🌍</icon>
+        <title>Regional Dynamics</title>
+        <text>Asia-Pacific leads on metro expansion; Europe on modernization and green mobility; North America on IIJA funding boost.</text>
+      </callout_box>
+    </content>
+  </slide>
+
+  <slide number="3" type="section_divider" template="section_divider_accent_v1">
+    <design>
+      <background_color>#E74C3C</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number size="120" color="#FFFFFF" opacity="0.3">01</section_number>
+      <title size="48" weight="bold" color="#FFFFFF" align="center">Asia-Pacific</title>
+      <subtitle size="20" color="#FFFFFF" opacity="0.8" align="center">$89.4B | 49% of Global Market | Growth Engine</subtitle>
+    </content>
+  </slide>
+
+  <slide number="4" type="text_visual" template="text_visual_split_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#E74C3C</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold" color="#E74C3C">Asia-Pacific: The Growth Engine</title>
+      <section position="left">
+        <subtitle size="20" weight="bold" color="#E74C3C">Key Drivers</subtitle>
+        <bullet_points style="icon_bullets">
+          <point icon="users">2.35B urban population (52.4% urbanization)</point>
+          <point icon="target">China 14th Five-Year Plan: metro in all 3M+ cities</point>
+          <point icon="trend_up">India: Delhi Metro Phase IV, Bengaluru Rail</point>
+          <point icon="chart">Indonesia: BBMA BRT ($364M World Bank)</point>
+        </bullet_points>
+        <subtitle size="20" weight="bold" color="#E74C3C">Bus Electrification</subtitle>
+        <bullet_points style="icon_bullets">
+          <point icon="star">BYD "champion" in NE bus exports 2024</point>
+          <point icon="star">India FAME-II: 5,135 e-buses delivered</point>
+        </bullet_points>
+      </section>
+      <section position="right">
+        <callout_box style="success" border_color="#27AE60">
+          <icon>📈</icon>
+          <title>2030 Forecast</title>
+          <text>$131.2B market (CAGR 6.6%), maintaining 51% global share. India metro expansion, SE Asia urbanization, China Tier-2/3 metro buildout.</text>
+        </callout_box>
+      </section>
+    </content>
+  </slide>
+
+  <slide number="5" type="section_divider" template="section_divider_accent_v1">
+    <design>
+      <background_color>#3498DB</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number size="120" color="#FFFFFF" opacity="0.3">02</section_number>
+      <title size="48" weight="bold" color="#FFFFFF" align="center">Europe</title>
+      <subtitle size="20" color="#FFFFFF" opacity="0.8" align="center">$42.6B | 23% of Global Market | Modernization Hub</subtitle>
+    </content>
+  </slide>
+
+  <slide number="6" type="text_visual" template="text_visual_split_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#3498DB</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold" color="#3498DB">Europe: Modernization &amp; Decarbonization</title>
+      <section position="left">
+        <subtitle size="20" weight="bold" color="#3498DB">Major Projects</subtitle>
+        <bullet_points style="icon_bullets">
+          <point icon="star">Stockholm Metro: SEK 12B+ EIB commitment</point>
+          <point icon="star">Grand Paris Express Line 18: €230M Alstom</point>
+          <point icon="star">London Piccadilly: £1.5B Siemens trains</point>
+        </bullet_points>
+        <subtitle size="20" weight="bold" color="#3498DB">Bus Electrification</subtitle>
+        <bullet_points style="icon_bullets">
+          <point icon="target">UK ZEBRA: £293M, 1,396 ZEBs</point>
+          <point icon="target">EU CEF Transport: €6.2B (2022), €7.1B (2023)</point>
+        </bullet_points>
+      </section>
+      <section position="right">
+        <callout_box style="info" border_color="#3498DB">
+          <icon>🌱</icon>
+          <title>EU Green Deal Driver</title>
+          <text>Fit for 55 mandates emission reductions driving modal shift to public transit and fleet electrification across member states.</text>
+        </callout_box>
+      </section>
+    </content>
+  </slide>
+
+  <slide number="7" type="section_divider" template="section_divider_accent_v1">
+    <design>
+      <background_color>#27AE60</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number size="120" color="#FFFFFF" opacity="0.3">03</section_number>
+      <title size="48" weight="bold" color="#FFFFFF" align="center">North America</title>
+      <subtitle size="20" color="#FFFFFF" opacity="0.8" align="center">$34.5B | 19% of Global Market | IIJA Boost</subtitle>
+    </content>
+  </slide>
+
+  <slide number="8" type="text_visual" template="text_visual_split_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#27AE60</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold" color="#27AE60">North America: Infrastructure Bill Boost</title>
+      <section position="left">
+        <subtitle size="20" weight="bold" color="#27AE60">US IIJA Funding</subtitle>
+        <bullet_points style="icon_bullets">
+          <point icon="money">$108B for public transit (FY2022-2026)</point>
+          <point icon="target">CIG: $3.0B/year + $1.6B advance</point>
+          <point icon="target">Low-No &amp; Bus: ~$1.7B FY2023</point>
+        </bullet_points>
+        <subtitle size="20" weight="bold" color="#27AE60">Major Projects</subtitle>
+        <bullet_points style="icon_bullets">
+          <point icon="star">NYC MTA R211: 1,075 cars ($3B+)</point>
+          <point icon="star">MTA OMNY: $598.9M fare system</point>
+          <point icon="star">Caltrain Electrification: Stadler EMUs</point>
+        </bullet_points>
+      </section>
+      <section position="right">
+        <callout_box style="warning" border_color="#F39C12">
+          <icon>🇨🇦</icon>
+          <title>Canada CPTF</title>
+          <text>$3B/year permanent public transit fund starting FY2026-27. Major city LRT extensions in Edmonton, Calgary, Ottawa.</text>
+        </callout_box>
+      </section>
+    </content>
+  </slide>
+
+  <slide number="9" type="comparison" template="comparison_two_column_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#F39C12</accent_color>
+      <layout>multi_column</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Emerging Markets: LATAM &amp; MEA</title>
+      <comparison_grid columns="2">
+        <item>
+          <header color="#F39C12">Latin America ($10.2B)</header>
+          <metric><value size="36" color="#F39C12">5.6%</value><label>Global Share</label></metric>
+          <details>
+            <point>São Paulo BRT: $121M World Bank</point>
+            <point>Metro Line 4: $893.6M extension</point>
+            <point>Bogotá Metro: IDB $70M first tranche</point>
+            <point>High transit ridership in mega-cities</point>
+          </details>
+        </item>
+        <item>
+          <header color="#9B59B6">MEA ($5.8B)</header>
+          <metric><value size="36" color="#9B59B6">3.2%</value><label>Global Share</label></metric>
+          <details>
+            <point>Abidjan BRT: IDA $300M</point>
+            <point>Benin e-mobility: $200M World Bank</point>
+            <point>Gulf States metro expansion</point>
+            <point>Highest CAGR forecast (8.2%)</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+  </slide>
+
+  <slide number="10" type="data_visualization" template="data_viz_chart_hero_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1A5276</accent_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Regional Forecast 2024-2030</title>
+      <visualization type="bar_chart">
+        <data_series>
+          <series name="2024" color="#1A5276">
+            <point x="Asia-Pacific" y="89.4"/>
+            <point x="Europe" y="42.6"/>
+            <point x="North America" y="34.5"/>
+            <point x="LATAM" y="10.2"/>
+            <point x="MEA" y="5.8"/>
+          </series>
+          <series name="2030" color="#27AE60">
+            <point x="Asia-Pacific" y="131.2"/>
+            <point x="Europe" y="57.9"/>
+            <point x="North America" y="45.8"/>
+            <point x="LATAM" y="13.6"/>
+            <point x="MEA" y="9.3"/>
+          </series>
+        </data_series>
+      </visualization>
+    </content>
+  </slide>
+
+  <slide number="11" type="takeaways" template="takeaways_numbered_list_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1A5276</accent_color>
+      <layout>centered_list</layout>
+    </design>
+    <content>
+      <title size="36" weight="bold">Regional Strategy Implications</title>
+      <takeaway_list style="numbered_highlights">
+        <takeaway number="1"><heading color="#E74C3C">APAC: Metro Expansion</heading><text>Focus on India, Southeast Asia new builds and China automation upgrades</text></takeaway>
+        <takeaway number="2"><heading color="#3498DB">Europe: Modernization</heading><text>CBTC retrofits, cross-border rail, fleet replacement cycle (2025-2030)</text></takeaway>
+        <takeaway number="3"><heading color="#27AE60">North America: IIJA Window</heading><text>CIG-funded New Starts, state-driven ZEB mandates through 2026</text></takeaway>
+        <takeaway number="4"><heading color="#9B59B6">MEA: Highest Growth</heading><text>8.2% CAGR—Gulf metro, African mobility programs, MDB-dependent</text></takeaway>
+      </takeaway_list>
+    </content>
+  </slide>
+
+  <slide number="12" type="closing" template="closing_simple_v1">
+    <design>
+      <background_color>#1A5276</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title size="64" weight="bold" color="#FFFFFF" align="center">Questions?</title>
+      <subtitle size="28" color="#F39C12" align="center">Thank you</subtitle>
+    </content>
+  </slide>
+
+</presentation>
+

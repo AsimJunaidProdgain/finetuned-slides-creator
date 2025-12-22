@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<presentation>
+  <metadata>
+    <title>Europe Bakery Market Analysis: EU27 + UK (2019-2029)</title>
+    <report_type>market_analysis</report_type>
+    <total_slides>11</total_slides>
+    <color_scheme>rose_modern</color_scheme>
+    <audience>executive</audience>
+    <slide_dimensions>
+      <width>1920</width>
+      <height>1080</height>
+      <aspect_ratio>16:9</aspect_ratio>
+    </slide_dimensions>
+  </metadata>
+
+  <!-- Slide 1: Title -->
+  <slide number="1" type="title" template="title_minimal_centered_v2">
+    <design>
+      <background_color>#881337</background_color>
+      <accent_color>#FDF2F8</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title x="80" y="380" width="1760" height="150" size="52" weight="bold" color="#FDF2F8" align="center">
+        European Bakery Market
+      </title>
+      <subtitle x="80" y="550" width="1760" height="80" size="24" weight="normal" color="#FECDD3" align="center">
+        Strategic Analysis | EU27 + UK | 2019-2029
+      </subtitle>
+      <metadata_bar x="80" y="880" width="1760" height="60">
+        <item color="#FDF2F8">€183.7B Market (2024)</item>
+        <item color="#FDF2F8">December 2025</item>
+      </metadata_bar>
+    </content>
+  </slide>
+
+  <!-- Slide 2: Executive Summary -->
+  <slide number="2" type="executive_summary" template="exec_summary_single_focus_v6">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#881337</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title x="80" y="80" width="1760" height="70" size="36" weight="bold" color="#881337">
+        Executive Summary
+      </title>
+      <hero_metric x="80" y="170" width="1760" height="280" align="center">
+        <value size="120" weight="bold" color="#881337">€183.7B</value>
+        <label size="22" color="#9F1239">2024 European Bakery Market</label>
+        <context size="14" color="#6B7280">Growing to €213B by 2029 (CAGR 3.0%)</context>
+      </hero_metric>
+      <bullet_points x="150" y="480" width="1620" height="400">
+        <point icon="globe" color="#881337">76% concentrated in 5 markets: Germany, France, UK, Italy, Spain</point>
+        <point icon="chart" color="#9F1239">Bread largest category (43-47%), cakes &amp; pastries second (25-28%)</point>
+        <point icon="alert" color="#BE123C">Private label at 39% — brands under margin pressure</point>
+        <point icon="insight" color="#E11D48">Real volume flat (0.2% CAGR) — premiumization drives value</point>
+      </bullet_points>
+    </content>
+    <footer x="80" y="980" width="1760" height="60">
+      <source size="11" color="#9CA3AF">Source: Eurostat, AIBI, National Statistics</source>
+    </footer>
+  </slide>
+
+  <!-- Slide 3: Geographic Split -->
+  <slide number="3" type="data_visualization" template="data_viz_chart_hero_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#881337</accent_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="32" weight="bold" color="#881337">
+        Geographic Distribution (2024)
+      </title>
+      <visualization x="80" y="140" width="1760" height="720" type="bar_chart">
+        <chart_config>
+          <chart_type>bar</chart_type>
+          <orientation>horizontal</orientation>
+          <colors>
+            <color1>#881337</color1>
+            <color2>#9F1239</color2>
+            <color3>#BE123C</color3>
+            <color4>#E11D48</color4>
+            <color5>#FB7185</color5>
+            <color6>#FECDD3</color6>
+          </colors>
+        </chart_config>
+        <data_series>
+          <series name="Market Value">
+            <point x="Germany" y="40" label="€38-42B | 21-23%"/>
+            <point x="France" y="34" label="€32-36B | 17-20%"/>
+            <point x="UK" y="24.5" label="€23-26B | 13-14%"/>
+            <point x="Italy" y="23.5" label="€22-25B | 12-14%"/>
+            <point x="Spain" y="17.5" label="€16-19B | 9-10%"/>
+            <point x="Other EU22" y="44.2" label="€30-37B | 16-20%"/>
+          </series>
+        </data_series>
+      </visualization>
+    </content>
+    <footer x="80" y="980" width="1760" height="60">
+      <source size="11" color="#9CA3AF">Top 5 = 76% of total | Source: National Statistics Offices</source>
+    </footer>
+  </slide>
+
+  <!-- Slide 4: Product Segmentation -->
+  <slide number="4" type="comparison" template="comparison_five_column_v3">
+    <design>
+      <background_color>#FDF2F8</background_color>
+      <accent_color>#881337</accent_color>
+      <layout>multi_column</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="32" weight="bold" color="#881337">
+        Product Categories (2024)
+      </title>
+      <comparison_grid x="80" y="150" width="1760" height="750" columns="5">
+        <item position="1" background="#FFFFFF">
+          <header color="#881337" size="16" weight="bold">Bread</header>
+          <metric>
+            <value size="40" weight="bold" color="#881337">45%</value>
+            <label size="12" color="#6B7280">€79-86B</label>
+          </metric>
+          <text size="11" color="#4B5563">Health innovation driving premiumization</text>
+        </item>
+        <item position="2" background="#FFFFFF">
+          <header color="#9F1239" size="16" weight="bold">Cakes &amp; Pastries</header>
+          <metric>
+            <value size="40" weight="bold" color="#9F1239">26%</value>
+            <label size="12" color="#6B7280">€46-51B</label>
+          </metric>
+          <text size="11" color="#4B5563">Premiumization stronghold</text>
+        </item>
+        <item position="3" background="#FFFFFF">
+          <header color="#BE123C" size="16" weight="bold">Biscuits</header>
+          <metric>
+            <value size="40" weight="bold" color="#BE123C">19%</value>
+            <label size="12" color="#6B7280">€33-39B</label>
+          </metric>
+          <text size="11" color="#4B5563">Brand-dominated segment</text>
+        </item>
+        <item position="4" background="#FFFFFF">
+          <header color="#E11D48" size="16" weight="bold">Morning Goods</header>
+          <metric>
+            <value size="40" weight="bold" color="#E11D48">6%</value>
+            <label size="12" color="#6B7280">€9-13B</label>
+          </metric>
+          <text size="11" color="#4B5563">Fastest growth segment</text>
+        </item>
+        <item position="5" background="#FFFFFF">
+          <header color="#FB7185" size="16" weight="bold">Frozen/Other</header>
+          <metric>
+            <value size="40" weight="bold" color="#FB7185">4%</value>
+            <label size="12" color="#6B7280">€6-9B</label>
+          </metric>
+          <text size="11" color="#4B5563">B2B enabler</text>
+        </item>
+      </comparison_grid>
+    </content>
+  </slide>
+
+  <!-- Slide 5: Channel Structure -->
+  <slide number="5" type="comparison" template="comparison_three_column_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#881337</accent_color>
+      <layout>multi_column</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="32" weight="bold" color="#881337">
+        Distribution Channels
+      </title>
+      <comparison_grid x="80" y="150" width="1760" height="750" columns="3">
+        <item position="1" background="#FDF2F8" border_top="4" border_color="#881337">
+          <header color="#881337" size="20" weight="bold">Packaged Retail</header>
+          <metric>
+            <value size="64" weight="bold" color="#881337">54.5%</value>
+            <label size="14" color="#6B7280">€96-105B</label>
+          </metric>
+          <details>
+            <point>Industrial scale</point>
+            <point>39% private label</point>
+            <point>Gaining share</point>
+          </details>
+        </item>
+        <item position="2" background="#FDF2F8" border_top="4" border_color="#9F1239">
+          <header color="#9F1239" size="20" weight="bold">Artisan/In-Store</header>
+          <metric>
+            <value size="64" weight="bold" color="#9F1239">30.5%</value>
+            <label size="14" color="#6B7280">€51-61B</label>
+          </metric>
+          <details>
+            <point>Premium positioning</point>
+            <point>France 38-42%</point>
+            <point>Labor pressure</point>
+          </details>
+        </item>
+        <item position="3" background="#FDF2F8" border_top="4" border_color="#BE123C">
+          <header color="#BE123C" size="20" weight="bold">Foodservice</header>
+          <metric>
+            <value size="64" weight="bold" color="#BE123C">15%</value>
+            <label size="14" color="#6B7280">€24-33B</label>
+          </metric>
+          <details>
+            <point>Post-COVID recovery</point>
+            <point>Coffee culture</point>
+            <point>Hybrid work impact</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+  </slide>
+
+  <!-- Slide 6: Key Insight -->
+  <slide number="6" type="key_insight" template="key_insight_centered_v1">
+    <design>
+      <background_color>#881337</background_color>
+      <accent_color>#FDF2F8</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title x="80" y="200" width="1760" height="80" size="20" weight="normal" color="#FECDD3" align="center" letter_spacing="4">
+        KEY INSIGHT
+      </title>
+      <main_text x="150" y="320" width="1620" height="200" size="36" weight="bold" color="#FDF2F8" align="center" line_height="1.5">
+        Private label has reached 39% of European grocery — the bakery market's future belongs to those who can differentiate through innovation or achieve operational excellence at scale.
+      </main_text>
+      <supporting_data x="400" y="580" width="1120" height="200">
+        <data_point x="400" y="580" width="500">
+          <label size="16" color="#FECDD3">Germany Bread PL</label>
+          <value size="56" weight="bold" color="#FDF2F8">50%+</value>
+        </data_point>
+        <data_point x="1000" y="580" width="500">
+          <label size="16" color="#FECDD3">Max Player Share</label>
+          <value size="56" weight="bold" color="#FDF2F8">&lt;5%</value>
+        </data_point>
+      </supporting_data>
+    </content>
+  </slide>
+
+  <!-- Slide 7: Trends -->
+  <slide number="7" type="text_visual" template="takeaways_icon_grid_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#881337</accent_color>
+      <layout>grid</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="32" weight="bold" color="#881337">
+        Key Market Trends
+      </title>
+      <icon_grid x="80" y="150" width="1760" height="780" columns="2">
+        <item x="80" y="150" width="840" height="370" border_left="4" border_color="#881337">
+          <icon size="48" color="#881337">🌾</icon>
+          <heading size="20" weight="bold" color="#881337">Health Innovation</heading>
+          <text size="15" color="#4B5563">Whole grain 30%+ in Germany. Protein, fiber, functional claims command 30-50% premiums.</text>
+        </item>
+        <item x="960" y="150" width="840" height="370" border_left="4" border_color="#9F1239">
+          <icon size="48" color="#9F1239">🥖</icon>
+          <heading size="20" weight="bold" color="#881337">Sourdough Mainstreaming</heading>
+          <text size="15" color="#4B5563">Moving from artisan niche to mass-market. Industrial-scale production now feasible.</text>
+        </item>
+        <item x="80" y="540" width="840" height="370" border_left="4" border_color="#BE123C">
+          <icon size="48" color="#BE123C">🏪</icon>
+          <heading size="20" weight="bold" color="#881337">In-Store Quality Rise</heading>
+          <text size="15" color="#4B5563">Supermarket bakeries bridging artisan gap through premium frozen dough technology.</text>
+        </item>
+        <item x="960" y="540" width="840" height="370" border_left="4" border_color="#E11D48">
+          <icon size="48" color="#E11D48">♻️</icon>
+          <heading size="20" weight="bold" color="#881337">Sustainability Mandates</heading>
+          <text size="15" color="#4B5563">EU PPWR driving recyclability. Carbon footprint transparency becoming consumer baseline.</text>
+        </item>
+      </icon_grid>
+    </content>
+  </slide>
+
+  <!-- Slide 8: Forecast -->
+  <slide number="8" type="data_visualization" template="data_viz_chart_hero_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#881337</accent_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="32" weight="bold" color="#881337">
+        Market Forecast (2024-2029)
+      </title>
+      <visualization x="80" y="140" width="1760" height="700" type="line_chart">
+        <chart_config>
+          <chart_type>line</chart_type>
+          <colors>
+            <primary>#881337</primary>
+            <secondary>#E11D48</secondary>
+            <tertiary>#FB7185</tertiary>
+          </colors>
+        </chart_config>
+        <data_series>
+          <series name="Aggressive" color="#E11D48">
+            <point x="2024" y="183.7"/>
+            <point x="2029" y="227.5" label="CAGR 4.4%"/>
+          </series>
+          <series name="Base Case" color="#881337">
+            <point x="2024" y="183.7"/>
+            <point x="2029" y="213.0" label="CAGR 3.0%"/>
+          </series>
+          <series name="Conservative" color="#FB7185">
+            <point x="2024" y="183.7"/>
+            <point x="2029" y="201.2" label="CAGR 1.8%"/>
+          </series>
+        </data_series>
+      </visualization>
+    </content>
+    <footer x="80" y="980" width="1760" height="60">
+      <source size="11" color="#9CA3AF">Source: IMF GDP projections, Eurostat HICP</source>
+    </footer>
+  </slide>
+
+  <!-- Slide 9: Takeaways -->
+  <slide number="9" type="takeaways" template="takeaways_minimal_v5">
+    <design>
+      <background_color>#FDF2F8</background_color>
+      <accent_color>#881337</accent_color>
+      <layout>centered_list</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="36" weight="bold" color="#881337">
+        Strategic Takeaways
+      </title>
+      <takeaway_list x="80" y="160" width="1760" height="750">
+        <takeaway number="01" border_color="#881337" background="#FFFFFF">
+          <heading size="20" weight="bold" color="#881337">Navigate Value-Premium Bifurcation</heading>
+          <text size="16" color="#4B5563">Market polarizing. Middle-tier brands face existential pressure to choose positioning.</text>
+        </takeaway>
+        <takeaway number="02" border_color="#9F1239" background="#FFFFFF">
+          <heading size="20" weight="bold" color="#881337">Build Health Innovation Pipeline</heading>
+          <text size="16" color="#4B5563">Protein, fiber, functional claims. 30-50% premium potential.</text>
+        </takeaway>
+        <takeaway number="03" border_color="#BE123C" background="#FFFFFF">
+          <heading size="20" weight="bold" color="#881337">Pursue CEE Expansion</heading>
+          <text size="16" color="#4B5563">4-5% CAGR vs West's 2-3%. Poland, Czech Republic, Romania offer runway.</text>
+        </takeaway>
+        <takeaway number="04" border_color="#E11D48" background="#FFFFFF">
+          <heading size="20" weight="bold" color="#881337">Prepare for Sustainability</heading>
+          <text size="16" color="#4B5563">EU PPWR mandates recyclability. Early compliance gains retailer preference.</text>
+        </takeaway>
+      </takeaway_list>
+    </content>
+  </slide>
+
+  <!-- Slide 10: Recommendations -->
+  <slide number="10" type="recommendations" template="recommendations_priority_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#881337</accent_color>
+      <layout>centered_list</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="36" weight="bold" color="#881337">
+        Recommended Actions
+      </title>
+      <recommendation_list x="80" y="160" width="1760" height="750">
+        <recommendation priority="1" badge_color="#881337">
+          <heading size="20" weight="bold" color="#881337">Define Portfolio Strategy</heading>
+          <text size="15" color="#4B5563">Audit products against premium/value framework. Divest underperformers.</text>
+        </recommendation>
+        <recommendation priority="2" badge_color="#9F1239">
+          <heading size="20" weight="bold" color="#881337">Invest in R&amp;D</heading>
+          <text size="15" color="#4B5563">Health-functional innovation. Target protein bread, prebiotic fibers.</text>
+        </recommendation>
+        <recommendation priority="3" badge_color="#BE123C">
+          <heading size="20" weight="bold" color="#881337">Evaluate CEE Entry</heading>
+          <text size="15" color="#4B5563">Assess Poland, Czech Republic, Romania. Consider partnerships or acquisitions.</text>
+        </recommendation>
+      </recommendation_list>
+    </content>
+  </slide>
+
+  <!-- Slide 11: Closing -->
+  <slide number="11" type="closing" template="closing_simple_v1">
+    <design>
+      <background_color>#881337</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title x="80" y="420" width="1760" height="120" size="56" weight="bold" color="#FDF2F8" align="center">
+        Thank You
+      </title>
+      <subtitle x="80" y="560" width="1760" height="80" size="22" color="#FECDD3" align="center">
+        Questions &amp; Discussion
+      </subtitle>
+    </content>
+  </slide>
+
+</presentation>
+

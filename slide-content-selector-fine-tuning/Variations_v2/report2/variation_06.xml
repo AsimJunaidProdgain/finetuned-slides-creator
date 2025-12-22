@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<presentation>
+  <metadata>
+    <title>Personalization Maturity & Best Practices</title>
+    <total_slides>10</total_slides>
+  </metadata>
+
+  <slide number="1" type="title">
+# Personalization Maturity Model
+
+**Best Practices for Enterprise Success**
+
+- From Segmentation to AI-Driven 1:1
+- Avoiding Common Pitfalls
+- December 2025
+  </slide>
+
+  <slide number="2" type="executive_summary">
+## The Maturity Gap
+
+**85%** of Enterprises Stuck at Basic Segmentation
+
+### The Opportunity
+
+- 📈 **40% more revenue** for advanced personalizers vs average
+- 🎯 **15%** of companies at mature personalization level
+- ⏰ **12-18 months** to progress from Stage 1 to Stage 4
+
+> Moving up the maturity curve unlocks compounding value
+
+*Source: McKinsey & Company, BCG Research*
+  </slide>
+
+  <slide number="3" type="process_flow">
+## Four Stages of Maturity
+
+**Evolution from Rules to AI**
+
+1. 📊 **Segmentation** — Manual rules, static segments, anonymous data
+
+2. 🎯 **Targeting** — Behavioral triggers, CDP integration, lifecycle stages
+
+3. 🧪 **Optimization** — A/B testing, auto-allocation, universal winners
+
+4. 🤖 **Real-Time 1:1** — AI decisioning, individual-level optimization
+
+> Most energy companies at Stage 1-2; investment unlocks Stage 3-4
+  </slide>
+
+  <slide number="4" type="table_data">
+## Stage Characteristics
+
+| Stage | Technology | Data | Outcome |
+|-------|------------|------|---------|
+| **1. Segmentation** | Basic CMS | Anonymous | Coarse targeting |
+| **2. Targeting** | CDP + Automation | Known profiles | Behavioral rules |
+| **3. Optimization** | A/B platforms | Real-time | Best variant (all) |
+| **4. Real-Time 1:1** | AI/ML engines | Unified + Predictive | Best variant (each) |
+
+> Each stage builds on the previous—skipping stages creates gaps
+  </slide>
+
+  <slide number="5" type="key_insight">
+## Best Practice: Define Clear Objectives
+
+> Personalization must tie to **measurable business outcomes**, not vanity metrics
+
+### Energy Sector Objectives
+
+| Objective | Primary KPI | Secondary KPIs |
+|-----------|-------------|----------------|
+| Reduce call volume | Self-service rate | FAQ engagement |
+| Digital enrollment | Form completion | Funnel conversion |
+| Product adoption | Visit-to-purchase | Cross-sell rate |
+| Improve retention | Churn rate | Re-engagement rate |
+
+> Generic metrics (CTR, time on site) are insufficient—focus on business value
+  </slide>
+
+  <slide number="6" type="table_data">
+## Best Practice: Build Component Library
+
+### Personalization-Ready Components
+
+| Component | Variants | Targeting |
+|-----------|----------|-----------|
+| **Hero Banners** | 3-5 | Value proposition by persona |
+| **CTAs** | 3-4 | Lifecycle stage |
+| **Product Cards** | Per product | Persona fit |
+| **Social Proof** | 2-3 | Audience match |
+| **Educational** | 3-5 | Need-based |
+
+### Governance Rules
+- 📝 Consistent naming taxonomy
+- 🔄 Version control in Builder.io
+- ✅ Approval workflows for changes
+  </slide>
+
+  <slide number="7" type="key_insight">
+## Common Pitfall: Over-Personalization
+
+> Using too much personal data creates discomfort—the **"creepiness factor"**
+
+### Avoid
+
+- ❌ "We see you visited 17 times"
+- ❌ Hyper-specific behavioral call-outs
+- ❌ Using data without transparency
+
+### Instead
+
+- ✅ Focus on value delivery
+- ✅ Be transparent about data use
+- ✅ Let users control preferences
+  </slide>
+
+  <slide number="8" type="key_insight">
+## Common Pitfall: Neglecting Performance
+
+> Client-side personalization can add **1-3 seconds** to page load time
+
+### Impact
+
+| Metric | Client-Side | Server-Side |
+|--------|-------------|-------------|
+| **Added Latency** | 1-3 seconds | <100ms |
+| **Flicker** | Yes | No |
+| **Core Web Vitals** | Degraded | Maintained |
+| **SEO Impact** | Negative | Neutral |
+
+> ⚠️ Google's Core Web Vitals update penalizes poor INP scores
+  </slide>
+
+  <slide number="9" type="takeaways">
+## Best Practices Summary
+
+1. 🎯 **Tie to Business KPIs** — Revenue, cost reduction, not vanity metrics
+
+2. 🏗️ **Build Component Library** — Modular, governed, reusable variants
+
+3. 🧪 **A/B Test Everything** — 10-20% control group for validation
+
+4. ⚡ **Prioritize Performance** — Server-side or edge decisioning
+
+5. 🚫 **Avoid Creepiness** — Value-focused, transparent personalization
+  </slide>
+
+  <slide number="10" type="closing">
+# Questions?
+
+**Thank You**
+
+Next Step: Assess your current maturity stage
+  </slide>
+
+</presentation>
+

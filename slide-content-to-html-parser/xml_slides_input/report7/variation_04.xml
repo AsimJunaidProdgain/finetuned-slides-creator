@@ -1,0 +1,530 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<presentation>
+  <metadata>
+    <title>Saudi Snacking: Distribution &amp; Channel Strategy</title>
+    <report_type>market_analysis</report_type>
+    <total_slides>14</total_slides>
+    <color_scheme>professional_blue</color_scheme>
+    <audience>executive</audience>
+    <slide_dimensions>
+      <width>1920</width>
+      <height>1080</height>
+      <aspect_ratio>16:9</aspect_ratio>
+    </slide_dimensions>
+  </metadata>
+
+  <!-- Slide 1: Title -->
+  <slide number="1" type="title" template="title_corporate_centered_v1">
+    <design>
+      <background_color>#1A5276</background_color>
+      <accent_color>#F39C12</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title x="80" y="350" width="1760" height="150" size="48" weight="bold" color="#FFFFFF" align="center">
+        Distribution &amp; Channel Strategy
+      </title>
+      <subtitle x="80" y="520" width="1760" height="80" size="24" weight="normal" color="#ECF0F1" align="center">
+        Saudi Arabia Snacking Market: Modern Trade, E-Commerce &amp; Quick Commerce
+      </subtitle>
+      <metadata_bar x="80" y="920" width="1760" height="60" position="bottom">
+        <item>Channel Analysis 2023-2025</item>
+        <item>December 2025</item>
+      </metadata_bar>
+    </content>
+  </slide>
+
+  <!-- Slide 2: Executive Summary -->
+  <slide number="2" type="executive_summary" template="exec_summary_metric_hero_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1A5276</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="36" weight="bold" color="#1A5276">
+        Channel Landscape Overview
+      </title>
+      <section x="80" y="150" width="1000" height="750" position="left">
+        <metric_highlight x="0" y="0" width="1000" height="200">
+          <value size="72" weight="bold" color="#1A5276">+45%</value>
+          <label size="20" color="#666666">E-Commerce YoY Growth</label>
+          <context size="14" color="#999999">Despite only ~5% of FMCG value share currently</context>
+        </metric_highlight>
+        <bullet_points x="0" y="220" width="1000" height="500" style="key_facts">
+          <point icon="target">Modern trade (Carrefour, Lulu, Danube) dominates with 95%+ share</point>
+          <point icon="trend_up">Quick commerce (Nana, Jahez) expanding premium snack assortments</point>
+          <point icon="insight">49% visit physical stores daily/weekly—retail remains critical</point>
+          <point icon="alert">Private label emerging but brand loyalty strong in snacking</point>
+        </bullet_points>
+      </section>
+      <section x="1120" y="150" width="720" height="750" position="right">
+        <callout_box x="0" y="100" width="720" height="320" style="info" border_color="#F39C12">
+          <icon>🚀</icon>
+          <title size="20" weight="bold">Digital Opportunity</title>
+          <text size="16">E-commerce disproportionately benefits premium/niche snacks (protein bars, specialty nuts, imported confectionery) where selection breadth and convenience outweigh immediate gratification.</text>
+        </callout_box>
+      </section>
+    </content>
+    <footer x="80" y="980" width="1760" height="60">
+      <source size="12" color="#999999">Source: NielsenIQ via Argaam, PwC Voice of Consumer 2024</source>
+    </footer>
+  </slide>
+
+  <!-- Slide 3: Section Divider - Modern Trade -->
+  <slide number="3" type="section_divider" template="section_divider_accent_v1">
+    <design>
+      <background_color>#1A5276</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number size="120" weight="bold" color="#FFFFFF" opacity="0.3">01</section_number>
+      <title x="80" y="400" width="1760" height="100" size="48" weight="bold" color="#FFFFFF" align="center">
+        Modern Trade Dominance
+      </title>
+      <subtitle x="80" y="520" width="1760" height="60" size="20" color="#FFFFFF" opacity="0.8" align="center">
+        Hypermarkets and supermarkets as primary snacking channels
+      </subtitle>
+    </content>
+  </slide>
+
+  <!-- Slide 4: Modern Trade Overview -->
+  <slide number="4" type="comparison" template="comparison_four_column_v3">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1A5276</accent_color>
+      <layout>multi_column</layout>
+      <columns>4</columns>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="32" weight="bold" color="#1A5276">
+        Key Modern Trade Players
+      </title>
+      <comparison_grid x="80" y="150" width="1760" height="750" columns="4">
+        <item position="1" x="80" y="150" width="400" height="750">
+          <header color="#1A5276" size="18" weight="bold">Carrefour</header>
+          <icon size="48">🏪</icon>
+          <details>
+            <point>MAF Retail operation</point>
+            <point>Hypermarket format lead</point>
+            <point>"Crazy Deals" 48-52% off</point>
+            <point>Online platform active</point>
+            <point>Private label presence</point>
+          </details>
+        </item>
+        <item position="2" x="520" y="150" width="400" height="750">
+          <header color="#27AE60" size="18" weight="bold">Lulu Hypermarket</header>
+          <icon size="48">🛒</icon>
+          <details>
+            <point>UAE-origin chain</point>
+            <point>Strong GCC network</point>
+            <point>Premium import focus</point>
+            <point>Extensive nut/dried fruit</point>
+            <point>E-commerce enabled</point>
+          </details>
+        </item>
+        <item position="3" x="960" y="150" width="400" height="750">
+          <header color="#E74C3C" size="18" weight="bold">Danube</header>
+          <icon size="48">🏬</icon>
+          <details>
+            <point>Saudi-origin brand</point>
+            <point>Traditional sweets strength</point>
+            <point>Maamoul category dedicated</point>
+            <point>Ramadan focus</point>
+            <point>Local brand partnerships</point>
+          </details>
+        </item>
+        <item position="4" x="1400" y="150" width="400" height="750">
+          <header color="#9B59B6" size="18" weight="bold">Tamimi/Panda</header>
+          <icon size="48">🛍️</icon>
+          <details>
+            <point>Savola Group</point>
+            <point>Supermarket format</point>
+            <point>Regional coverage</point>
+            <point>Convenience proximity</point>
+            <point>Value positioning</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+  </slide>
+
+  <!-- Slide 5: Promotional Environment -->
+  <slide number="5" type="data_visualization" template="data_viz_chart_hero_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#E74C3C</accent_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="32" weight="bold" color="#1A5276">
+        Promotional Intensity: Carrefour "Crazy Deals" (December 2025)
+      </title>
+      <subtitle x="80" y="130" width="1760" height="40" size="16" color="#666666">
+        Heavy discounting (48-52% off) compresses margins but drives traffic
+      </subtitle>
+      <visualization x="80" y="190" width="1760" height="680" type="bar_chart">
+        <chart_config>
+          <chart_type>bar</chart_type>
+          <x_axis>
+            <label>Product</label>
+            <type>category</type>
+          </x_axis>
+          <y_axis>
+            <label>Discount %</label>
+            <type>percentage</type>
+            <max>60</max>
+          </y_axis>
+          <colors>
+            <primary>#E74C3C</primary>
+          </colors>
+        </chart_config>
+        <data_series>
+          <series name="Discount %" color="#E74C3C">
+            <point x="Cheetos 190g" y="50" label="4.00 SAR"/>
+            <point x="Lay's 155g" y="50" label="4.75 SAR"/>
+            <point x="Doritos 12x21g" y="50" label="7.95 SAR"/>
+            <point x="Tasali 155g" y="52" label="2.75 SAR"/>
+            <point x="Lay's Flaming 180g" y="48" label="3.75 SAR"/>
+            <point x="Forno 160g" y="51" label="4.25 SAR"/>
+          </series>
+        </data_series>
+      </visualization>
+    </content>
+    <footer x="80" y="980" width="1760" height="60">
+      <source size="12" color="#999999">Source: Carrefour KSA Promotional Circulars (December 2025)</source>
+    </footer>
+  </slide>
+
+  <!-- Slide 6: Section Divider - E-Commerce -->
+  <slide number="6" type="section_divider" template="section_divider_accent_v1">
+    <design>
+      <background_color>#F39C12</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number size="120" weight="bold" color="#FFFFFF" opacity="0.3">02</section_number>
+      <title x="80" y="400" width="1760" height="100" size="48" weight="bold" color="#FFFFFF" align="center">
+        E-Commerce Growth
+      </title>
+      <subtitle x="80" y="520" width="1760" height="60" size="20" color="#FFFFFF" opacity="0.8" align="center">
+        +45% YoY growth capturing premium and niche segments
+      </subtitle>
+    </content>
+  </slide>
+
+  <!-- Slide 7: E-Commerce Landscape -->
+  <slide number="7" type="comparison" template="comparison_three_column_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#F39C12</accent_color>
+      <layout>multi_column</layout>
+      <columns>3</columns>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="32" weight="bold" color="#1A5276">
+        E-Commerce Platform Landscape
+      </title>
+      <subtitle x="80" y="130" width="1760" height="40" size="16" color="#666666">
+        General marketplaces, e-grocery, and quick commerce serving different needs
+      </subtitle>
+      <comparison_grid x="80" y="190" width="1760" height="700" columns="3">
+        <item position="1" x="80" y="190" width="520" height="700">
+          <header color="#F39C12" size="20" weight="bold">Marketplaces</header>
+          <metric>
+            <value size="36" weight="bold" color="#F39C12">Amazon.sa, Noon</value>
+            <label size="14">Key Platforms</label>
+          </metric>
+          <details>
+            <point>Extensive snack catalogs</point>
+            <point>International brands access</point>
+            <point>Think protein bars (328 SAR/10pk)</point>
+            <point>Imported confectionery</point>
+            <point>Prime/Express delivery</point>
+          </details>
+        </item>
+        <item position="2" x="640" y="190" width="520" height="700">
+          <header color="#27AE60" size="20" weight="bold">E-Grocery</header>
+          <metric>
+            <value size="36" weight="bold" color="#27AE60">Retailer Platforms</value>
+            <label size="14">Carrefour, Lulu Online</label>
+          </metric>
+          <details>
+            <point>In-store assortment replicated</point>
+            <point>Click-and-collect options</point>
+            <point>Promotional parity</point>
+            <point>Home delivery scheduled</point>
+            <point>Familiar brand experience</point>
+          </details>
+        </item>
+        <item position="3" x="1200" y="190" width="520" height="700">
+          <header color="#9B59B6" size="20" weight="bold">Quick Commerce</header>
+          <metric>
+            <value size="36" weight="bold" color="#9B59B6">15-30 min</value>
+            <label size="14">Delivery Promise</label>
+          </metric>
+          <details>
+            <point>Nana, HungerStation, Jahez</point>
+            <point>Dark store / partner model</point>
+            <point>Premium snacks expanding</point>
+            <point>Late-night / impulse occasions</point>
+            <point>Urban youth focus</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+    <footer x="80" y="980" width="1760" height="60">
+      <source size="12" color="#999999">Source: Platform App Observations (December 2025)</source>
+    </footer>
+  </slide>
+
+  <!-- Slide 8: Quick Commerce Deep Dive -->
+  <slide number="8" type="text_visual" template="text_visual_split_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#9B59B6</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="32" weight="bold" color="#1A5276">
+        Quick Commerce: The Premium Snack Opportunity
+      </title>
+      <section x="80" y="150" width="900" height="750" position="left">
+        <subtitle size="20" weight="bold" color="#9B59B6">Expanding Assortments</subtitle>
+        <bullet_points style="icon_bullets">
+          <point icon="star">Premium nuts (Al Rifai assortments)</point>
+          <point icon="star">Protein bars (Barebells, FULFIL)</point>
+          <point icon="star">Specialty chocolates (imports)</point>
+          <point icon="star">Traditional sweets (dates, halva)</point>
+        </bullet_points>
+        <subtitle size="20" weight="bold" color="#9B59B6">Key Occasions</subtitle>
+        <bullet_points style="icon_bullets">
+          <point icon="clock">Evening cravings</point>
+          <point icon="clock">Late-night snacking (Ramadan suhoor)</point>
+          <point icon="gift">Last-minute gifting</point>
+          <point icon="target">Post-workout protein</point>
+        </bullet_points>
+      </section>
+      <section x="1020" y="150" width="720" height="750" position="right">
+        <callout_box x="0" y="50" width="720" height="600" style="info" border_color="#9B59B6">
+          <icon>🎯</icon>
+          <title size="20" weight="bold">Target Consumer</title>
+          <text size="16">Urban youth (71% under 35) with high digital fluency, valuing speed and app convenience over price optimization. Willing to pay premium for immediate gratification.</text>
+          <metric>
+            <value size="48" weight="bold" color="#9B59B6">40%</value>
+            <label size="14">Demand convenience tech</label>
+          </metric>
+        </callout_box>
+      </section>
+    </content>
+  </slide>
+
+  <!-- Slide 9: Section Divider - Seasonal -->
+  <slide number="9" type="section_divider" template="section_divider_accent_v1">
+    <design>
+      <background_color>#27AE60</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number size="120" weight="bold" color="#FFFFFF" opacity="0.3">03</section_number>
+      <title x="80" y="400" width="1760" height="100" size="48" weight="bold" color="#FFFFFF" align="center">
+        Seasonal Merchandising
+      </title>
+      <subtitle x="80" y="520" width="1760" height="60" size="20" color="#FFFFFF" opacity="0.8" align="center">
+        Ramadan and Eid driving distribution strategy
+      </subtitle>
+    </content>
+  </slide>
+
+  <!-- Slide 10: Ramadan Channel Strategy -->
+  <slide number="10" type="timeline" template="timeline_horizontal_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#27AE60</accent_color>
+      <layout>horizontal</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="32" weight="bold" color="#1A5276">
+        Ramadan Merchandising Timeline
+      </title>
+      <subtitle x="80" y="130" width="1760" height="40" size="16" color="#666666">
+        Aligning with consumer purchasing patterns (39% start last week, 35% two weeks prior)
+      </subtitle>
+      <timeline_items x="80" y="200" width="1760" height="700" direction="horizontal">
+        <item position="1" status="complete">
+          <date>3-4 Weeks Pre</date>
+          <title>Assortment Expansion</title>
+          <description>Dedicated dates aisles, traditional sweets sections, expanded SKU range</description>
+        </item>
+        <item position="2" status="complete">
+          <date>2-3 Weeks Pre</date>
+          <title>Promotional Launch</title>
+          <description>Multi-buy deals, "Buy 2 Get 1", bundled assortments activated</description>
+        </item>
+        <item position="3" status="complete">
+          <date>1 Week Pre</date>
+          <title>Display Intensity</title>
+          <description>End-cap placements, gifting displays, premium chocolate prominence</description>
+        </item>
+        <item position="4" status="in_progress">
+          <date>Ramadan</date>
+          <title>Peak Demand</title>
+          <description>53% consumers spending 50%+ more, iftar/suhoor occasions</description>
+        </item>
+      </timeline_items>
+    </content>
+    <footer x="80" y="980" width="1760" height="60">
+      <source size="12" color="#999999">Source: Steady Pace Consultancy Ramadan Study (2025)</source>
+    </footer>
+  </slide>
+
+  <!-- Slide 11: Private Label Emergence -->
+  <slide number="11" type="key_insight" template="key_insight_callout_box_v2">
+    <design>
+      <background_color>#F8F9FA</background_color>
+      <accent_color>#E74C3C</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <icon x="860" y="150" size="96">🏷️</icon>
+      <title x="80" y="280" width="1760" height="80" size="40" weight="bold" color="#E74C3C" align="center">
+        Private Label: Emerging but Limited
+      </title>
+      <main_text x="200" y="400" width="1520" height="120" size="22" color="#333333" align="center">
+        Retailers introducing own-brand snacks (Carrefour chips, Danube sweets), but brand loyalty remains strong in snacking—particularly for heritage brands like Galaxy and Lay's.
+      </main_text>
+      <comparison_grid x="300" y="560" width="1320" height="300" columns="2">
+        <item position="1">
+          <header color="#27AE60">Private Label Strength</header>
+          <details>
+            <point>Value positioning in commodity categories</point>
+            <point>Margin improvement for retailers</point>
+            <point>Basic chips, cookies, nuts</point>
+          </details>
+        </item>
+        <item position="2">
+          <header color="#E74C3C">Brand Loyalty Barriers</header>
+          <details>
+            <point>Strong emotional connection to heritage brands</point>
+            <point>Premium categories resist commoditization</point>
+            <point>Innovation pipeline from multinationals</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+  </slide>
+
+  <!-- Slide 12: Channel Strategy Matrix -->
+  <slide number="12" type="table_data" template="table_clean_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1A5276</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="32" weight="bold" color="#1A5276">
+        Channel Strategy Matrix by Snack Segment
+      </title>
+      <data_table x="80" y="150" width="1760" height="750" style="striped">
+        <columns>
+          <column width="20%" align="left">Segment</column>
+          <column width="20%" align="center">Modern Trade</column>
+          <column width="20%" align="center">E-Commerce</column>
+          <column width="20%" align="center">Quick Commerce</column>
+          <column width="20%" align="left">Priority Channel</column>
+        </columns>
+        <rows>
+          <row>
+            <cell>Mainstream Chips</cell>
+            <cell>★★★★★</cell>
+            <cell>★★☆☆☆</cell>
+            <cell>★★★☆☆</cell>
+            <cell>Hypermarket (promo)</cell>
+          </row>
+          <row highlight="true">
+            <cell>Premium Chocolate</cell>
+            <cell>★★★★☆</cell>
+            <cell>★★★★☆</cell>
+            <cell>★★★★★</cell>
+            <cell>Multi-channel (gifting)</cell>
+          </row>
+          <row>
+            <cell>Protein Bars</cell>
+            <cell>★★☆☆☆</cell>
+            <cell>★★★★★</cell>
+            <cell>★★★★★</cell>
+            <cell>Digital-first</cell>
+          </row>
+          <row>
+            <cell>Traditional Dates</cell>
+            <cell>★★★★★</cell>
+            <cell>★★★☆☆</cell>
+            <cell>★★★☆☆</cell>
+            <cell>Hypermarket (seasonal)</cell>
+          </row>
+          <row>
+            <cell>Premium Nuts</cell>
+            <cell>★★★★☆</cell>
+            <cell>★★★★☆</cell>
+            <cell>★★★★☆</cell>
+            <cell>Balanced</cell>
+          </row>
+        </rows>
+      </data_table>
+    </content>
+  </slide>
+
+  <!-- Slide 13: Strategic Recommendations -->
+  <slide number="13" type="recommendations" template="recommendations_priority_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1A5276</accent_color>
+      <layout>centered_list</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="36" weight="bold" color="#1A5276">
+        Channel Strategy Recommendations
+      </title>
+      <recommendation_list x="80" y="160" width="1760" height="750">
+        <recommendation priority="1" badge_color="#E74C3C" x="80" y="160" width="1760" height="140">
+          <heading size="20" weight="bold">Defend Hypermarket Position</heading>
+          <text size="16">Maintain promotional participation (48-52% discounts) while protecting margin via pack architecture optimization.</text>
+        </recommendation>
+        <recommendation priority="2" badge_color="#F39C12" x="80" y="320" width="1760" height="140">
+          <heading size="20" weight="bold">Accelerate Quick Commerce Distribution</heading>
+          <text size="16">Prioritize Nana, Jahez listings for premium/niche SKUs (protein bars, specialty chocolate) targeting late-night occasions.</text>
+        </recommendation>
+        <recommendation priority="3" badge_color="#27AE60" x="80" y="480" width="1760" height="140">
+          <heading size="20" weight="bold">Optimize Ramadan Execution</heading>
+          <text size="16">Launch seasonal displays 3-4 weeks pre-Ramadan, expand gifting assortments, partner with retailers on dedicated zones.</text>
+        </recommendation>
+        <recommendation priority="4" badge_color="#3498DB" x="80" y="640" width="1760" height="140">
+          <heading size="20" weight="bold">Digital Content for E-Commerce</heading>
+          <text size="16">Invest in search optimization, ratings/reviews, and product imagery for Amazon.sa/Noon premium discovery.</text>
+        </recommendation>
+        <recommendation priority="5" badge_color="#9B59B6" x="80" y="800" width="1760" height="140">
+          <heading size="20" weight="bold">Counter Private Label Selectively</heading>
+          <text size="16">Focus innovation and brand equity building in premium tiers where private label cannot easily compete.</text>
+        </recommendation>
+      </recommendation_list>
+    </content>
+  </slide>
+
+  <!-- Slide 14: Closing -->
+  <slide number="14" type="closing" template="closing_simple_v1">
+    <design>
+      <background_color>#1A5276</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title x="80" y="400" width="1760" height="150" size="64" weight="bold" color="#FFFFFF" align="center">
+        Questions?
+      </title>
+      <subtitle x="80" y="580" width="1760" height="80" size="28" color="#ECF0F1" align="center" opacity="0.9">
+        Thank you
+      </subtitle>
+    </content>
+  </slide>
+
+</presentation>
+

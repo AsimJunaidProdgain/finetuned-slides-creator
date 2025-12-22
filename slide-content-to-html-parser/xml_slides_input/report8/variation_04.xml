@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<presentation>
+  <metadata>
+    <title>Transit Market: Competitive Landscape &amp; OEM Analysis</title>
+    <report_type>market_analysis</report_type>
+    <total_slides>14</total_slides>
+    <color_scheme>professional_dark</color_scheme>
+    <audience>executive</audience>
+  </metadata>
+
+  <slide number="1" type="title" template="title_corporate_centered_v1">
+    <design>
+      <background_color>#2C3E50</background_color>
+      <accent_color>#E74C3C</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title size="48" weight="bold" color="#FFFFFF" align="center">
+        Competitive Landscape &amp; OEM Analysis
+      </title>
+      <subtitle size="24" color="#E74C3C" align="center">
+        Global Transit Fleet Market: Rail, Bus, Systems Integration
+      </subtitle>
+      <metadata_bar position="bottom">
+        <item>Vendor Analysis 2024</item>
+        <item>December 2025</item>
+      </metadata_bar>
+    </content>
+  </slide>
+
+  <slide number="2" type="executive_summary" template="exec_summary_metric_hero_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#2C3E50</accent_color>
+      <layout>split_horizontal</layout>
+    </design>
+    <content>
+      <title size="36" weight="bold" color="#2C3E50">Market Structure Overview</title>
+      <metrics_row>
+        <metric><value size="48" color="#E74C3C">$65.2B</value><label>Fleet CAPEX 2024</label></metric>
+        <metric><value size="48" color="#3498DB">$117.3B</value><label>Infrastructure CAPEX</label></metric>
+        <metric><value size="48" color="#27AE60">$182.5B</value><label>Total Market</label></metric>
+      </metrics_row>
+      <callout_box style="info" border_color="#2C3E50">
+        <icon>🏢</icon>
+        <title>Consolidated Market</title>
+        <text>Rail OEM market concentrated (Alstom, Siemens, Hitachi, CRRC control ~75% of non-China rail); bus market fragmented but consolidating through acquisitions.</text>
+      </callout_box>
+    </content>
+  </slide>
+
+  <slide number="3" type="section_divider" template="section_divider_accent_v1">
+    <design>
+      <background_color>#E74C3C</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number size="120" color="#FFFFFF" opacity="0.3">01</section_number>
+      <title size="48" weight="bold" color="#FFFFFF" align="center">Rail OEMs</title>
+      <subtitle size="20" color="#FFFFFF" opacity="0.8" align="center">Rolling Stock Manufacturers &amp; Systems Integrators</subtitle>
+    </content>
+  </slide>
+
+  <slide number="4" type="comparison" template="comparison_four_column_v3">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#E74C3C</accent_color>
+      <layout>multi_column</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Global Rail OEM Leaders</title>
+      <comparison_grid columns="4">
+        <item>
+          <header color="#2C3E50">Alstom</header>
+          <icon size="48">🇫🇷</icon>
+          <metric><value size="32" color="#2C3E50">€15.7B</value><label>FY2024 Revenue</label></metric>
+          <details>
+            <point>Bombardier acquisition (2021)</point>
+            <point>Strong signaling portfolio</point>
+            <point>Grand Paris Express Line 18</point>
+          </details>
+        </item>
+        <item>
+          <header color="#3498DB">Siemens Mobility</header>
+          <icon size="48">🇩🇪</icon>
+          <metric><value size="32" color="#3498DB">€10.5B</value><label>FY2024 Revenue</label></metric>
+          <details>
+            <point>London Piccadilly (£1.5B)</point>
+            <point>Munich S-Bahn regional</point>
+            <point>Strong CBTC position</point>
+          </details>
+        </item>
+        <item>
+          <header color="#27AE60">Hitachi Rail</header>
+          <icon size="48">🇯🇵</icon>
+          <metric><value size="32" color="#27AE60">$8.2B</value><label>2024 Revenue</label></metric>
+          <details>
+            <point>Thales Ground Transport (2023)</point>
+            <point>#1 in signaling post-merger</point>
+            <point>UK market leader</point>
+          </details>
+        </item>
+        <item>
+          <header color="#E74C3C">CRRC</header>
+          <icon size="48">🇨🇳</icon>
+          <metric><value size="32" color="#E74C3C">$38B</value><label>2024 Revenue</label></metric>
+          <details>
+            <point>China domestic dominance</point>
+            <point>Export growth restricted</point>
+            <point>NDAA restrictions (US)</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+  </slide>
+
+  <slide number="5" type="key_insight" template="key_insight_centered_v1">
+    <design>
+      <background_color>#FDF2E9</background_color>
+      <accent_color>#E74C3C</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <icon size="96">⚠️</icon>
+      <title size="40" weight="bold" color="#E74C3C" align="center">CRRC Export Restrictions</title>
+      <main_text size="22" color="#333333" align="center">
+        NDAA (2019) effectively bans CRRC from US rail contracts. Similar scrutiny in EU on subsidies. CRRC dominates China (~90% domestic share) but export growth constrained despite $38B revenue base.
+      </main_text>
+    </content>
+  </slide>
+
+  <slide number="6" type="table_data" template="table_clean_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#2C3E50</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Major Rail Contracts (2023-2024)</title>
+      <data_table style="striped">
+        <columns>
+          <column>Project</column><column>Value</column><column>OEM</column><column>Details</column>
+        </columns>
+        <rows>
+          <row highlight="true"><cell>NYC MTA R211</cell><cell>$3B+</cell><cell>Kawasaki</cell><cell>1,075 metro cars</cell></row>
+          <row><cell>London Piccadilly</cell><cell>£1.5B</cell><cell>Siemens</cell><cell>94 trains, 30 years</cell></row>
+          <row><cell>Grand Paris L18</cell><cell>€230M</cell><cell>Alstom</cell><cell>39 metro trains</cell></row>
+          <row><cell>Munich S-Bahn</cell><cell>€2B</cell><cell>Siemens</cell><cell>90 Mireo regional</cell></row>
+          <row><cell>SFMTA LRV</cell><cell>$1.4B</cell><cell>Siemens</cell><cell>215 S200 LRVs</cell></row>
+        </rows>
+      </data_table>
+    </content>
+  </slide>
+
+  <slide number="7" type="section_divider" template="section_divider_accent_v1">
+    <design>
+      <background_color>#27AE60</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number size="120" color="#FFFFFF" opacity="0.3">02</section_number>
+      <title size="48" weight="bold" color="#FFFFFF" align="center">Bus OEMs</title>
+      <subtitle size="20" color="#FFFFFF" opacity="0.8" align="center">Electric Bus Manufacturers &amp; Electrification Leaders</subtitle>
+    </content>
+  </slide>
+
+  <slide number="8" type="comparison" template="comparison_three_column_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#27AE60</accent_color>
+      <layout>multi_column</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Electric Bus Market Leaders</title>
+      <comparison_grid columns="3">
+        <item>
+          <header color="#E74C3C">BYD</header>
+          <icon size="48">🇨🇳</icon>
+          <details>
+            <point>"Champion" in NE bus exports (2024)</point>
+            <point>Integrated battery production</point>
+            <point>Global export leadership</point>
+            <point>Strong APAC, growing EU presence</point>
+          </details>
+        </item>
+        <item>
+          <header color="#3498DB">Daimler Buses</header>
+          <icon size="48">🇩🇪</icon>
+          <details>
+            <point>Mercedes-Benz eCitaro</point>
+            <point>Premium segment focus</point>
+            <point>European market leader</point>
+            <point>Strong aftersales network</point>
+          </details>
+        </item>
+        <item>
+          <header color="#2C3E50">New Flyer (NFI)</header>
+          <icon size="48">🇨🇦🇺🇸</icon>
+          <details>
+            <point>North America leader</point>
+            <point>Xcelsior CHARGE portfolio</point>
+            <point>Buy America compliant</point>
+            <point>500+ BEV orders backlog</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+  </slide>
+
+  <slide number="9" type="table_data" template="table_clean_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#27AE60</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Notable Bus Contracts (2023-2024)</title>
+      <data_table style="striped">
+        <columns>
+          <column>Contract</column><column>Value</column><column>OEM</column><column>Quantity</column>
+        </columns>
+        <rows>
+          <row highlight="true"><cell>SFMTA e-Coach</cell><cell>$241M</cell><cell>New Flyer</cell><cell>185 BEBs</cell></row>
+          <row><cell>UK ZEBRA (Phase 1)</cell><cell>£293M</cell><cell>Various</cell><cell>1,396 ZEBs</cell></row>
+          <row><cell>India FAME-II</cell><cell>Subsidized</cell><cell>Tata, Olectra</cell><cell>5,135 delivered</cell></row>
+          <row><cell>São Paulo BRT</cell><cell>$121M</cell><cell>Multiple</cell><cell>World Bank funded</cell></row>
+        </rows>
+      </data_table>
+    </content>
+  </slide>
+
+  <slide number="10" type="section_divider" template="section_divider_accent_v1">
+    <design>
+      <background_color>#9B59B6</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number size="120" color="#FFFFFF" opacity="0.3">03</section_number>
+      <title size="48" weight="bold" color="#FFFFFF" align="center">Systems &amp; Infrastructure</title>
+      <subtitle size="20" color="#FFFFFF" opacity="0.8" align="center">Signaling, Fare Collection &amp; Charging Providers</subtitle>
+    </content>
+  </slide>
+
+  <slide number="11" type="comparison" template="comparison_two_column_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#9B59B6</accent_color>
+      <layout>multi_column</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Systems Integration Leaders</title>
+      <comparison_grid columns="2">
+        <item>
+          <header color="#9B59B6">Signaling &amp; Train Control</header>
+          <details>
+            <point>**Hitachi Rail** - #1 post-Thales Ground Transport</point>
+            <point>**Alstom** - Strong installed base</point>
+            <point>**Siemens** - Trainguard CBTC</point>
+            <point>CBTC/ATO market: $12.8B (2024)</point>
+          </details>
+        </item>
+        <item>
+          <header color="#3498DB">Fare Collection</header>
+          <details>
+            <point>**Cubic** - MTA OMNY ($598.9M)</point>
+            <point>**Conduent** - Victoria myki (>$1B)</point>
+            <point>**Thales** - (retained post-Hitachi split)</point>
+            <point>ABT/AFC market: $4.2B (2024)</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+  </slide>
+
+  <slide number="12" type="text_visual" template="text_visual_split_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#F39C12</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold" color="#F39C12">EV Charging Infrastructure Providers</title>
+      <section position="left">
+        <subtitle size="20" weight="bold" color="#F39C12">Key Players</subtitle>
+        <bullet_points style="icon_bullets">
+          <point icon="star">**ABB** - E-mobility, depot charging</point>
+          <point icon="star">**Siemens** - SICHARGE portfolio</point>
+          <point icon="star">**Heliox** - Transit-focused solutions</point>
+          <point icon="star">**ChargePoint** - Network + software</point>
+        </bullet_points>
+      </section>
+      <section position="right">
+        <callout_box style="success" border_color="#27AE60">
+          <icon>📈</icon>
+          <title>Market Opportunity</title>
+          <text>$2.3B (2024) → $8.5B (2030). CaaS (Charging-as-a-Service) models emerging. Depot vs opportunity charging strategies diverging by region.</text>
+        </callout_box>
+      </section>
+    </content>
+  </slide>
+
+  <slide number="13" type="takeaways" template="takeaways_numbered_list_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#2C3E50</accent_color>
+      <layout>centered_list</layout>
+    </design>
+    <content>
+      <title size="36" weight="bold">Competitive Landscape Takeaways</title>
+      <takeaway_list style="numbered_highlights">
+        <takeaway number="1"><heading color="#E74C3C">Rail OEM Consolidation</heading><text>Alstom-Bombardier, Hitachi-Thales deals reshape landscape; top 4 control ~75% non-China market</text></takeaway>
+        <takeaway number="2"><heading color="#27AE60">BEV Bus Leadership</heading><text>BYD global export champion; regional incumbents (NFI, Daimler) defending home markets</text></takeaway>
+        <takeaway number="3"><heading color="#9B59B6">Signaling Consolidation</heading><text>Hitachi Rail becomes #1 signaling player post-Thales acquisition; high-margin opportunity</text></takeaway>
+        <takeaway number="4"><heading color="#F39C12">Infrastructure Build</heading><text>EV charging/H2 infrastructure fastest growth segment (+24% CAGR); new entrant opportunity</text></takeaway>
+      </takeaway_list>
+    </content>
+  </slide>
+
+  <slide number="14" type="closing" template="closing_simple_v1">
+    <design>
+      <background_color>#2C3E50</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title size="64" weight="bold" color="#FFFFFF" align="center">Questions?</title>
+      <subtitle size="28" color="#E74C3C" align="center">Thank you</subtitle>
+    </content>
+  </slide>
+
+</presentation>
+

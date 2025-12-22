@@ -1,0 +1,463 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<presentation>
+  <metadata>
+    <title>Saudi Snacking Trends 2025</title>
+    <author>Market Analytics Division</author>
+    <date>2025-12-17</date>
+    <version>1.0</version>
+    <template_id>bold_contrast_10</template_id>
+  </metadata>
+
+  <design_config>
+    <color_palette>
+      <primary>#000000</primary>
+      <secondary>#333333</secondary>
+      <accent>#FF4500</accent>
+      <highlight>#00CED1</highlight>
+      <background>#FFFFFF</background>
+      <text_primary>#000000</text_primary>
+      <text_secondary>#666666</text_secondary>
+    </color_palette>
+    <typography>
+      <heading_font>Bebas Neue</heading_font>
+      <body_font>Lato</body_font>
+      <base_size>16px</base_size>
+    </typography>
+  </design_config>
+
+  <slides>
+    <!-- Slide 1: Title -->
+    <slide id="1" type="title">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#000000</background_color>
+        <layout>bold_centered</layout>
+        <accent_element type="stripe" color="#FF4500" position="diagonal"/>
+      </design>
+      <content>
+        <title color="#FFFFFF" size="72px">SNACKING IN SAUDI ARABIA</title>
+        <subtitle color="#FF4500">TRENDS &amp; INSIGHTS 2023-2025</subtitle>
+        <tagline color="#AAAAAA">7 Trends Reshaping a Dynamic Market</tagline>
+      </content>
+    </slide>
+
+    <!-- Slide 2: The Big Numbers -->
+    <slide id="2" type="hero_stats">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#FFFFFF</background_color>
+        <layout>big_numbers</layout>
+      </design>
+      <content>
+        <title>THE BIG PICTURE</title>
+        <stats_grid>
+          <stat color="#FF4500">
+            <value>71%</value>
+            <label>Under 35</label>
+            <sublabel>Young population</sublabel>
+          </stat>
+          <stat color="#00CED1">
+            <value>62%</value>
+            <label>Health Priority</label>
+            <sublabel>Consider wellness</sublabel>
+          </stat>
+          <stat color="#FF4500">
+            <value>78%</value>
+            <label>Promo Seekers</label>
+            <sublabel>Hunt for deals</sublabel>
+          </stat>
+          <stat color="#00CED1">
+            <value>+45%</value>
+            <label>E-commerce</label>
+            <sublabel>YoY growth</sublabel>
+          </stat>
+        </stats_grid>
+        <bottom_insight>
+          <text>Market bifurcating: health-premium seekers + value-driven promotion responders</text>
+        </bottom_insight>
+      </content>
+    </slide>
+
+    <!-- Slide 3: The Paradox -->
+    <slide id="3" type="versus">
+      <design>
+        <background_style>split</background_style>
+        <left_color>#FF4500</left_color>
+        <right_color>#00CED1</right_color>
+        <layout>bold_versus</layout>
+      </design>
+      <content>
+        <title color="#FFFFFF">THE PARADOX</title>
+        <left_panel>
+          <stat color="#FFFFFF">78%</stat>
+          <label color="#FFFFFF">SEEK PROMOS</label>
+          <points color="#FFCCCB">
+            <point>Wait for 48-52% discounts</point>
+            <point>Monitor prices</point>
+            <point>Buy bulk on deals</point>
+          </points>
+        </left_panel>
+        <right_panel>
+          <stat color="#FFFFFF">71%</stat>
+          <label color="#FFFFFF">PAY PREMIUM</label>
+          <points color="#B0E0E6">
+            <point>25% FMCG on premium</point>
+            <point>Trade up for quality</point>
+            <point>Embrace functional</point>
+          </points>
+        </right_panel>
+        <connector color="#000000">SAME CONSUMERS</connector>
+      </content>
+    </slide>
+
+    <!-- Slide 4: Behavior Chart -->
+    <slide id="4" type="chart">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#FFFFFF</background_color>
+        <layout>chart_bold</layout>
+      </design>
+      <content>
+        <title>WHAT DRIVES DECISIONS</title>
+        <subtitle>Consumer Behavior Indicators (%)</subtitle>
+        <visualization>
+          <chart_type>horizontal_bar</chart_type>
+          <data>
+            <series name="Percentage">
+              <datapoint label="Seek Promotions" value="78" color="#FF4500"/>
+              <datapoint label="Pay for Quality" value="71" color="#00CED1"/>
+              <datapoint label="Health Priority" value="62" color="#FF4500"/>
+              <datapoint label="Ramadan +50%" value="53" color="#00CED1"/>
+              <datapoint label="Read Labels" value="48" color="#FF4500"/>
+              <datapoint label="Price Focus" value="41" color="#00CED1"/>
+            </series>
+          </data>
+          <styling>
+            <bar_thickness>32px</bar_thickness>
+            <show_values>true</show_values>
+            <bold_style>true</bold_style>
+          </styling>
+        </visualization>
+      </content>
+    </slide>
+
+    <!-- Slide 5: Seven Trends -->
+    <slide id="5" type="numbered_list">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#000000</background_color>
+        <layout>bold_list</layout>
+      </design>
+      <content>
+        <title color="#FFFFFF">7 TRENDS</title>
+        <list>
+          <item number="01" color="#FF4500">
+            <title color="#FFFFFF">Health Rising</title>
+            <detail color="#AAAAAA">62% prioritize, SFDA trans-fat ban complete</detail>
+          </item>
+          <item number="02" color="#00CED1">
+            <title color="#FFFFFF">Innovation Boom</title>
+            <detail color="#AAAAAA">Local flavors, health formats, portions</detail>
+          </item>
+          <item number="03" color="#FF4500">
+            <title color="#FFFFFF">Digital Growth</title>
+            <detail color="#AAAAAA">E-commerce +45%, quick commerce emerging</detail>
+          </item>
+          <item number="04" color="#00CED1">
+            <title color="#FFFFFF">Premium + Value</title>
+            <detail color="#AAAAAA">Both coexist - different occasions</detail>
+          </item>
+          <item number="05" color="#FF4500">
+            <title color="#FFFFFF">Ramadan Rules</title>
+            <detail color="#AAAAAA">53% spend &gt;50% more</detail>
+          </item>
+          <item number="06" color="#00CED1">
+            <title color="#FFFFFF">Local Wins</title>
+            <detail color="#AAAAAA">50% cheaper than multinationals</detail>
+          </item>
+          <item number="07" color="#FF4500">
+            <title color="#FFFFFF">Pack Power</title>
+            <detail color="#AAAAAA">48g to 900g segmentation</detail>
+          </item>
+        </list>
+      </content>
+    </slide>
+
+    <!-- Slide 6: Innovation -->
+    <slide id="6" type="showcase">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#FFFFFF</background_color>
+        <layout>three_showcase</layout>
+      </design>
+      <content>
+        <title>INNOVATION IN ACTION</title>
+        <showcases>
+          <item color="#FF4500">
+            <category>HEALTH</category>
+            <product>Think Protein Bars</product>
+            <price>61.89 SAR/100g</price>
+            <channel>Quick Commerce</channel>
+          </item>
+          <item color="#00CED1">
+            <category>LOCAL FUSION</category>
+            <product>Galaxy Pistachio Kunafa</product>
+            <price>~40 SAR/100g</price>
+            <channel>Hypermarkets</channel>
+          </item>
+          <item color="#000000">
+            <category>TRADITIONAL</category>
+            <product>Tamrah Dates-Chocolate</product>
+            <price>Premium Gift</price>
+            <channel>All Channels</channel>
+          </item>
+        </showcases>
+      </content>
+    </slide>
+
+    <!-- Slide 7: Price Ladder -->
+    <slide id="7" type="scale">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#000000</background_color>
+        <layout>price_scale</layout>
+      </design>
+      <content>
+        <title color="#FFFFFF">PRICE ARCHITECTURE</title>
+        <subtitle color="#AAAAAA">SAR per 100g</subtitle>
+        <scale>
+          <tier level="VALUE" price="1.77-3.06" color="#00CED1">
+            <examples>Tasali promo, Lay's bulk</examples>
+          </tier>
+          <tier level="MAINSTREAM" price="7.29-10.63" color="#FFFFFF">
+            <examples>Lay's singles, Galaxy core</examples>
+          </tier>
+          <tier level="PREMIUM" price="14.7-31.95" color="#FF4500">
+            <examples>Galaxy Fusion, Lindt</examples>
+          </tier>
+          <tier level="ULTRA" price="40.87-61.89" color="#FFD700">
+            <examples>Patchi gifts, Think protein</examples>
+          </tier>
+        </scale>
+        <callout color="#FF4500">Singles = 2.4x premium vs bulk</callout>
+      </content>
+    </slide>
+
+    <!-- Slide 8: Channels -->
+    <slide id="8" type="bars">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#FFFFFF</background_color>
+        <layout>channel_bars</layout>
+      </design>
+      <content>
+        <title>DISTRIBUTION</title>
+        <channels>
+          <channel name="HYPERMARKETS" share="~45%" color="#000000">
+            <detail>Carrefour, Lulu, Danube - broadest range</detail>
+          </channel>
+          <channel name="SUPERMARKETS" share="~30%" color="#333333">
+            <detail>Tamimi, Panda - neighborhood</detail>
+          </channel>
+          <channel name="E-COMMERCE" share="5%" growth="+45%" color="#FF4500">
+            <detail>Amazon.sa, Noon - premium/niche</detail>
+          </channel>
+          <channel name="QUICK COMMERCE" share="↑" color="#00CED1">
+            <detail>Nana, Jahez - 15-30 min delivery</detail>
+          </channel>
+        </channels>
+      </content>
+    </slide>
+
+    <!-- Slide 9: Competition -->
+    <slide id="9" type="comparison_table">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#000000</background_color>
+        <layout>bold_table</layout>
+      </design>
+      <content>
+        <title color="#FFFFFF">COMPETITIVE LANDSCAPE</title>
+        <table>
+          <header color="#FF4500">
+            <column>SEGMENT</column>
+            <column>PLAYERS</column>
+            <column>STRATEGY</column>
+            <column>PRICE</column>
+          </header>
+          <rows>
+            <row color="#FFFFFF">
+              <cell>MNC</cell>
+              <cell>Lay's, Galaxy</cell>
+              <cell>Local + Promo</cell>
+              <cell>100</cell>
+            </row>
+            <row color="#00CED1">
+              <cell>LOCAL</cell>
+              <cell>Al Batal, Forno</cell>
+              <cell>Value + Culture</cell>
+              <cell>50</cell>
+            </row>
+            <row color="#FFFFFF">
+              <cell>HERITAGE</cell>
+              <cell>Al Rifai, Patchi</cell>
+              <cell>Quality + Auth</cell>
+              <cell>150-200</cell>
+            </row>
+            <row color="#FFFFFF">
+              <cell>IMPORT</cell>
+              <cell>Lindt, Barebells</cell>
+              <cell>Aspiration</cell>
+              <cell>300-800</cell>
+            </row>
+          </rows>
+        </table>
+      </content>
+    </slide>
+
+    <!-- Slide 10: Ramadan -->
+    <slide id="10" type="impact">
+      <design>
+        <background_style>gradient</background_style>
+        <gradient_colors>#FF4500,#FF6347</gradient_colors>
+        <layout>single_impact</layout>
+      </design>
+      <content>
+        <title color="#FFFFFF">RAMADAN</title>
+        <impact_stat>
+          <value color="#FFFFFF" size="180px">53%</value>
+          <label color="#000000">INCREASE SPENDING &gt;50%</label>
+        </impact_stat>
+        <supporting color="#FFCCCB">
+          <point>39% shop last week before</point>
+          <point>48% prefer large stores</point>
+          <point>Dates + chocolates surge</point>
+        </supporting>
+      </content>
+    </slide>
+
+    <!-- Slide 11: Categories -->
+    <slide id="11" type="quadrant">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#FFFFFF</background_color>
+        <layout>bold_quadrant</layout>
+      </design>
+      <content>
+        <title>CATEGORY SNAPSHOT</title>
+        <quadrants>
+          <quadrant color="#FF4500">
+            <heading>SAVORY</heading>
+            <stat>48-52% promo</stat>
+            <trend>Baked + local</trend>
+          </quadrant>
+          <quadrant color="#000000">
+            <heading>CHOCOLATE</heading>
+            <stat>10.6-40.9</stat>
+            <trend>Premium + gift</trend>
+          </quadrant>
+          <quadrant color="#00CED1">
+            <heading>HEALTHY</heading>
+            <stat>61+ protein</stat>
+            <trend>Quick commerce</trend>
+          </quadrant>
+          <quadrant color="#333333">
+            <heading>TRADITIONAL</heading>
+            <stat>Ramadan peak</stat>
+            <trend>Modern pack</trend>
+          </quadrant>
+        </quadrants>
+      </content>
+    </slide>
+
+    <!-- Slide 12: Future -->
+    <slide id="12" type="roadmap">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#000000</background_color>
+        <layout>bold_roadmap</layout>
+      </design>
+      <content>
+        <title color="#FFFFFF">FUTURE OUTLOOK</title>
+        <phases>
+          <phase label="NOW" color="#FF4500">
+            <item>Health reformulation</item>
+            <item>E-commerce maturation</item>
+            <item>Premiumization</item>
+          </phase>
+          <phase label="NEXT" color="#00CED1">
+            <item>Flavor localization</item>
+            <item>Functional snacking</item>
+            <item>Private label</item>
+          </phase>
+          <phase label="EMERGING" color="#FFFFFF">
+            <item>Sustainability</item>
+            <item>D2C disruption</item>
+            <item>FOP regulation</item>
+          </phase>
+        </phases>
+      </content>
+    </slide>
+
+    <!-- Slide 13: Strategy -->
+    <slide id="13" type="action">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#FFFFFF</background_color>
+        <layout>bold_actions</layout>
+      </design>
+      <content>
+        <title>STRATEGIC IMPERATIVES</title>
+        <actions>
+          <action number="01" color="#FF4500">
+            <title>DUAL TRACK</title>
+            <detail>Mass promos + premium innovation - both essential</detail>
+          </action>
+          <action number="02" color="#00CED1">
+            <title>LOCALIZE</title>
+            <detail>Partner local experts, align with Ramadan/Eid</detail>
+          </action>
+          <action number="03" color="#000000">
+            <title>WIN DIGITAL</title>
+            <detail>Quick commerce focus for premium/niche</detail>
+          </action>
+          <action number="04" color="#333333">
+            <title>PACK SMART</title>
+            <detail>48g singles to 900g sharing - all occasions</detail>
+          </action>
+        </actions>
+      </content>
+    </slide>
+
+    <!-- Slide 14: Closing -->
+    <slide id="14" type="closing">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#000000</background_color>
+        <layout>bold_close</layout>
+      </design>
+      <content>
+        <title color="#FFFFFF">MARKET TRANSFORMED</title>
+        <tagline color="#FF4500">
+          From price-availability to health-premium-digital-cultural
+        </tagline>
+        <final_stats color="#FFFFFF">
+          <stat>
+            <value color="#00CED1">+45%</value>
+            <label>E-commerce</label>
+          </stat>
+          <stat>
+            <value color="#FF4500">62%</value>
+            <label>Health</label>
+          </stat>
+          <stat>
+            <value color="#00CED1">71%</value>
+            <label>Quality</label>
+          </stat>
+        </final_stats>
+        <footer color="#666666">Research Confidence: 80/100</footer>
+      </content>
+    </slide>
+  </slides>
+</presentation>
+

@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<presentation>
+  <metadata>
+    <title>Italy SDA: Technology &amp; Innovation Trends</title>
+    <report_type>market_analysis</report_type>
+    <total_slides>10</total_slides>
+    <color_scheme>tech_purple</color_scheme>
+    <audience>executive</audience>
+  </metadata>
+
+  <slide number="1" type="title" template="title_gradient_background_v4">
+    <design>
+      <background_color>#8E44AD</background_color>
+      <accent_color>#FFFFFF</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title size="48" weight="bold" color="#FFFFFF" align="center">
+        Italy Small Domestic Appliances
+      </title>
+      <subtitle size="24" color="#FFFFFF" align="center">
+        Technology &amp; Innovation Trends
+      </subtitle>
+      <metadata_bar position="bottom">
+        <item>Smart Appliances, IoT, Sustainability</item>
+        <item>December 2025</item>
+      </metadata_bar>
+    </content>
+  </slide>
+
+  <slide number="2" type="executive_summary" template="exec_summary_metric_hero_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#8E44AD</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title size="36" weight="bold" color="#8E44AD">Technology Overview</title>
+      <section position="left">
+        <metric_highlight>
+          <value size="72" weight="bold" color="#8E44AD">20-25%</value>
+          <label size="20" color="#666666">Smart Penetration by 2030</label>
+          <context size="14" color="#999999">Up from ~8-10% in 2024</context>
+        </metric_highlight>
+      </section>
+      <section position="right">
+        <bullet_points style="key_facts">
+          <point icon="trend_up">IoT-enabled products: 15-30% price premium</point>
+          <point icon="target">EU smart home: 13% appliance adoption</point>
+          <point icon="insight">ESPR regulation: durability, reparability focus</point>
+          <point icon="chart">ASP growth: +2-3% annually from tech adoption</point>
+        </bullet_points>
+      </section>
+    </content>
+  </slide>
+
+  <slide number="3" type="comparison" template="comparison_three_column_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#8E44AD</accent_color>
+      <layout>multi_column</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Smart Appliance Innovation by Category</title>
+      <comparison_grid columns="3">
+        <item>
+          <header color="#E74C3C">Kitchen</header>
+          <icon size="48">☕</icon>
+          <details>
+            <point>App-controlled brewing</point>
+            <point>Personalized coffee profiles</point>
+            <point>Remote scheduling</point>
+            <point>Recipe-guided cooking</point>
+            <point>Smart air fryers with apps</point>
+          </details>
+        </item>
+        <item>
+          <header color="#27AE60">Home Care</header>
+          <icon size="48">🤖</icon>
+          <details>
+            <point>LiDAR room mapping</point>
+            <point>AI obstacle avoidance</point>
+            <point>Vacuum + mop hybrids</point>
+            <point>Self-emptying docks</point>
+            <point>Voice assistant integration</point>
+          </details>
+        </item>
+        <item>
+          <header color="#3498DB">Personal Care</header>
+          <icon size="48">🦷</icon>
+          <details>
+            <point>Connected shavers</point>
+            <point>App-based shaving guidance</point>
+            <point>Smart hair dryers</point>
+            <point>Oral care tracking</point>
+            <point>Brushing data sync</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+  </slide>
+
+  <slide number="4" type="key_insight" template="key_insight_centered_v1">
+    <design>
+      <background_color>#E8F6F3</background_color>
+      <accent_color>#27AE60</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <icon size="96">⚡</icon>
+      <title size="40" weight="bold" color="#27AE60" align="center">Energy Efficiency &amp; Eco-Innovation</title>
+      <main_text size="22" color="#333333" align="center">
+        EU Energy Labeling (A-G scale) reinstated March 2021. ESPR regulation entered force July 2024, extending scope to durability, reparability, and recyclability. Italian consumers increasingly prioritize A+++ rated appliances.
+      </main_text>
+      <supporting_metrics>
+        <metric><label>Annual Savings</label><value color="#27AE60">€20-€50</value></metric>
+        <metric><label>Standby Limit</label><value color="#8E44AD">0.5W</value></metric>
+      </supporting_metrics>
+    </content>
+  </slide>
+
+  <slide number="5" type="table_data" template="table_clean_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#8E44AD</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">EU Regulatory Framework Impact</title>
+      <data_table style="striped">
+        <columns>
+          <column>Regulation</column><column>Effective</column><column>Key Requirements</column><column>Italy Impact</column>
+        </columns>
+        <rows>
+          <row highlight="true"><cell>ESPR</cell><cell>July 2024</cell><cell>Durability, reparability, DPPs</cell><cell>Extended lifecycles</cell></row>
+          <row><cell>Energy Labeling</cell><cell>March 2021</cell><cell>A-G scale, EPREL database</cell><cell>Purchase decisions</cell></row>
+          <row><cell>Standby/Off-mode</cell><cell>May 2025</cell><cell>Max 0.5W standby</cell><cell>Design requirements</cell></row>
+          <row><cell>Right-to-Repair</cell><cell>July 2026</cell><cell>Spare parts 7-10 years</cell><cell>Service opportunity</cell></row>
+          <row><cell>Vacuum Ecodesign</cell><cell>2013</cell><cell>&lt;900W power limits</cell><cell>Technology innovation</cell></row>
+        </rows>
+      </data_table>
+    </content>
+  </slide>
+
+  <slide number="6" type="text_visual" template="text_visual_split_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#8E44AD</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold" color="#8E44AD">Digital Product Passports (DPP)</title>
+      <section position="left">
+        <subtitle size="20" weight="bold" color="#8E44AD">What DPPs Provide</subtitle>
+        <bullet_points style="icon_bullets">
+          <point icon="target">Product composition &amp; materials</point>
+          <point icon="target">Spare part availability</point>
+          <point icon="target">Reparability scores</point>
+          <point icon="target">End-of-life recycling instructions</point>
+          <point icon="target">Carbon footprint data</point>
+        </bullet_points>
+      </section>
+      <section position="right">
+        <callout_box style="info" border_color="#8E44AD">
+          <icon>📱</icon>
+          <title>Timeline</title>
+          <text>First DPP working plan for 2025-2030 adoption expected mid-2025. QR codes/RFID tags will provide instant product transparency to Italian consumers.</text>
+        </callout_box>
+      </section>
+    </content>
+  </slide>
+
+  <slide number="7" type="comparison" template="comparison_two_column_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#8E44AD</accent_color>
+      <layout>multi_column</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Smart Adoption: Drivers vs Barriers</title>
+      <comparison_grid columns="2">
+        <item>
+          <header color="#27AE60">Adoption Drivers</header>
+          <details>
+            <point>Convenience (home delivery, remote control)</point>
+            <point>Energy savings via smart optimization</point>
+            <point>Premium pricing for IoT features</point>
+            <point>Voice assistant integration (Alexa, Google)</point>
+            <point>Younger demographic demand</point>
+          </details>
+        </item>
+        <item>
+          <header color="#E74C3C">Adoption Barriers</header>
+          <details>
+            <point>Privacy concerns (data sharing)</point>
+            <point>Connectivity requirements (stable Wi-Fi)</point>
+            <point>20-40% price premium vs conventional</point>
+            <point>Older demographics (40%+ over 50)</point>
+            <point>Perceived complexity</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+  </slide>
+
+  <slide number="8" type="process_flow" template="process_horizontal_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#8E44AD</accent_color>
+      <layout>horizontal</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Technology Adoption Timeline</title>
+      <process_steps direction="horizontal" connector="arrow">
+        <step number="1" color="#E74C3C"><icon>📱</icon><title>2024</title><description>8-10% smart penetration</description></step>
+        <step number="2" color="#F39C12"><icon>🏠</icon><title>2026</title><description>DPP rollout begins</description></step>
+        <step number="3" color="#27AE60"><icon>🔧</icon><title>2026</title><description>Right-to-Repair</description></step>
+        <step number="4" color="#8E44AD"><icon>🤖</icon><title>2030</title><description>20-25% smart share</description></step>
+      </process_steps>
+    </content>
+  </slide>
+
+  <slide number="9" type="takeaways" template="takeaways_numbered_list_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#8E44AD</accent_color>
+      <layout>centered_list</layout>
+    </design>
+    <content>
+      <title size="36" weight="bold">Technology Takeaways</title>
+      <takeaway_list style="numbered_highlights">
+        <takeaway number="1"><heading color="#8E44AD">Smart Growth</heading><text>IoT-enabled appliances growing from 8-10% to 20-25% by 2030, driving +2-3% annual ASP growth</text></takeaway>
+        <takeaway number="2"><heading color="#27AE60">Regulatory Push</heading><text>ESPR and Right-to-Repair reshape product design; durability and reparability become competitive factors</text></takeaway>
+        <takeaway number="3"><heading color="#E74C3C">DPP Transparency</heading><text>Digital Product Passports (2025-2030) enhance consumer transparency and support circular economy</text></takeaway>
+        <takeaway number="4"><heading color="#3498DB">Energy Efficiency</heading><text>A+++ rated appliances save €20-€50/year; Italian consumers prioritizing energy labels</text></takeaway>
+      </takeaway_list>
+    </content>
+  </slide>
+
+  <slide number="10" type="closing" template="closing_simple_v1">
+    <design>
+      <background_color>#8E44AD</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title size="64" weight="bold" color="#FFFFFF" align="center">Questions?</title>
+      <subtitle size="28" color="#FFFFFF" align="center">Thank you</subtitle>
+    </content>
+  </slide>
+
+</presentation>

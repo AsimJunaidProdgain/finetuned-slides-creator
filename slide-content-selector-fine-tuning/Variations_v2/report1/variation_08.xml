@@ -1,0 +1,195 @@
+<presentation>
+  <metadata>
+    <title>Global Retail Fuels Value Pool: Motor Gasoline and Diesel (2000-2050)</title>
+    <total_slides>12</total_slides>
+  </metadata>
+
+  <slide number="1" type="title">
+# Global Retail Fuels Value Pool
+
+**Forecast Scenarios: 2025-2050**
+
+- Base: IEA Stated Policies Scenario (STEPS)
+- Alternatives: OPEC, APS, Net Zero
+- Focus: Scenario drivers and implications
+  </slide>
+
+  <slide number="2" type="executive_summary">
+## Executive Summary
+
+**$3.76T Today → $0.38T to $7.96T by 2050**
+
+### The Challenge
+
+- 📊 **21× range** between best and worst case scenarios
+- 🎯 STEPS base case: **$5.81T** (+55%)
+- ⚠️ Volume peak **2028-2030**, then structural decline
+- 🔑 2025-2035 policy decisions determine trajectory
+
+> Which future unfolds depends on choices made in the next decade
+
+*Source: IEA WEO 2024, OPEC WOO 2025*
+  </slide>
+
+  <slide number="3" type="key_insight">
+## Why Forecasts Diverge
+
+> The 21× range ($0.38T to $7.96T) reflects fundamental uncertainty about **five key variables:**
+
+1. ⚡ **EV Technology Costs** — Battery prices, charging speed
+2. 📜 **Policy Stringency** — ICE bans, carbon prices, ZEV mandates
+3. 👥 **Consumer Behavior** — Adoption rates, vehicle preferences
+4. 🔬 **Alternative Fuels** — Hydrogen, synthetic fuels viability
+5. 📈 **Economic Growth** — Emerging market trajectories
+
+No scenario is "right" — reality will be shaped by decisions yet to be made.
+  </slide>
+
+  <slide number="4" type="comparison">
+## The Four Scenarios Explained
+
+| Scenario | Worldview | 2050 Volume | 2050 Value |
+|----------|-----------|-------------|------------|
+| 🟢 **OPEC** | Business continues | 3.90T L | $7.96T |
+| 🔵 **STEPS** | Current path holds | 2.65T L | $5.81T |
+| 🟡 **APS** | Pledges delivered | 1.49T L | $2.80T |
+| 🔴 **NZE** | Climate crisis solved | 0.20T L | $0.38T |
+
+> Each represents a coherent but different future
+
+*Source: IEA WEO 2024, OPEC WOO 2025*
+  </slide>
+
+  <slide number="5" type="table_data">
+## OPEC Main Case: Optimistic View
+
+| Metric | 2024 | 2030 | 2040 | 2050 |
+|--------|------|------|------|------|
+| Volume (T L) | 3.26 | 3.60 | 3.85 | 3.90 |
+| Value ($T) | 3.76 | 5.02 | 6.84 | 7.96 |
+
+### Key Assumptions
+
+- EV adoption slower than expected (cost, infrastructure)
+- Emerging market demand strong (+2.1B vehicles by 2050)
+- No major new climate policies beyond current
+- Oil prices moderate, supporting demand
+
+> Implies continued volume growth through 2050
+  </slide>
+
+  <slide number="6" type="table_data">
+## IEA STEPS: Base Case
+
+| Metric | 2024 | 2030 | 2040 | 2050 |
+|--------|------|------|------|------|
+| Volume (T L) | 3.26 | 3.30 | 2.86 | 2.65 |
+| Value ($T) | 3.76 | 4.42 | 4.89 | 5.81 |
+
+### Key Assumptions
+
+- Current policies fully implemented
+- EV sales reach 40% share by 2040
+- 2.5%/year nominal price growth
+- Volume peaks ~2029, then gradual decline
+
+> Represents "current trajectory" without major policy shifts
+
+*Source: IEA WEO 2024*
+  </slide>
+
+  <slide number="7" type="table_data">
+## IEA APS: Climate Pledges Delivered
+
+| Metric | 2024 | 2030 | 2040 | 2050 |
+|--------|------|------|------|------|
+| Volume (T L) | 3.26 | 2.90 | 1.95 | 1.49 |
+| Value ($T) | 3.76 | 3.98 | 3.32 | 2.80 |
+
+### Key Assumptions
+
+- All NDCs (Nationally Determined Contributions) met
+- EV sales reach 70% share by 2040
+- Aggressive efficiency standards enforced
+- Carbon pricing expands globally
+
+> Represents governments doing what they promised
+  </slide>
+
+  <slide number="8" type="table_data">
+## IEA Net Zero: 1.5°C Pathway
+
+| Metric | 2024 | 2030 | 2040 | 2050 |
+|--------|------|------|------|------|
+| Volume (T L) | 3.26 | 2.30 | 0.75 | 0.20 |
+| Value ($T) | 3.76 | 3.14 | 1.46 | 0.38 |
+
+### Key Assumptions
+
+- Road transport nearly fully electrified
+- Remaining fuel: aviation, marine, niche applications
+- Unprecedented policy shift in next 5 years
+- Carbon prices reach $250+/ton
+
+> Represents radical transformation; residual market only
+
+*Source: IEA WEO 2024 NZE*
+  </slide>
+
+  <slide number="9" type="data_visualization">
+## Visual: Scenario Trajectories
+
+| Year | OPEC | STEPS | APS | NZE |
+|------|------|-------|-----|-----|
+| 2024 | $3.76T | $3.76T | $3.76T | $3.76T |
+| 2030 | $5.02T | $4.42T | $3.98T | $3.14T |
+| 2040 | $6.84T | $4.89T | $3.32T | $1.46T |
+| 2050 | $7.96T | $5.81T | $2.80T | $0.38T |
+
+**Divergence accelerates post-2030** — policy decisions in 2025-2030 window are critical
+
+> By 2030: 1.6× spread | By 2040: 4.7× spread | By 2050: **21× spread**
+  </slide>
+
+  <slide number="10" type="comparison">
+## Scenario Decision Points
+
+| Factor | OPEC/STEPS | APS | NZE |
+|--------|------------|-----|-----|
+| **ICE Bans by 2035** | Limited | Some major markets | Most markets |
+| **Carbon Price 2030** | <$50/ton | $75-100/ton | $150+/ton |
+| **EV Share 2030** | 20-25% | 35-40% | 50%+ |
+| **Charging Infrastructure** | Market-led | Policy-supported | Massive public investment |
+
+> 💡 Watch these indicators to gauge which scenario is unfolding
+  </slide>
+
+  <slide number="11" type="recommendations">
+## Strategic Implications by Scenario
+
+### If OPEC/STEPS Unfolds
+
+- Volume growth continues → Invest in capacity
+- Emerging markets key → Geographic expansion
+- Gradual transition → Time to adapt
+
+### If APS/NZE Unfolds
+
+- Rapid decline → Diversify revenue now
+- Stranded asset risk → Limit capital commitments
+- Alternative fuels → Explore hydrogen, EV charging
+
+> 🎯 Hedge across scenarios; monitor policy signals closely
+  </slide>
+
+  <slide number="12" type="closing">
+# Questions?
+
+**Thank You**
+
+*Forecast confidence: 75/100 (2030) → 60/100 (2050)*
+*Scenario range more reliable than point estimates*
+  </slide>
+
+</presentation>
+

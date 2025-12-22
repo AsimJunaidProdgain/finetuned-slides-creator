@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<presentation>
+  <metadata>
+    <title>Europe Bakery Market Analysis</title>
+    <subtitle>EU27 + UK, 2019-2029</subtitle>
+    <report_type>market_analysis</report_type>
+    <total_slides>10</total_slides>
+    <color_scheme>teal_modern</color_scheme>
+    <audience>executive</audience>
+    <slide_dimensions>
+      <width>1920</width>
+      <height>1080</height>
+      <aspect_ratio>16:9</aspect_ratio>
+    </slide_dimensions>
+  </metadata>
+
+  <!-- Slide 1: Title -->
+  <slide number="1" type="title" template="title_teal_v7">
+    <design>
+      <background_gradient>
+        <start_color>#115E59</start_color>
+        <end_color>#0D9488</end_color>
+        <direction>135deg</direction>
+      </background_gradient>
+      <accent_color>#5EEAD4</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title x="80" y="350" width="1760" height="150" size="54" weight="bold" color="#FFFFFF" align="center">
+        European Bakery Market
+      </title>
+      <subtitle x="80" y="520" width="1760" height="80" size="22" color="#99F6E4" align="center">
+        EU27 + UK Strategic Analysis | 2019-2029
+      </subtitle>
+      <divider x="760" y="650" width="400" height="3" color="#5EEAD4"/>
+      <key_stat x="660" y="720" width="600" height="100" background="#FFFFFF15" border_radius="12">
+        <value size="36" weight="bold" color="#FFFFFF">€183.7 Billion</value>
+        <label size="14" color="#99F6E4">2024 Market Value</label>
+      </key_stat>
+    </content>
+  </slide>
+
+  <!-- Slide 2: Executive Summary -->
+  <slide number="2" type="executive_summary" template="exec_summary_teal_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#115E59</accent_color>
+      <layout>metrics_grid</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="32" weight="bold" color="#115E59">
+        Market At a Glance
+      </title>
+      <metrics_grid x="80" y="160" width="1760" height="280" columns="4">
+        <metric x="80" y="160" width="400" height="250" background="#CCFBF1" border_radius="12">
+          <value size="42" weight="bold" color="#115E59">€183.7B</value>
+          <label size="13" color="#0F766E">2024 Value</label>
+        </metric>
+        <metric x="520" y="160" width="400" height="250" background="#99F6E4" border_radius="12">
+          <value size="42" weight="bold" color="#115E59">€213B</value>
+          <label size="13" color="#0F766E">2029 Forecast</label>
+        </metric>
+        <metric x="960" y="160" width="400" height="250" background="#DCFCE7" border_radius="12">
+          <value size="42" weight="bold" color="#16A34A">3.0%</value>
+          <label size="13" color="#166534">CAGR</label>
+        </metric>
+        <metric x="1400" y="160" width="400" height="250" background="#FEF3C7" border_radius="12">
+          <value size="42" weight="bold" color="#D97706">76%</value>
+          <label size="13" color="#92400E">Top 5 Share</label>
+        </metric>
+      </metrics_grid>
+      <findings x="80" y="480" width="1760" height="440" background="#F0FDFA" border_left="4" border_color="#0D9488" border_radius="8">
+        <title size="18" weight="bold" color="#115E59">Key Market Dynamics</title>
+        <bullet_points columns="2" color="#374151">
+          <point icon="▸">Germany, France, UK, Italy, Spain = 76% of total value</point>
+          <point icon="▸">Bread dominates: 43-47% (€79-86B)</point>
+          <point icon="▸">Channel: Packaged 52-57%, Artisan 28-33%, Foodservice 13-18%</point>
+          <point icon="▸">Private label: 39% grocery share, squeezing mid-tier brands</point>
+          <point icon="▸">Real volume CAGR only 0.2% — growth is price-driven</point>
+          <point icon="▸">Morning goods fastest growing (+4.5-5.5% CAGR)</point>
+        </bullet_points>
+      </findings>
+    </content>
+  </slide>
+
+  <!-- Slide 3: Geographic Distribution -->
+  <slide number="3" type="data_visualization" template="country_cards_teal_v1">
+    <design>
+      <background_color>#F0FDFA</background_color>
+      <accent_color>#115E59</accent_color>
+      <layout>horizontal_cards</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="32" weight="bold" color="#115E59">
+        Top 5 Markets (76% of Value)
+      </title>
+      <country_cards x="80" y="180" width="1760" height="760" layout="horizontal">
+        <card rank="1" x="80" y="180" width="320" height="680" background="#115E59" border_radius="12">
+          <flag size="40">🇩🇪</flag>
+          <country size="18" weight="bold" color="#FFFFFF">Germany</country>
+          <value size="28" weight="bold" color="#5EEAD4">€38-42B</value>
+          <share size="14" color="#99F6E4">21-23%</share>
+          <highlight size="11" color="#CCFBF1">3,200+ bread varieties</highlight>
+        </card>
+        <card rank="2" x="420" y="180" width="320" height="680" background="#0F766E" border_radius="12">
+          <flag size="40">🇫🇷</flag>
+          <country size="18" weight="bold" color="#FFFFFF">France</country>
+          <value size="28" weight="bold" color="#5EEAD4">€32-36B</value>
+          <share size="14" color="#99F6E4">17-20%</share>
+          <highlight size="11" color="#CCFBF1">28,525 artisan bakeries</highlight>
+        </card>
+        <card rank="3" x="760" y="180" width="320" height="680" background="#0D9488" border_radius="12">
+          <flag size="40">🇬🇧</flag>
+          <country size="18" weight="bold" color="#FFFFFF">UK</country>
+          <value size="28" weight="bold" color="#5EEAD4">€23-26B</value>
+          <share size="14" color="#99F6E4">13-14%</share>
+          <highlight size="11" color="#CCFBF1">70-75% packaged retail</highlight>
+        </card>
+        <card rank="4" x="1100" y="180" width="320" height="680" background="#14B8A6" border_radius="12">
+          <flag size="40">🇮🇹</flag>
+          <country size="18" weight="bold" color="#115E59">Italy</country>
+          <value size="28" weight="bold" color="#115E59">€22-25B</value>
+          <share size="14" color="#0F766E">12-14%</share>
+          <highlight size="11" color="#0F766E">Regional PDO products</highlight>
+        </card>
+        <card rank="5" x="1440" y="180" width="320" height="680" background="#5EEAD4" border_radius="12">
+          <flag size="40">🇪🇸</flag>
+          <country size="18" weight="bold" color="#115E59">Spain</country>
+          <value size="28" weight="bold" color="#115E59">€16-19B</value>
+          <share size="14" color="#0F766E">9-10%</share>
+          <highlight size="11" color="#0F766E">Frozen dough hub</highlight>
+        </card>
+      </country_cards>
+    </content>
+  </slide>
+
+  <!-- Slide 4: Product &amp; Channel -->
+  <slide number="4" type="comparison" template="dual_analysis_teal_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#115E59</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="32" weight="bold" color="#115E59">
+        Market Structure
+      </title>
+      <section x="80" y="170" width="840" height="780" position="left">
+        <section_title size="18" weight="bold" color="#0F766E">Product Categories</section_title>
+        <category_cards x="50" y="50" width="740" height="680">
+          <card x="0" y="0" width="740" height="125" background="#115E59" border_radius="8">
+            <name size="15" weight="bold" color="#5EEAD4">Bread (43-47%)</name>
+            <value size="13" color="#99F6E4">€79-86B | Mature, health innovation</value>
+          </card>
+          <card x="0" y="140" width="740" height="125" background="#0F766E" border_radius="8">
+            <name size="15" weight="bold" color="#5EEAD4">Cakes &amp; Pastries (25-28%)</name>
+            <value size="13" color="#99F6E4">€46-51B | Premium, artisan strength</value>
+          </card>
+          <card x="0" y="280" width="740" height="125" background="#0D9488" border_radius="8">
+            <name size="15" weight="bold" color="#FFFFFF">Biscuits (18-21%)</name>
+            <value size="13" color="#CCFBF1">€33-39B | Brand-dominated</value>
+          </card>
+          <card x="0" y="420" width="740" height="125" background="#DCFCE7" border_radius="8">
+            <name size="15" weight="bold" color="#16A34A">Morning Goods (5-7%)</name>
+            <value size="13" color="#166534">€9-13B | FASTEST GROWTH ↑</value>
+          </card>
+          <card x="0" y="560" width="740" height="110" background="#F1F5F9" border_radius="8">
+            <name size="15" weight="bold" color="#475569">Frozen/Savory (3-5%)</name>
+            <value size="13" color="#64748B">€6-9B | In-store enabler</value>
+          </card>
+        </category_cards>
+      </section>
+      <section x="960" y="170" width="840" height="780" position="right">
+        <section_title size="18" weight="bold" color="#0F766E">Distribution Channels</section_title>
+        <channel_cards x="50" y="50" width="740" height="680">
+          <card x="0" y="0" width="740" height="200" background="#CCFBF1" border_radius="8">
+            <share size="36" weight="bold" color="#115E59">52-57%</share>
+            <name size="16" weight="bold" color="#0F766E">Packaged Retail</name>
+            <value size="13" color="#0D9488">€96-105B | PL 39%+ share</value>
+          </card>
+          <card x="0" y="230" width="740" height="200" background="#99F6E4" border_radius="8">
+            <share size="36" weight="bold" color="#115E59">28-33%</share>
+            <name size="16" weight="bold" color="#0F766E">Artisan/In-Store</name>
+            <value size="13" color="#0D9488">€51-61B | FR/DE strong</value>
+          </card>
+          <card x="0" y="460" width="740" height="200" background="#5EEAD4" border_radius="8">
+            <share size="36" weight="bold" color="#115E59">13-18%</share>
+            <name size="16" weight="bold" color="#0F766E">Foodservice</name>
+            <value size="13" color="#0D9488">€24-33B | Recovering</value>
+          </card>
+        </channel_cards>
+      </section>
+    </content>
+  </slide>
+
+  <!-- Slide 5: Competitive Landscape -->
+  <slide number="5" type="table_data" template="table_teal_v1">
+    <design>
+      <background_color>#F0FDFA</background_color>
+      <accent_color>#115E59</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="32" weight="bold" color="#115E59">
+        Competitive Landscape
+      </title>
+      <subtitle x="80" y="130" width="1760" height="40" size="16" color="#0F766E">
+        Fragmented: No player &gt;5% pan-European share
+      </subtitle>
+      <data_table x="80" y="200" width="1760" height="500" style="teal">
+        <header background="#115E59" color="#FFFFFF">
+          <column width="25%">Company</column>
+          <column width="18%">Revenue</column>
+          <column width="22%">Geography</column>
+          <column width="35%">Strength</column>
+        </header>
+        <rows alternate="#CCFBF1,#FFFFFF">
+          <row>
+            <cell weight="bold" color="#115E59">Lantmännen Unibake</cell>
+            <cell color="#0F766E">€1.53B</cell>
+            <cell color="#374151">Pan-European</cell>
+            <cell color="#374151">Bake-off technology leader</cell>
+          </row>
+          <row>
+            <cell weight="bold" color="#115E59">La Lorraine</cell>
+            <cell color="#0F766E">€1.46B</cell>
+            <cell color="#374151">Benelux + CEE</cell>
+            <cell color="#374151">Artisan-style frozen/fresh</cell>
+          </row>
+          <row>
+            <cell weight="bold" color="#115E59">Harry-Brot</cell>
+            <cell color="#0F766E">€1.41B</cell>
+            <cell color="#374151">Germany</cell>
+            <cell color="#374151">&gt;40% German SB-bread</cell>
+          </row>
+          <row>
+            <cell weight="bold" color="#115E59">Europastry</cell>
+            <cell color="#0F766E">€1.35B</cell>
+            <cell color="#374151">Spain + Global</cell>
+            <cell color="#374151">Frozen dough specialist</cell>
+          </row>
+        </rows>
+      </data_table>
+      <artisan_summary x="80" y="730" width="1760" height="180" background="#115E59" border_radius="12">
+        <title size="16" weight="bold" color="#5EEAD4">Artisan Sector</title>
+        <stats columns="3">
+          <stat country="🇫🇷 France" value="28,525 enterprises" color="#FFFFFF"/>
+          <stat country="🇩🇪 Germany" value="8,912 craft bakeries" color="#FFFFFF"/>
+          <stat country="DE Turnover" value="€17.9B (2024)" color="#5EEAD4"/>
+        </stats>
+      </artisan_summary>
+    </content>
+  </slide>
+
+  <!-- Slide 6: Key Trends -->
+  <slide number="6" type="text_visual" template="trends_teal_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#115E59</accent_color>
+      <layout>grid</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="32" weight="bold" color="#115E59">
+        Transformative Market Trends
+      </title>
+      <trend_grid x="80" y="170" width="1760" height="780" columns="3">
+        <trend x="80" y="170" width="540" height="370" background="#CCFBF1" border_radius="12">
+          <icon size="32">📈</icon>
+          <title size="15" weight="bold" color="#115E59">Private Label Surge</title>
+          <text size="13" color="#0F766E">39% grocery share; 50%+ German bread. Mid-tier squeezed.</text>
+        </trend>
+        <trend x="660" y="170" width="540" height="370" background="#DCFCE7" border_radius="12">
+          <icon size="32">🌾</icon>
+          <title size="15" weight="bold" color="#16A34A">Health &amp; Whole Grain</title>
+          <text size="13" color="#166534">30%+ Germany share. Fiber focus. Protein enrichment emerging.</text>
+        </trend>
+        <trend x="1240" y="170" width="540" height="370" background="#FEF3C7" border_radius="12">
+          <icon size="32">🥖</icon>
+          <title size="15" weight="bold" color="#D97706">Sourdough Mainstream</title>
+          <text size="13" color="#92400E">From niche to mass-market. Industrial scale feasible.</text>
+        </trend>
+        <trend x="80" y="560" width="540" height="370" background="#E0F2FE" border_radius="12">
+          <icon size="32">🏪</icon>
+          <title size="15" weight="bold" color="#0284C7">In-Store Quality</title>
+          <text size="13" color="#0369A1">Supermarkets closing artisan gap via premium frozen dough.</text>
+        </trend>
+        <trend x="660" y="560" width="540" height="370" background="#F3E8FF" border_radius="12">
+          <icon size="32">♻️</icon>
+          <title size="15" weight="bold" color="#7C3AED">Sustainability</title>
+          <text size="13" color="#6B21A8">EU PPWR mandating recyclable packaging solutions.</text>
+        </trend>
+        <trend x="1240" y="560" width="540" height="370" background="#FEE2E2" border_radius="12">
+          <icon size="32">🍬</icon>
+          <title size="15" weight="bold" color="#DC2626">Sugar Reduction</title>
+          <text size="13" color="#991B1B">UK 20% target. Now baseline expectation.</text>
+        </trend>
+      </trend_grid>
+    </content>
+  </slide>
+
+  <!-- Slide 7: Forecast -->
+  <slide number="7" type="data_visualization" template="forecast_teal_v1">
+    <design>
+      <background_color>#F0FDFA</background_color>
+      <accent_color>#115E59</accent_color>
+      <layout>chart_with_scenarios</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="32" weight="bold" color="#115E59">
+        2025-2029 Market Forecast
+      </title>
+      <visualization type="area_chart" x="100" y="180" width="1200" height="500">
+        <chart_style>
+          <line_color>#115E59</line_color>
+          <area_fill>#99F6E4</area_fill>
+        </chart_style>
+        <data_series name="Base Case">
+          <point x="2024" y="183.7" label="€183.7B"/>
+          <point x="2025" y="189.0"/>
+          <point x="2026" y="194.5"/>
+          <point x="2027" y="200.3"/>
+          <point x="2028" y="206.5"/>
+          <point x="2029" y="213.0" label="€213B"/>
+        </data_series>
+      </visualization>
+      <scenarios x="1340" y="180" width="500" height="500">
+        <scenario x="0" y="0" width="500" height="150" background="#DCFCE7" border_radius="8">
+          <name size="14" weight="bold" color="#166534">AGGRESSIVE</name>
+          <value size="24" weight="bold" color="#16A34A">€220-228B</value>
+          <cagr size="12" color="#14532D">3.7-4.4% CAGR</cagr>
+        </scenario>
+        <scenario x="0" y="175" width="500" height="150" background="#115E59" border_radius="8">
+          <name size="14" weight="bold" color="#5EEAD4">BASE CASE</name>
+          <value size="24" weight="bold" color="#FFFFFF">€213B</value>
+          <cagr size="12" color="#99F6E4">3.0% CAGR</cagr>
+        </scenario>
+        <scenario x="0" y="350" width="500" height="150" background="#FEE2E2" border_radius="8">
+          <name size="14" weight="bold" color="#991B1B">CONSERVATIVE</name>
+          <value size="24" weight="bold" color="#DC2626">€200-205B</value>
+          <cagr size="12" color="#7F1D1D">2.1-2.3% CAGR</cagr>
+        </scenario>
+      </scenarios>
+      <growth_drivers x="100" y="720" width="1720" height="200" background="#FFFFFF" border_radius="12">
+        <title size="16" weight="bold" color="#115E59">Fastest Growth Segments</title>
+        <segments columns="4">
+          <segment name="Morning Goods" cagr="+4.5-5.5%" color="#16A34A"/>
+          <segment name="Functional Bread" cagr="+4.0-5.0%" color="#22C55E"/>
+          <segment name="CEE Markets" cagr="+4.0-5.5%" color="#4ADE80"/>
+          <segment name="Frozen Bakery" cagr="+3.5-4.5%" color="#86EFAC"/>
+        </segments>
+      </growth_drivers>
+    </content>
+  </slide>
+
+  <!-- Slide 8: Strategic Imperatives -->
+  <slide number="8" type="takeaways" template="takeaways_teal_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#115E59</accent_color>
+      <layout>numbered_cards</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="32" weight="bold" color="#115E59">
+        Strategic Imperatives
+      </title>
+      <takeaway_cards x="80" y="170" width="1760" height="780" columns="2">
+        <card x="80" y="170" width="840" height="370" background="#CCFBF1" border_radius="12">
+          <number size="48" weight="bold" color="#115E59">01</number>
+          <title size="17" weight="bold" color="#0F766E">Value-Premium Bifurcation</title>
+          <text size="13" color="#115E59">Market polarizing. 39% private label squeezing middle. Position at value OR premium.</text>
+        </card>
+        <card x="960" y="170" width="840" height="370" background="#DCFCE7" border_radius="12">
+          <number size="48" weight="bold" color="#16A34A">02</number>
+          <title size="17" weight="bold" color="#166534">Health-Functional Innovation</title>
+          <text size="13" color="#14532D">Volume growth requires new occasions. Protein (10-15g), blood glucose, digestive health.</text>
+        </card>
+        <card x="80" y="560" width="840" height="370" background="#E0F2FE" border_radius="12">
+          <number size="48" weight="bold" color="#0284C7">03</number>
+          <title size="17" weight="bold" color="#0369A1">Digitalize Artisan</title>
+          <text size="13" color="#075985">Omnichannel, subscriptions, delivery. Technology enables craft.</text>
+        </card>
+        <card x="960" y="560" width="840" height="370" background="#F3E8FF" border_radius="12">
+          <number size="48" weight="bold" color="#7C3AED">04</number>
+          <title size="17" weight="bold" color="#6B21A8">Consolidate or Specialize</title>
+          <text size="13" color="#7C3AED">Mid-sized: merge for scale OR retreat to niches.</text>
+        </card>
+      </takeaway_cards>
+    </content>
+  </slide>
+
+  <!-- Slide 9: Closing -->
+  <slide number="9" type="closing" template="closing_teal_v1">
+    <design>
+      <background_gradient>
+        <start_color>#115E59</start_color>
+        <end_color>#0D9488</end_color>
+        <direction>135deg</direction>
+      </background_gradient>
+      <accent_color>#5EEAD4</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <divider x="760" y="350" width="400" height="3" color="#5EEAD4"/>
+      <title x="80" y="400" width="1760" height="120" size="56" weight="bold" color="#FFFFFF" align="center">
+        Questions?
+      </title>
+      <subtitle x="80" y="560" width="1760" height="80" size="18" color="#99F6E4" align="center">
+        Europe Bakery Market | EU27 + UK
+      </subtitle>
+      <closing_stat x="660" y="700" width="600" height="100" background="#FFFFFF20" border_radius="12">
+        <text size="22" weight="bold" color="#FFFFFF" align="center">€183.7B → €213B (2024-2029)</text>
+      </closing_stat>
+    </content>
+  </slide>
+
+</presentation>
+

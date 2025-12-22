@@ -1,0 +1,201 @@
+<presentation>
+  <metadata>
+    <title>myRA AI Market Size Analysis: TAM, SAM, SOM for AI-Powered Enterprise Research Platforms</title>
+    <total_slides>13</total_slides>
+  </metadata>
+
+  <slide number="1" type="title">
+# myRA AI Market Size Analysis
+
+**Comprehensive TAM/SAM/SOM Assessment**
+
+- Scope: AI-Powered Enterprise Research
+- Geography: NA, Europe, Middle East
+- Target: 500+ Employee Organizations
+  </slide>
+
+  <slide number="2" type="executive_summary">
+## Executive Summary
+
+**$6.2B TAM** | **$2.6B SAM** | **$86M SOM (Y3)**
+
+### Market Structure
+
+| Category | Size | Players |
+|----------|------|---------|
+| **AI-Native Platforms** | $500M-1B | AlphaSense, myRA |
+| **Traditional MR Subs** | $5-6B | Gartner, Forrester, IDC |
+
+### 5-Year Outlook
+
+- TAM grows to **$10.44B** by 2030 (10.9% CAGR)
+- SAM grows to **$7.56B** by 2030 (24.1% CAGR)
+- SOM target **$255M** by 2030 (3.4% market share)
+
+*Source: Company filings, Statistics Canada, Eurostat*
+  </slide>
+
+  <slide number="3" type="section_divider">
+# TAM: Total Addressable Market
+
+**$6.22 Billion Across 113,750 Organizations**
+  </slide>
+
+  <slide number="4" type="data_visualization">
+## TAM Geographic Breakdown
+
+| Region | Organizations | TAM | Avg ACV | % Share |
+|--------|---------------|-----|---------|---------|
+| 🇺🇸 **North America** | 64,700 | $3.50B | $54.1K | 56% |
+| 🇪🇺 **Europe** | 45,800 | $2.52B | $55.0K | 41% |
+| 🌍 **Middle East** | 3,250 | $0.20B | $62.5K | 3% |
+| **Total** | 113,750 | $6.22B | $54.7K | 100% |
+
+### Key Markets
+
+- **USA:** $3.28B (94% of NA)
+- **UK:** $650M (26% of EU)
+- **Germany:** $520M (21% of EU)
+- **Saudi Arabia:** $95M (47% of ME)
+
+*Source: Statistics Canada, UK ONS, GDP estimates*
+  </slide>
+
+  <slide number="5" type="comparison">
+## TAM by Customer Segment
+
+| Segment | Orgs | Avg ACV | TAM | Characteristics |
+|---------|------|---------|-----|-----------------|
+| **Corporates** | 98K | $50K | $4.94B | Volume play, 6-20 seats |
+| **Banks/FI** | 9.7K | $83K | $0.80B | M&A, sector research |
+| **Consulting** | 1K | $243K | $0.24B | Premium, 25-60 seats |
+| **Other** | 4.8K | $40K | $0.19B | Govt contractors |
+| **PE/VC** | 225 | $219K | $0.05B | Due diligence focus |
+
+> **Volume vs Value:** Corporates 86% of orgs but consulting/PE command 4-5× ACVs
+
+*Source: FEACO, Invest Europe, regulatory data*
+  </slide>
+
+  <slide number="6" type="section_divider">
+# SAM: Serviceable Addressable Market
+
+**$2.57 Billion (41.3% of TAM)**
+  </slide>
+
+  <slide number="7" type="data_visualization">
+## SAM Filtering Process
+
+| Step | Filter | Universe | Reduction |
+|------|--------|----------|-----------|
+| 1 | Start with TAM | 113,750 orgs | — |
+| 2 | Research Function | 55,365 orgs | -51% |
+| 3 | AI Readiness | 40,000 orgs | -28% |
+| 4 | Segment Adjustment | 47,685 orgs | +19% |
+
+### Research Function Prevalence
+
+| Size | Prevalence | Rationale |
+|------|------------|-----------|
+| Mid-Market | 45% | Leaner organizations |
+| Enterprise | 85% | Near-universal |
+
+### AI Readiness by Region
+
+| Region | Rate | Change by 2030 |
+|--------|------|----------------|
+| NA | 75% | → 92% |
+| Europe | 70% | → 91% |
+| ME | 60% | → 85% |
+
+*Source: Eurostat, McKinsey, Census BTOS*
+  </slide>
+
+  <slide number="8" type="comparison">
+## SAM by Segment
+
+| Segment | TAM Orgs | SAM Orgs | Rate | SAM Value |
+|---------|----------|----------|------|-----------|
+| **Consulting** | 1,000 | 900 | 90% | $218M |
+| **PE/VC** | 225 | 200 | 89% | $44M |
+| **Banks/FI** | 9,700 | 5,100 | 53% | $422M |
+| **Corporates** | 98,025 | 40,685 | 42% | $2,051M |
+| **Other** | 4,800 | 800 | 17% | $32M |
+
+> Premium segments have **highest addressability** (85-90%); corporates lowest (42%)
+
+*Source: Calculated from TAM filters*
+  </slide>
+
+  <slide number="9" type="section_divider">
+# SOM: Serviceable Obtainable Market
+
+**$85.7M Year 3 | 1,590 Customers | 3.3% Share**
+  </slide>
+
+  <slide number="10" type="data_visualization">
+## SOM Triple Validation
+
+| Method | Calculation | Result |
+|--------|-------------|--------|
+| **Market Share** | 3.3% × $2.6B SAM | $85.7M |
+| **GTM Capacity** | 20 AEs × $750K × 75% | $75-95M |
+| **Customer Count** | 1,590 × $54K ACV | $86M |
+
+### AlphaSense Benchmark
+
+| Metric | AlphaSense | myRA Y3 |
+|--------|------------|---------|
+| SAM Share | 19.5% | 3.3% |
+| ARR | $500M | $86M |
+| Customers | 6,500 | 1,590 |
+
+> 3.3% market share is achievable for new entrant — AlphaSense took 19.5% over 10+ years
+
+*Source: AlphaSense press release, SaaS benchmarks*
+  </slide>
+
+  <slide number="11" type="data_visualization">
+## 5-Year SOM Trajectory
+
+| Year | Customers | New | Churn | ARR | Share |
+|------|-----------|-----|-------|-----|-------|
+| 2025 | 480 | 480 | 0 | $26M | 1.0% |
+| 2026 | 890 | 480 | 70 | $48M | 1.5% |
+| 2027 | 1,590 | 810 | 110 | $86M | 3.3% |
+| 2028 | 2,270 | 840 | 160 | $122M | 2.5% |
+| 2029 | 3,350 | 1,250 | 170 | $180M | 3.0% |
+| 2030 | 4,730 | 1,550 | 170 | $255M | 3.4% |
+
+*Note: Share % varies as SAM expands faster than SOM initially*
+
+*Source: GTM capacity model*
+  </slide>
+
+  <slide number="12" type="takeaways">
+## Key Takeaways
+
+1. 📊 **$6.22B TAM** — validated against AlphaSense $77K ACV benchmark
+
+2. 🎯 **$2.57B SAM** — 41% addressable after research + AI filters
+
+3. 💰 **$85.7M SOM** (Y3) — triple-validated (share, GTM, customer)
+
+4. 🏢 **Premium segments** — consulting/PE have 85-90% addressability
+
+5. 📈 **SAM growing 24% CAGR** — AI adoption is primary driver
+
+6. 🌍 **NA 56%, Europe 41%** — concentrate initial GTM here
+  </slide>
+
+  <slide number="13" type="closing">
+# Questions?
+
+**Thank You**
+
+*Confidence: 64/100*
+*Key assumption: AI adoption trajectory continues*
+  </slide>
+
+</presentation>
+

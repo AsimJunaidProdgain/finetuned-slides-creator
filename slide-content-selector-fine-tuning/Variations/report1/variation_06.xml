@@ -1,0 +1,723 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<presentation>
+  <metadata>
+    <title>Global Retail Fuels Value Pool (2000-2050)</title>
+    <report_type>market_analysis</report_type>
+    <total_slides>12</total_slides>
+    <color_scheme>professional_blue</color_scheme>
+    <audience>technical</audience>
+    <slide_dimensions>
+      <width>1920</width>
+      <height>1080</height>
+      <aspect_ratio>16:9</aspect_ratio>
+    </slide_dimensions>
+  </metadata>
+
+  <!-- Slide 1: Title - Split accent -->
+  <slide number="1" type="title" template="title_split_accent_v3">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E40AF</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <accent_bar x="0" y="0" width="80" height="1080" color="#1E40AF"/>
+      <title x="160" y="380" width="1680" height="130" size="48" weight="bold" color="#1E3A5F" align="left">
+        Global Retail Fuels Value Pool
+      </title>
+      <subtitle x="160" y="530" width="1680" height="80" size="24" color="#64748B" align="left">
+        Comprehensive Analysis: Motor Gasoline &amp; Diesel Markets
+      </subtitle>
+      <metadata_bar x="160" y="700" width="1680" height="80">
+        <item icon="📅" color="#64748B">Research Period: 2000-2050</item>
+        <item icon="📊" color="#64748B">Technical Deep-Dive</item>
+      </metadata_bar>
+    </content>
+  </slide>
+
+  <!-- Slide 2: Executive Summary - Cards -->
+  <slide number="2" type="executive_summary" template="exec_summary_cards_v7">
+    <design>
+      <background_color>#F1F5F9</background_color>
+      <accent_color>#1E40AF</accent_color>
+      <layout>grid</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="32" weight="bold" color="#1E3A5F">
+        Market Overview
+      </title>
+      <card_grid x="80" y="150" width="1760" height="750" columns="3">
+        <card x="80" y="150" width="560" height="350" background="#FFFFFF" shadow="true" border_radius="12">
+          <icon size="40" color="#1E40AF">💰</icon>
+          <heading size="14" weight="normal" color="#64748B">Current Market Size</heading>
+          <value size="48" weight="bold" color="#1E40AF">$3.76T</value>
+          <detail size="14" color="#64748B">2024 retail value</detail>
+          <trend size="12" color="#059669">↑ +191% from $1.29T (2000)</trend>
+        </card>
+        <card x="680" y="150" width="560" height="350" background="#FFFFFF" shadow="true" border_radius="12">
+          <icon size="40" color="#059669">📈</icon>
+          <heading size="14" weight="normal" color="#64748B">2050 Forecast (STEPS)</heading>
+          <value size="48" weight="bold" color="#059669">$5.81T</value>
+          <detail size="14" color="#64748B">Base case projection</detail>
+          <trend size="12" color="#059669">↑ +54% value growth</trend>
+        </card>
+        <card x="1280" y="150" width="560" height="350" background="#FFFFFF" shadow="true" border_radius="12">
+          <icon size="40" color="#DC2626">⚠️</icon>
+          <heading size="14" weight="normal" color="#64748B">Volume Outlook</heading>
+          <value size="48" weight="bold" color="#DC2626">-18%</value>
+          <detail size="14" color="#64748B">2024-2050 decline</detail>
+          <trend size="12" color="#DC2626">↓ Peak 2028-2030</trend>
+        </card>
+        <card x="80" y="530" width="560" height="350" background="#FFFFFF" shadow="true" border_radius="12">
+          <icon size="40" color="#7C3AED">🔢</icon>
+          <heading size="14" weight="normal" color="#64748B">Historic CAGR</heading>
+          <value size="48" weight="bold" color="#7C3AED">4.55%</value>
+          <detail size="14" color="#64748B">2000-2024 value growth</detail>
+        </card>
+        <card x="680" y="530" width="560" height="350" background="#FFFFFF" shadow="true" border_radius="12">
+          <icon size="40" color="#EA580C">🎯</icon>
+          <heading size="14" weight="normal" color="#64748B">Scenario Range</heading>
+          <value size="36" weight="bold" color="#EA580C">$0.38T-$7.96T</value>
+          <detail size="14" color="#64748B">2050 endpoints</detail>
+          <trend size="12" color="#EA580C">21× divergence</trend>
+        </card>
+        <card x="1280" y="530" width="560" height="350" background="#FFFFFF" shadow="true" border_radius="12">
+          <icon size="40" color="#0891B2">⛽</icon>
+          <heading size="14" weight="normal" color="#64748B">2024 Volume</heading>
+          <value size="48" weight="bold" color="#0891B2">3.26T L</value>
+          <detail size="14" color="#64748B">Total consumption</detail>
+          <trend size="12" color="#059669">↑ +22% from 2000</trend>
+        </card>
+      </card_grid>
+    </content>
+    <footer x="80" y="980" width="1760" height="60">
+      <source size="10" color="#94A3B8">Sources: OPEC ASB 2025, IEA WEO 2024</source>
+    </footer>
+  </slide>
+
+  <!-- Slide 3: Historical Data Table -->
+  <slide number="3" type="table_data" template="table_clean_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E40AF</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="28" weight="bold" color="#1E3A5F">
+        Historical Value Pool by Year (Selected Years)
+      </title>
+      <data_table x="80" y="150" width="1760" height="700" style="striped">
+        <columns>
+          <column width="12%" align="center">Year</column>
+          <column width="16%" align="right">Gasoline ($B)</column>
+          <column width="16%" align="right">Diesel ($B)</column>
+          <column width="16%" align="right">Total ($B)</column>
+          <column width="14%" align="right">YoY %</column>
+          <column width="14%" align="right">Vol (Tr. L)</column>
+          <column width="12%" align="right">$/Liter</column>
+        </columns>
+        <rows>
+          <row>
+            <cell weight="bold">2000</cell>
+            <cell>632</cell>
+            <cell>659</cell>
+            <cell weight="bold">1,292</cell>
+            <cell>—</cell>
+            <cell>2.67</cell>
+            <cell>$0.48</cell>
+          </row>
+          <row>
+            <cell weight="bold">2005</cell>
+            <cell>1,055</cell>
+            <cell>1,214</cell>
+            <cell weight="bold">2,269</cell>
+            <cell color="#059669">+75.6%</cell>
+            <cell>2.81</cell>
+            <cell>$0.81</cell>
+          </row>
+          <row>
+            <cell weight="bold">2008</cell>
+            <cell>1,520</cell>
+            <cell>1,820</cell>
+            <cell weight="bold">3,340</cell>
+            <cell color="#059669">+47.2%</cell>
+            <cell>2.88</cell>
+            <cell>$1.16</cell>
+          </row>
+          <row highlight="true" highlight_color="#FEE2E2">
+            <cell weight="bold">2009</cell>
+            <cell>988</cell>
+            <cell>1,202</cell>
+            <cell weight="bold">2,190</cell>
+            <cell color="#DC2626">-34.4%</cell>
+            <cell>2.85</cell>
+            <cell>$0.77</cell>
+          </row>
+          <row>
+            <cell weight="bold">2015</cell>
+            <cell>1,186</cell>
+            <cell>1,383</cell>
+            <cell weight="bold">2,569</cell>
+            <cell color="#DC2626">-8.1%</cell>
+            <cell>2.96</cell>
+            <cell>$0.87</cell>
+          </row>
+          <row highlight="true" highlight_color="#FEE2E2">
+            <cell weight="bold">2020</cell>
+            <cell>1,011</cell>
+            <cell>1,240</cell>
+            <cell weight="bold">2,251</cell>
+            <cell color="#DC2626">-8.6%</cell>
+            <cell>2.98</cell>
+            <cell>$0.76</cell>
+          </row>
+          <row highlight="true" highlight_color="#DCFCE7">
+            <cell weight="bold">2022</cell>
+            <cell>2,120</cell>
+            <cell>2,530</cell>
+            <cell weight="bold">4,650</cell>
+            <cell color="#059669">+48.9%</cell>
+            <cell>3.18</cell>
+            <cell>$1.46</cell>
+          </row>
+          <row>
+            <cell weight="bold">2024</cell>
+            <cell>1,759</cell>
+            <cell>1,998</cell>
+            <cell weight="bold">3,757</cell>
+            <cell color="#DC2626">-7.7%</cell>
+            <cell>3.26</cell>
+            <cell>$1.15</cell>
+          </row>
+        </rows>
+      </data_table>
+    </content>
+    <footer x="80" y="980" width="1760" height="60">
+      <source size="10" color="#94A3B8">Source: OPEC ASB 2025, Author calculations</source>
+    </footer>
+  </slide>
+
+  <!-- Slide 4: Historical Chart with Dual Axis -->
+  <slide number="4" type="data_visualization" template="data_viz_chart_hero_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E40AF</accent_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="28" weight="bold" color="#1E3A5F">
+        Value Pool vs Volume (2000-2024)
+      </title>
+      <subtitle x="80" y="130" width="1760" height="40" size="14" color="#64748B">
+        Volume growth (+22%) vs value growth (+191%) — price appreciation drove disproportionate value gains
+      </subtitle>
+      <visualization x="80" y="190" width="1760" height="680" type="combo">
+        <chart_config>
+          <chart_type>combo</chart_type>
+          <x_axis>
+            <label>Year</label>
+            <type>time</type>
+          </x_axis>
+          <y_axis>
+            <label>Value (Trillion USD)</label>
+            <format>$0.0T</format>
+          </y_axis>
+          <y_axis_secondary>
+            <label>Volume (Trillion Liters)</label>
+            <format>0.00T</format>
+            <min>2.5</min>
+            <max>3.5</max>
+          </y_axis_secondary>
+          <colors>
+            <primary>#1E40AF</primary>
+            <secondary>#059669</secondary>
+          </colors>
+          <legend position="top">true</legend>
+        </chart_config>
+        <data_series>
+          <series name="Value ($T)" color="#1E40AF" type="bar" axis="primary">
+            <point x="2000" y="1.29"/>
+            <point x="2005" y="2.27"/>
+            <point x="2008" y="3.34"/>
+            <point x="2010" y="2.68"/>
+            <point x="2015" y="2.57"/>
+            <point x="2020" y="2.25"/>
+            <point x="2022" y="4.65"/>
+            <point x="2024" y="3.76"/>
+          </series>
+          <series name="Volume (T L)" color="#059669" type="line" axis="secondary">
+            <point x="2000" y="2.67"/>
+            <point x="2005" y="2.81"/>
+            <point x="2008" y="2.88"/>
+            <point x="2010" y="2.90"/>
+            <point x="2015" y="2.96"/>
+            <point x="2020" y="2.98"/>
+            <point x="2022" y="3.18"/>
+            <point x="2024" y="3.26"/>
+          </series>
+        </data_series>
+      </visualization>
+    </content>
+    <footer x="80" y="980" width="1760" height="60">
+      <source size="10" color="#94A3B8">Source: OPEC ASB 2025</source>
+    </footer>
+  </slide>
+
+  <!-- Slide 5: Volume Drivers Process -->
+  <slide number="5" type="process_flow" template="process_horizontal_v1">
+    <design>
+      <background_color>#F1F5F9</background_color>
+      <accent_color>#1E40AF</accent_color>
+      <layout>horizontal</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="28" weight="bold" color="#1E3A5F">
+        Volume Growth Decomposition (2000-2024)
+      </title>
+      <subtitle x="80" y="130" width="1760" height="40" size="14" color="#64748B">
+        Net +22% volume growth resulted from offsetting positive and negative factors
+      </subtitle>
+      <process_steps x="80" y="200" width="1760" height="650" direction="horizontal" connector="arrow">
+        <step number="1" x="80" y="300" width="350" height="400" color="#1E40AF" background="#FFFFFF" border_radius="12">
+          <icon size="48">🚗</icon>
+          <title size="18" weight="bold">Fleet Expansion</title>
+          <value size="36" weight="bold" color="#059669">+100%</value>
+          <description size="13" color="#64748B">700M → 1.4B vehicles. China +300M, India +60M, SE Asia +40M.</description>
+        </step>
+        <step number="2" x="470" y="300" width="350" height="400" color="#059669" background="#FFFFFF" border_radius="12">
+          <icon size="48">📈</icon>
+          <title size="18" weight="bold">GDP Growth</title>
+          <value size="36" weight="bold" color="#059669">+Correlated</value>
+          <description size="13" color="#64748B">Emerging market GDP growth drove 0.6-0.8 demand elasticity.</description>
+        </step>
+        <step number="3" x="860" y="300" width="350" height="400" color="#EA580C" background="#FFFFFF" border_radius="12">
+          <icon size="48">⚡</icon>
+          <title size="18" weight="bold">Efficiency Gains</title>
+          <value size="36" weight="bold" color="#DC2626">-25%</value>
+          <description size="13" color="#64748B">OECD vehicle efficiency improved 25%, offsetting fleet growth impact.</description>
+        </step>
+        <step number="4" x="1250" y="300" width="350" height="400" color="#DC2626" background="#FFFFFF" border_radius="12">
+          <icon size="48">🔋</icon>
+          <title size="18" weight="bold">EV Displacement</title>
+          <value size="36" weight="bold" color="#DC2626">-1.3 mb/d</value>
+          <description size="13" color="#64748B">30M EVs by 2024 displaced gasoline demand. Impact accelerating.</description>
+        </step>
+      </process_steps>
+      <net_result x="80" y="750" width="1760" height="80" background="#1E40AF" border_radius="8">
+        <text size="20" weight="bold" color="#FFFFFF" align="center">Net Result: +22% Volume Growth (2.67T → 3.26T liters)</text>
+      </net_result>
+    </content>
+  </slide>
+
+  <!-- Slide 6: Gasoline vs Diesel Technical -->
+  <slide number="6" type="comparison" template="comparison_feature_matrix_v9">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E40AF</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="28" weight="bold" color="#1E3A5F">
+        Product Characteristics: Gasoline vs Diesel
+      </title>
+      <feature_matrix x="80" y="150" width="1760" height="720">
+        <header_row>
+          <column width="30%">Characteristic</column>
+          <column width="35%" color="#1E40AF">Gasoline</column>
+          <column width="35%" color="#EA580C">Diesel</column>
+        </header_row>
+        <feature_row>
+          <feature>2024 Volume Share</feature>
+          <gasoline>48.5%</gasoline>
+          <diesel highlight="true">51.5%</diesel>
+        </feature_row>
+        <feature_row>
+          <feature>2024 Value</feature>
+          <gasoline>$1.76T</gasoline>
+          <diesel highlight="true">$2.00T</diesel>
+        </feature_row>
+        <feature_row>
+          <feature>Avg Price/Liter</feature>
+          <gasoline>$1.11</gasoline>
+          <diesel highlight="true">$1.19</diesel>
+        </feature_row>
+        <feature_row>
+          <feature>Primary End-Use</feature>
+          <gasoline>Passenger vehicles</gasoline>
+          <diesel>Commercial/freight</diesel>
+        </feature_row>
+        <feature_row>
+          <feature>EV Displacement Risk</feature>
+          <gasoline icon="⚠️">Moderate</gasoline>
+          <diesel icon="🔴" highlight="true">High (trucks, buses)</diesel>
+        </feature_row>
+        <feature_row>
+          <feature>2050 Share Outlook</feature>
+          <gasoline icon="📈" highlight="true">52% (rising)</gasoline>
+          <diesel icon="📉">48% (declining)</diesel>
+        </feature_row>
+      </feature_matrix>
+    </content>
+    <footer x="80" y="980" width="1760" height="60">
+      <source size="10" color="#94A3B8">Source: OPEC ASB 2025, IEA WEO 2024</source>
+    </footer>
+  </slide>
+
+  <!-- Slide 7: Forecast Data Table -->
+  <slide number="7" type="table_data" template="table_clean_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E40AF</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="28" weight="bold" color="#1E3A5F">
+        IEA STEPS Forecast (Base Case): 2024-2050
+      </title>
+      <data_table x="80" y="150" width="1760" height="650" style="modern">
+        <columns>
+          <column width="12%" align="center">Year</column>
+          <column width="15%" align="right">Volume (Tr. L)</column>
+          <column width="15%" align="right">Vol. Change</column>
+          <column width="15%" align="right">Avg $/L</column>
+          <column width="15%" align="right">Value ($T)</column>
+          <column width="15%" align="right">Val. Change</column>
+          <column width="13%" align="right">Cumul. CAGR</column>
+        </columns>
+        <rows>
+          <row>
+            <cell weight="bold">2024</cell>
+            <cell>3.26</cell>
+            <cell>—</cell>
+            <cell>$1.15</cell>
+            <cell weight="bold">$3.76</cell>
+            <cell>—</cell>
+            <cell>—</cell>
+          </row>
+          <row highlight="true" highlight_color="#FEF3C7">
+            <cell weight="bold">2030</cell>
+            <cell>3.24</cell>
+            <cell color="#DC2626">-0.6%</cell>
+            <cell>$1.36</cell>
+            <cell weight="bold">$4.42</cell>
+            <cell color="#059669">+17.5%</cell>
+            <cell>2.7%</cell>
+          </row>
+          <row>
+            <cell weight="bold">2035</cell>
+            <cell>3.04</cell>
+            <cell color="#DC2626">-6.2%</cell>
+            <cell>$1.53</cell>
+            <cell weight="bold">$4.64</cell>
+            <cell color="#059669">+5.0%</cell>
+            <cell>1.9%</cell>
+          </row>
+          <row>
+            <cell weight="bold">2040</cell>
+            <cell>2.90</cell>
+            <cell color="#DC2626">-4.6%</cell>
+            <cell>$1.69</cell>
+            <cell weight="bold">$4.89</cell>
+            <cell color="#059669">+5.4%</cell>
+            <cell>1.7%</cell>
+          </row>
+          <row>
+            <cell weight="bold">2045</cell>
+            <cell>2.76</cell>
+            <cell color="#DC2626">-4.8%</cell>
+            <cell>$1.93</cell>
+            <cell weight="bold">$5.33</cell>
+            <cell color="#059669">+9.0%</cell>
+            <cell>1.7%</cell>
+          </row>
+          <row highlight="true" highlight_color="#DCFCE7">
+            <cell weight="bold">2050</cell>
+            <cell>2.65</cell>
+            <cell color="#DC2626">-4.0%</cell>
+            <cell>$2.19</cell>
+            <cell weight="bold">$5.81</cell>
+            <cell color="#059669">+9.0%</cell>
+            <cell>1.7%</cell>
+          </row>
+        </rows>
+      </data_table>
+      <callout_box x="80" y="820" width="1760" height="60" style="info" border_color="#1E40AF">
+        <text size="14" color="#1E3A5F">Key: Volume declines -18% (3.26→2.65T L) but value rises +54% ($3.76→$5.81T) through price appreciation</text>
+      </callout_box>
+    </content>
+    <footer x="80" y="980" width="1760" height="60">
+      <source size="10" color="#94A3B8">Source: IEA WEO 2024 STEPS Scenario</source>
+    </footer>
+  </slide>
+
+  <!-- Slide 8: Scenario Comparison -->
+  <slide number="8" type="comparison" template="comparison_four_column_v3">
+    <design>
+      <background_color>#F1F5F9</background_color>
+      <accent_color>#1E40AF</accent_color>
+      <layout>multi_column</layout>
+      <columns>4</columns>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="28" weight="bold" color="#1E3A5F">
+        2050 Scenario Endpoints: Technical Comparison
+      </title>
+      <comparison_grid x="80" y="150" width="1760" height="720" columns="4">
+        <item position="1" x="80" y="150" width="400" height="720" background="#FFFFFF" border_radius="12">
+          <header size="18" weight="bold" color="#059669">OPEC Main Case</header>
+          <metric_stack>
+            <metric>
+              <label size="12">Value</label>
+              <value size="36" weight="bold" color="#059669">$7.96T</value>
+            </metric>
+            <metric>
+              <label size="12">Volume</label>
+              <value size="24">3.90T L</value>
+            </metric>
+            <metric>
+              <label size="12">Avg Price</label>
+              <value size="24">$2.04/L</value>
+            </metric>
+            <metric>
+              <label size="12">EV Fleet Share</label>
+              <value size="24">~25%</value>
+            </metric>
+          </metric_stack>
+          <assumptions>
+            <point size="12">Slow EV adoption</point>
+            <point size="12">ICE efficiency limits</point>
+            <point size="12">EM demand growth</point>
+          </assumptions>
+        </item>
+        <item position="2" x="520" y="150" width="400" height="720" background="#1E40AF" border_radius="12" highlight="true">
+          <header size="18" weight="bold" color="#FFFFFF">IEA STEPS (Base)</header>
+          <badge color="#FFFFFF" background="#059669">RECOMMENDED</badge>
+          <metric_stack>
+            <metric>
+              <label size="12" color="#93C5FD">Value</label>
+              <value size="36" weight="bold" color="#FFFFFF">$5.81T</value>
+            </metric>
+            <metric>
+              <label size="12" color="#93C5FD">Volume</label>
+              <value size="24" color="#DBEAFE">2.65T L</value>
+            </metric>
+            <metric>
+              <label size="12" color="#93C5FD">Avg Price</label>
+              <value size="24" color="#DBEAFE">$2.19/L</value>
+            </metric>
+            <metric>
+              <label size="12" color="#93C5FD">EV Fleet Share</label>
+              <value size="24" color="#DBEAFE">~50%</value>
+            </metric>
+          </metric_stack>
+          <assumptions>
+            <point size="12" color="#DBEAFE">Current policies</point>
+            <point size="12" color="#DBEAFE">Moderate EV growth</point>
+            <point size="12" color="#DBEAFE">Tech cost curves</point>
+          </assumptions>
+        </item>
+        <item position="3" x="960" y="150" width="400" height="720" background="#FFFFFF" border_radius="12">
+          <header size="18" weight="bold" color="#EA580C">IEA APS</header>
+          <metric_stack>
+            <metric>
+              <label size="12">Value</label>
+              <value size="36" weight="bold" color="#EA580C">$2.80T</value>
+            </metric>
+            <metric>
+              <label size="12">Volume</label>
+              <value size="24">1.49T L</value>
+            </metric>
+            <metric>
+              <label size="12">Avg Price</label>
+              <value size="24">$1.88/L</value>
+            </metric>
+            <metric>
+              <label size="12">EV Fleet Share</label>
+              <value size="24">~70%</value>
+            </metric>
+          </metric_stack>
+          <assumptions>
+            <point size="12">Climate pledges met</point>
+            <point size="12">Accelerated EV mandates</point>
+            <point size="12">Carbon pricing</point>
+          </assumptions>
+        </item>
+        <item position="4" x="1400" y="150" width="400" height="720" background="#FFFFFF" border_radius="12">
+          <header size="18" weight="bold" color="#DC2626">IEA Net Zero</header>
+          <metric_stack>
+            <metric>
+              <label size="12">Value</label>
+              <value size="36" weight="bold" color="#DC2626">$0.38T</value>
+            </metric>
+            <metric>
+              <label size="12">Volume</label>
+              <value size="24">0.20T L</value>
+            </metric>
+            <metric>
+              <label size="12">Avg Price</label>
+              <value size="24">$1.91/L</value>
+            </metric>
+            <metric>
+              <label size="12">EV Fleet Share</label>
+              <value size="24">~95%</value>
+            </metric>
+          </metric_stack>
+          <assumptions>
+            <point size="12">1.5°C pathway</point>
+            <point size="12">ICE phase-out 2035-40</point>
+            <point size="12">Full electrification</point>
+          </assumptions>
+        </item>
+      </comparison_grid>
+    </content>
+    <footer x="80" y="980" width="1760" height="60">
+      <source size="10" color="#94A3B8">Source: IEA WEO 2024, OPEC WOO 2025</source>
+    </footer>
+  </slide>
+
+  <!-- Slide 9: Scenario Chart -->
+  <slide number="9" type="data_visualization" template="data_viz_chart_hero_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E40AF</accent_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="28" weight="bold" color="#1E3A5F">
+        Scenario Trajectory Comparison (2024-2050)
+      </title>
+      <visualization x="80" y="140" width="1760" height="740" type="line_chart">
+        <chart_config>
+          <chart_type>line</chart_type>
+          <x_axis>
+            <label>Year</label>
+            <type>time</type>
+          </x_axis>
+          <y_axis>
+            <label>Value (Trillion USD)</label>
+            <format>$0.0T</format>
+            <min>0</min>
+            <max>9</max>
+          </y_axis>
+          <colors>
+            <primary>#059669</primary>
+            <secondary>#1E40AF</secondary>
+            <tertiary>#EA580C</tertiary>
+            <quaternary>#DC2626</quaternary>
+          </colors>
+          <legend position="right">true</legend>
+        </chart_config>
+        <data_series>
+          <series name="OPEC Main" color="#059669" type="line" dash="solid">
+            <point x="2024" y="3.76"/>
+            <point x="2030" y="5.02"/>
+            <point x="2040" y="6.84"/>
+            <point x="2050" y="7.96"/>
+          </series>
+          <series name="IEA STEPS" color="#1E40AF" type="line" dash="solid" line_width="3">
+            <point x="2024" y="3.76"/>
+            <point x="2030" y="4.42"/>
+            <point x="2040" y="4.89"/>
+            <point x="2050" y="5.81"/>
+          </series>
+          <series name="IEA APS" color="#EA580C" type="line" dash="dashed">
+            <point x="2024" y="3.76"/>
+            <point x="2030" y="3.98"/>
+            <point x="2040" y="3.32"/>
+            <point x="2050" y="2.80"/>
+          </series>
+          <series name="IEA Net Zero" color="#DC2626" type="line" dash="dashed">
+            <point x="2024" y="3.76"/>
+            <point x="2030" y="3.14"/>
+            <point x="2040" y="1.46"/>
+            <point x="2050" y="0.38"/>
+          </series>
+        </data_series>
+        <annotations>
+          <annotation x="2030" type="vertical_line" color="#94A3B8" dash="dotted">Volume Peak</annotation>
+        </annotations>
+      </visualization>
+    </content>
+    <footer x="80" y="980" width="1760" height="60">
+      <source size="10" color="#94A3B8">Source: IEA WEO 2024, OPEC WOO 2025</source>
+    </footer>
+  </slide>
+
+  <!-- Slide 10: Key Insight -->
+  <slide number="10" type="key_insight" template="key_insight_split_metrics_v4">
+    <design>
+      <background_color>#1E40AF</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title x="80" y="200" width="1760" height="80" size="36" weight="bold" color="#FFFFFF" align="center">
+        The Structural Shift: Volume-Price Decoupling
+      </title>
+      <main_text x="200" y="320" width="1520" height="120" size="20" color="#DBEAFE" align="center">
+        After 2030, the historical relationship between volume and value fundamentally changes. Price inflation (~2.5%/year) becomes the sole driver of market value growth as EV adoption erodes volume.
+      </main_text>
+      <supporting_metrics x="300" y="500" width="1320" height="300">
+        <metric position="left">
+          <label size="16" color="#93C5FD">Volume Change (2024-2050)</label>
+          <value size="80" weight="bold" color="#FCA5A5">-18%</value>
+          <detail size="14" color="#DBEAFE">3.26T → 2.65T liters</detail>
+        </metric>
+        <metric position="right">
+          <label size="16" color="#93C5FD">Value Change (2024-2050)</label>
+          <value size="80" weight="bold" color="#86EFAC">+54%</value>
+          <detail size="14" color="#DBEAFE">$3.76T → $5.81T</detail>
+        </metric>
+      </supporting_metrics>
+    </content>
+  </slide>
+
+  <!-- Slide 11: Takeaways -->
+  <slide number="11" type="takeaways" template="takeaways_numbered_list_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E40AF</accent_color>
+      <layout>centered_list</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="28" weight="bold" color="#1E3A5F">
+        Technical Conclusions
+      </title>
+      <takeaway_list x="80" y="160" width="1760" height="720" style="numbered_highlights">
+        <takeaway number="1" x="80" y="160" width="1760" height="130">
+          <heading size="18" weight="bold" color="#1E40AF">Market Maturity</heading>
+          <text size="15" color="#64748B">OECD volumes plateaued. Emerging markets sustain demand until 2030, then global contraction begins. CAGR declines from 4.55% (historical) to 1.7% (forecast).</text>
+        </takeaway>
+        <takeaway number="2" x="80" y="310" width="1760" height="130">
+          <heading size="18" weight="bold" color="#1E40AF">Price-Driven Value Growth</heading>
+          <text size="15" color="#64748B">Post-2030, value growth is entirely price-dependent. Avg price rises from $1.15/L (2024) to $2.19/L (2050) through carbon pricing and supply rationalization.</text>
+        </takeaway>
+        <takeaway number="3" x="80" y="460" width="1760" height="130">
+          <heading size="18" weight="bold" color="#1E40AF">Product Mix Evolution</heading>
+          <text size="15" color="#64748B">Gasoline share rises 48.5% → 52% as commercial electrification (trucks, buses) pressures diesel more than passenger segment pressures gasoline.</text>
+        </takeaway>
+        <takeaway number="4" x="80" y="610" width="1760" height="130">
+          <heading size="18" weight="bold" color="#1E40AF">Scenario Sensitivity</heading>
+          <text size="15" color="#64748B">21× range ($0.38T-$7.96T) reflects genuine uncertainty. Key variables: EV adoption rate, ICE phase-out timing, carbon pricing stringency.</text>
+        </takeaway>
+      </takeaway_list>
+    </content>
+  </slide>
+
+  <!-- Slide 12: Closing -->
+  <slide number="12" type="closing" template="closing_simple_v1">
+    <design>
+      <background_color>#1E3A5F</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title x="80" y="420" width="1760" height="120" size="48" weight="bold" color="#FFFFFF" align="center">
+        Questions &amp; Discussion
+      </title>
+      <subtitle x="80" y="570" width="1760" height="60" size="20" color="#93C5FD" align="center">
+        Technical Deep-Dive Available Upon Request
+      </subtitle>
+    </content>
+  </slide>
+
+</presentation>
+

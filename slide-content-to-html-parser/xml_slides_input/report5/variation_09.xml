@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<presentation>
+  <metadata>
+    <title>Road Marking Paint Industry: Regulatory &amp; Policy Framework</title>
+    <report_type>market_analysis</report_type>
+    <total_slides>10</total_slides>
+    <color_scheme>professional_navy</color_scheme>
+    <audience>executive</audience>
+  </metadata>
+
+  <slide number="1" type="title" template="title_corporate_centered_v1">
+    <design>
+      <background_color>#1A5276</background_color>
+      <accent_color>#F39C12</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title size="48" weight="bold" color="#FFFFFF" align="center">
+        Road Marking Paint Industry: India
+      </title>
+      <subtitle size="24" color="#F39C12" align="center">
+        Regulatory Framework &amp; Quality Standards
+      </subtitle>
+      <metadata_bar position="bottom">
+        <item>Policy &amp; Standards Focus</item>
+        <item>December 2025</item>
+      </metadata_bar>
+    </content>
+  </slide>
+
+  <slide number="2" type="executive_summary" template="exec_summary_metric_hero_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1A5276</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title size="36" weight="bold" color="#1A5276">Market &amp; Regulatory Overview</title>
+      <section position="left">
+        <metric_highlight>
+          <value size="72" weight="bold" color="#1A5276">₹451Cr</value>
+          <label size="20" color="#666666">Market Size 2024</label>
+          <context size="14" color="#999999">$53.9M | 35,400 tonnes</context>
+        </metric_highlight>
+        <bullet_points style="key_facts">
+          <point icon="chart">5.6% volume CAGR (2020-2024)</point>
+          <point icon="target">70% thermoplastic share</point>
+          <point icon="insight">MoRTH Clause 803 compliance mandated</point>
+        </bullet_points>
+      </section>
+      <section position="right">
+        <callout_box style="info" border_color="#1A5276">
+          <icon>📋</icon>
+          <title>Quality Standards</title>
+          <text>MoRTH specifications mandate high-quality materials for National Highways: minimum 2.5mm thickness, 30-40% glass beads, ≥45 BPN skid resistance for thermoplastic.</text>
+        </callout_box>
+      </section>
+    </content>
+  </slide>
+
+  <slide number="3" type="section_divider" template="section_divider_accent_v1">
+    <design>
+      <background_color>#1A5276</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number size="120" color="#FFFFFF" opacity="0.3">01</section_number>
+      <title size="48" weight="bold" color="#FFFFFF" align="center">MoRTH Specifications</title>
+      <subtitle size="20" color="#F39C12" align="center">Quality Mandates &amp; Technical Standards</subtitle>
+    </content>
+  </slide>
+
+  <slide number="4" type="table_data" template="table_clean_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1A5276</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">MoRTH Clause 803 Technical Requirements</title>
+      <data_table style="striped">
+        <columns>
+          <column>Parameter</column><column>Thermoplastic</column><column>Liquid Paints</column><column>Standard</column>
+        </columns>
+        <rows>
+          <row highlight="true"><cell>Minimum Thickness</cell><cell>2.5 mm</cell><cell>400-500 μm DFT</cell><cell>IRC:35-2015</cell></row>
+          <row><cell>Glass Bead Content</cell><cell>30-40% by weight</cell><cell>N/A</cell><cell>Clause 803</cell></row>
+          <row><cell>Surface Beads</cell><cell>250 g/m²</cell><cell>300 g/m²</cell><cell>Clause 803</cell></row>
+          <row><cell>Skid Resistance</cell><cell>≥45 BPN</cell><cell>≥45 BPN</cell><cell>IRC:35-2015</cell></row>
+          <row><cell>Retroreflectivity</cell><cell>Required</cell><cell>Required</cell><cell>Performance-based</cell></row>
+        </rows>
+      </data_table>
+    </content>
+    <footer><source>Source: MoRTH Specifications for Road and Bridge Works, Section 800</source></footer>
+  </slide>
+
+  <slide number="5" type="comparison" template="comparison_two_column_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1A5276</accent_color>
+      <layout>multi_column</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Regulatory Framework Impact</title>
+      <comparison_grid columns="2">
+        <item>
+          <header color="#27AE60">Quality Drivers</header>
+          <details>
+            <point>MoRTH Clause 803 mandates premium materials</point>
+            <point>IRC:35-2015 Guidelines for Road Markings</point>
+            <point>NABL-accredited lab testing required</point>
+            <point>NH Safety Audits enforce quality assessments</point>
+            <point>World Bank/ADB project conditionalities</point>
+          </details>
+        </item>
+        <item>
+          <header color="#E74C3C">Market Barriers</header>
+          <details>
+            <point>Compliance verification creates entry barriers</point>
+            <point>BIS certification requirements</point>
+            <point>Application experience clauses in tenders</point>
+            <point>Concentrated supply among established players</point>
+            <point>Government procurement dominance (60-70%)</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+  </slide>
+
+  <slide number="6" type="key_insight" template="key_insight_centered_v1">
+    <design>
+      <background_color>#FDF2E9</background_color>
+      <accent_color>#E74C3C</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <icon size="96">🛡️</icon>
+      <title size="40" weight="bold" color="#E74C3C" align="center">Road Safety Priority</title>
+      <main_text size="22" color="#333333" align="center">
+        India's road traffic fatality rate (~150,000 deaths annually) drives policy focus on infrastructure safety measures. Clear, retroreflective road markings recognized as critical passive safety infrastructure.
+      </main_text>
+      <supporting_metrics>
+        <metric><label>Annual Fatalities</label><value color="#E74C3C">~150K</value></metric>
+        <metric><label>NH Network</label><value color="#1A5276">146,195 km</value></metric>
+      </supporting_metrics>
+    </content>
+  </slide>
+
+  <slide number="7" type="text_visual" template="text_visual_split_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#27AE60</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold" color="#27AE60">Bharatmala Programme Impact</title>
+      <section position="left">
+        <subtitle size="20" weight="bold" color="#27AE60">Phase-I Status (March 2024)</subtitle>
+        <bullet_points style="icon_bullets">
+          <point icon="target">Total: 34,800 km approved</point>
+          <point icon="chart">Awarded: 26,425 km (76%)</point>
+          <point icon="star">Completed: 17,411 km (50%)</point>
+          <point icon="clock">In execution: ~9,000 km (2025-2027)</point>
+        </bullet_points>
+        <subtitle size="20" weight="bold" color="#27AE60">Phase-II Pipeline</subtitle>
+        <bullet_points style="icon_bullets">
+          <point icon="trend_up">Additional 20,000 km planned</point>
+          <point icon="calendar">Execution ramp-up 2027-2029</point>
+        </bullet_points>
+      </section>
+      <section position="right">
+        <callout_box style="success" border_color="#27AE60">
+          <icon>🚧</icon>
+          <title>Demand Pipeline</title>
+          <text>Each km of newly constructed highway generates immediate demand for road marking materials: 240 kg/lane-km for new installations, 144 kg/lane-km for maintenance.</text>
+        </callout_box>
+      </section>
+    </content>
+  </slide>
+
+  <slide number="8" type="data_visualization" template="data_viz_chart_hero_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1A5276</accent_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">NH Construction Activity (FY Basis)</title>
+      <visualization type="bar_chart">
+        <data_series>
+          <series name="Construction km" color="#1A5276">
+            <point x="FY20-21" y="13327" label="Peak"/>
+            <point x="FY21-22" y="10457"/>
+            <point x="FY22-23" y="10331"/>
+            <point x="FY23-24" y="12349" label="Recovery"/>
+          </series>
+        </data_series>
+      </visualization>
+      <key_insight position="bottom_right" style="callout">
+        <text>Lane augmentation: 9,642 lane-km in FY23-24</text>
+      </key_insight>
+    </content>
+    <footer><source>Source: MoRTH Annual Report 2023-24</source></footer>
+  </slide>
+
+  <slide number="9" type="takeaways" template="takeaways_numbered_list_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1A5276</accent_color>
+      <layout>centered_list</layout>
+    </design>
+    <content>
+      <title size="36" weight="bold">Policy &amp; Regulatory Takeaways</title>
+      <takeaway_list style="numbered_highlights">
+        <takeaway number="1"><heading color="#1A5276">Quality Mandates</heading><text>MoRTH Clause 803 and IRC:35-2015 effectively mandate premium thermoplastic materials for National Highways</text></takeaway>
+        <takeaway number="2"><heading color="#27AE60">Supply Concentration</heading><text>Compliance requirements create entry barriers, concentrating supply among 4-5 major manufacturers</text></takeaway>
+        <takeaway number="3"><heading color="#E74C3C">Safety Priority</heading><text>Road safety initiatives drive sustained demand through mandatory marking and maintenance cycles</text></takeaway>
+        <takeaway number="4"><heading color="#F39C12">Bharatmala Pipeline</heading><text>Phase-I completions through 2027 and Phase-II execution 2027-2029 ensure sustained demand</text></takeaway>
+      </takeaway_list>
+    </content>
+  </slide>
+
+  <slide number="10" type="closing" template="closing_simple_v1">
+    <design>
+      <background_color>#1A5276</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title size="64" weight="bold" color="#FFFFFF" align="center">Questions?</title>
+      <subtitle size="28" color="#F39C12" align="center">Thank you</subtitle>
+    </content>
+  </slide>
+
+</presentation>

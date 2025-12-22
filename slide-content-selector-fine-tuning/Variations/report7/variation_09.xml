@@ -1,0 +1,501 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<presentation>
+  <metadata>
+    <title>KSA Snacking Market Report</title>
+    <author>Regional Strategy Team</author>
+    <date>2025-12-17</date>
+    <version>1.0</version>
+    <template_id>executive_classic_09</template_id>
+  </metadata>
+
+  <design_config>
+    <color_palette>
+      <primary>#1F2937</primary>
+      <secondary>#374151</secondary>
+      <accent>#DC2626</accent>
+      <highlight>#059669</highlight>
+      <background>#FFFFFF</background>
+      <text_primary>#111827</text_primary>
+      <text_secondary>#6B7280</text_secondary>
+    </color_palette>
+    <typography>
+      <heading_font>Libre Franklin</heading_font>
+      <body_font>Source Sans Pro</body_font>
+      <base_size>16px</base_size>
+    </typography>
+  </design_config>
+
+  <slides>
+    <!-- Slide 1: Title -->
+    <slide id="1" type="title">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#1F2937</background_color>
+        <layout>executive_title</layout>
+        <accent_bar color="#DC2626" position="bottom" height="6px"/>
+      </design>
+      <content>
+        <title color="#FFFFFF">Recent Trends in Snacking</title>
+        <subtitle color="#DC2626">Saudi Arabia 2023-2025</subtitle>
+        <metadata color="#9CA3AF">
+          <item>Consumer Behavior • Innovation • Distribution • Pricing • Competition</item>
+        </metadata>
+      </content>
+    </slide>
+
+    <!-- Slide 2: Executive Summary -->
+    <slide id="2" type="executive_summary">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#FFFFFF</background_color>
+        <layout>traditional_summary</layout>
+        <border_accent color="#1F2937" position="left" width="4px"/>
+      </design>
+      <content>
+        <title>Executive Summary</title>
+        <summary_text>
+          <paragraph>Saudi Arabia's snacking market is experiencing dynamic transformation across consumer preferences, product offerings, retail channels, and pricing strategies. Seven key trends define the landscape.</paragraph>
+          <key_message highlight_color="#DC2626">The market is bifurcating into health-conscious, premium-seeking segments and value-driven, promotion-responsive segments. Success requires dual capability.</key_message>
+        </summary_text>
+        <metrics_bar>
+          <metric>
+            <value>62%</value>
+            <label>Health Priority</label>
+          </metric>
+          <metric>
+            <value>78%</value>
+            <label>Promo Seekers</label>
+          </metric>
+          <metric>
+            <value>+45%</value>
+            <label>E-commerce YoY</label>
+          </metric>
+          <metric>
+            <value>53%</value>
+            <label>Ramadan +50%</label>
+          </metric>
+        </metrics_bar>
+      </content>
+    </slide>
+
+    <!-- Slide 3: Demographics -->
+    <slide id="3" type="data_profile">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#F9FAFB</background_color>
+        <layout>stat_focused</layout>
+      </design>
+      <content>
+        <title>The Saudi Consumer</title>
+        <subtitle>Young, Digitally-Savvy, Health-Conscious</subtitle>
+        <primary_stat color="#1F2937">
+          <value>71%</value>
+          <label>Under 35 Years Old</label>
+          <context>Young population driving snacking demand tied to school, university, on-the-go, and social occasions</context>
+        </primary_stat>
+        <secondary_stats>
+          <stat>
+            <value>49%</value>
+            <label>Visit stores daily/weekly</label>
+          </stat>
+          <stat>
+            <value>40%</value>
+            <label>Demand convenience tech</label>
+          </stat>
+          <stat>
+            <value>62%</value>
+            <label>Consider health</label>
+          </stat>
+        </secondary_stats>
+        <source>GASTAT Census 2022; PwC Voice of Consumer 2024</source>
+      </content>
+    </slide>
+
+    <!-- Slide 4: Behavior Indicators -->
+    <slide id="4" type="chart">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#FFFFFF</background_color>
+        <layout>chart_executive</layout>
+      </design>
+      <content>
+        <title>Consumer Behavior Indicators</title>
+        <subtitle>Survey Results 2024-2025 (% of Respondents)</subtitle>
+        <visualization>
+          <chart_type>horizontal_bar</chart_type>
+          <data>
+            <series name="Percentage" color="#1F2937">
+              <datapoint label="Seek Promotions" value="78"/>
+              <datapoint label="Pay More for Quality" value="71"/>
+              <datapoint label="Consider Health" value="62"/>
+              <datapoint label="Ramadan +50% Spend" value="53"/>
+              <datapoint label="Read Nutrition Labels" value="48"/>
+              <datapoint label="Price Key Factor" value="41"/>
+            </series>
+          </data>
+          <styling>
+            <bar_color>#374151</bar_color>
+            <highlight_color>#DC2626</highlight_color>
+            <show_values>true</show_values>
+            <grid_style>subtle</grid_style>
+          </styling>
+        </visualization>
+        <footnote>Sources: PwC, NielsenIQ via Argaam, Steady Pace Consultancy</footnote>
+      </content>
+    </slide>
+
+    <!-- Slide 5: Consumer Duality -->
+    <slide id="5" type="comparison">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#F9FAFB</background_color>
+        <layout>formal_comparison</layout>
+      </design>
+      <content>
+        <title>The Consumer Paradox</title>
+        <subtitle>Promotion-Seeking AND Premium-Willing</subtitle>
+        <comparison>
+          <column position="left" accent="#DC2626">
+            <heading>Value Seekers</heading>
+            <featured_stat>78%</featured_stat>
+            <featured_label>Actively Seek Promotions</featured_label>
+            <details>
+              <item>Monitor prices of essentials</item>
+              <item>Wait for 48-52% discounts</item>
+              <item>41% cite price as key factor</item>
+            </details>
+          </column>
+          <column position="right" accent="#059669">
+            <heading>Quality Seekers</heading>
+            <featured_stat>71%</featured_stat>
+            <featured_label>Pay More for Quality</featured_label>
+            <details>
+              <item>25% FMCG spend on premium</item>
+              <item>Trade up for experience</item>
+              <item>Embrace imported, functional</item>
+            </details>
+          </column>
+        </comparison>
+        <resolution_note>
+          <text>Resolution: Same consumers behave differently by category - deal-hunt on chips, trade up on chocolate gifts</text>
+        </resolution_note>
+      </content>
+    </slide>
+
+    <!-- Slide 6: Innovation -->
+    <slide id="6" type="content_columns">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#FFFFFF</background_color>
+        <layout>three_column_content</layout>
+      </design>
+      <content>
+        <title>Product Innovation Trends</title>
+        <columns>
+          <column accent="#059669">
+            <heading>Health-Forward</heading>
+            <body>Reduced sugar, high protein, baked not fried, clean labels</body>
+            <examples>
+              <example>Forno baked chips</example>
+              <example>Barebells/FULFIL protein bars</example>
+              <example>Think bars (61.89 SAR/100g)</example>
+            </examples>
+          </column>
+          <column accent="#DC2626">
+            <heading>Localized Flavors</heading>
+            <body>Middle Eastern profiles for cultural resonance and differentiation</body>
+            <examples>
+              <example>Lay's Labneh &amp; Mint</example>
+              <example>Galaxy Pistachio Kunafa</example>
+              <example>Al Batal Chili Lime</example>
+            </examples>
+          </column>
+          <column accent="#1F2937">
+            <heading>Format Innovation</heading>
+            <body>Pack architecture for every occasion and price point</body>
+            <examples>
+              <example>48g singles (7.29 SAR/100g)</example>
+              <example>Multi-packs for families</example>
+              <example>900g sharing boxes</example>
+            </examples>
+          </column>
+        </columns>
+      </content>
+    </slide>
+
+    <!-- Slide 7: Price Tiers -->
+    <slide id="7" type="table">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#F9FAFB</background_color>
+        <layout>data_table</layout>
+      </design>
+      <content>
+        <title>Price Tier Architecture</title>
+        <subtitle>Per-100g Benchmarks (SAR, December 2025)</subtitle>
+        <table>
+          <header>
+            <column>Category</column>
+            <column>Value</column>
+            <column>Mainstream</column>
+            <column>Premium</column>
+            <column>Ultra-Premium</column>
+          </header>
+          <rows>
+            <row>
+              <cell>Chips</cell>
+              <cell>1.77 (promo)</cell>
+              <cell>3.06</cell>
+              <cell>7.29</cell>
+              <cell>—</cell>
+            </row>
+            <row highlight="true">
+              <cell>Chocolate</cell>
+              <cell>—</cell>
+              <cell>10.63</cell>
+              <cell>31.95</cell>
+              <cell>40.87</cell>
+            </row>
+            <row>
+              <cell>Nuts</cell>
+              <cell>~8.00</cell>
+              <cell>—</cell>
+              <cell>19.59</cell>
+              <cell>—</cell>
+            </row>
+            <row>
+              <cell>Protein Bars</cell>
+              <cell>—</cell>
+              <cell>—</cell>
+              <cell>—</cell>
+              <cell>61.89</cell>
+            </row>
+          </rows>
+        </table>
+        <insight>Convenience premium: singles command 2.0-2.4x more per 100g than bulk formats</insight>
+      </content>
+    </slide>
+
+    <!-- Slide 8: Distribution -->
+    <slide id="8" type="breakdown">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#FFFFFF</background_color>
+        <layout>channel_breakdown</layout>
+      </design>
+      <content>
+        <title>Distribution Channel Landscape</title>
+        <channels>
+          <channel name="Hypermarkets" share="~45%" color="#1F2937">
+            <players>Carrefour, Lulu, HyperPanda, Danube</players>
+            <role>Broadest assortment, promotions hub, Ramadan destination</role>
+          </channel>
+          <channel name="Supermarkets" share="~30%" color="#374151">
+            <players>Tamimi, Panda, regional chains</players>
+            <role>Neighborhood convenience, regular shopping</role>
+          </channel>
+          <channel name="E-commerce" share="5%" growth="+45%" color="#DC2626">
+            <players>Amazon.sa, Noon, retailer e-grocery</players>
+            <role>Premium/niche, selection breadth, convenience</role>
+          </channel>
+          <channel name="Quick Commerce" share="Growing" color="#059669">
+            <players>Nana, HungerStation, Jahez</players>
+            <role>15-30 min delivery, urban premium, late-night</role>
+          </channel>
+        </channels>
+      </content>
+    </slide>
+
+    <!-- Slide 9: Competition -->
+    <slide id="9" type="competitive_table">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#F9FAFB</background_color>
+        <layout>executive_table</layout>
+      </design>
+      <content>
+        <title>Competitive Landscape</title>
+        <table>
+          <header color="#1F2937">
+            <column>Player Type</column>
+            <column>Key Brands</column>
+            <column>Strategy</column>
+            <column>Price Position</column>
+          </header>
+          <rows>
+            <row>
+              <cell>Multinational Giants</cell>
+              <cell>Lay's, Galaxy, Cadbury, Snickers</cell>
+              <cell>Localization + Heavy Promotion</cell>
+              <cell>Mid-Premium</cell>
+            </row>
+            <row highlight="true" color="#059669">
+              <cell>Local Champions</cell>
+              <cell>Al Batal, Forno, Tasali</cell>
+              <cell>Price-Value + Cultural Flavors</cell>
+              <cell>50% Below MNCs</cell>
+            </row>
+            <row>
+              <cell>Regional Heritage</cell>
+              <cell>Al Rifai, Patchi, Tamrah</cell>
+              <cell>Quality + Authenticity</cell>
+              <cell>Premium</cell>
+            </row>
+            <row>
+              <cell>Premium Imports</cell>
+              <cell>Lindt, Godiva, Barebells</cell>
+              <cell>Aspiration + Function</cell>
+              <cell>Ultra-Premium</cell>
+            </row>
+          </rows>
+        </table>
+        <callout>Price Gap: Al Batal 3.55 vs Lay's 7.29 SAR/100g (51% cheaper)</callout>
+      </content>
+    </slide>
+
+    <!-- Slide 10: Ramadan -->
+    <slide id="10" type="feature">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#1F2937</background_color>
+        <layout>centered_feature</layout>
+      </design>
+      <content>
+        <title color="#FFFFFF">Ramadan: The Critical Season</title>
+        <featured_stat>
+          <value color="#DC2626" size="140px">53%</value>
+          <label color="#FFFFFF">of consumers increase spending by &gt;50%</label>
+        </featured_stat>
+        <supporting_data color="#D1D5DB">
+          <item>39% shop last week before Ramadan</item>
+          <item>48% prefer large stores for promotions</item>
+          <item>Dates, maamoul, premium chocolates surge</item>
+        </supporting_data>
+      </content>
+    </slide>
+
+    <!-- Slide 11: Categories -->
+    <slide id="11" type="quadrant">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#FFFFFF</background_color>
+        <layout>category_quadrant</layout>
+      </design>
+      <content>
+        <title>Category Performance</title>
+        <quadrants>
+          <quadrant color="#DC2626">
+            <heading>Savory Snacks</heading>
+            <metric>48-52% promo depth</metric>
+            <trends>Baked variants, local flavors</trends>
+          </quadrant>
+          <quadrant color="#1F2937">
+            <heading>Sweet/Chocolate</heading>
+            <metric>10.6-40.9 SAR/100g</metric>
+            <trends>Premium sub-lines, gifting</trends>
+          </quadrant>
+          <quadrant color="#059669">
+            <heading>Healthy/BFY</heading>
+            <metric>61+ SAR/100g protein</metric>
+            <trends>Quick-commerce lead</trends>
+          </quadrant>
+          <quadrant color="#374151">
+            <heading>Traditional</heading>
+            <metric>Ramadan/Eid peaks</metric>
+            <trends>Dates innovation, modern packaging</trends>
+          </quadrant>
+        </quadrants>
+      </content>
+    </slide>
+
+    <!-- Slide 12: Future -->
+    <slide id="12" type="timeline">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#F9FAFB</background_color>
+        <layout>trend_timeline</layout>
+      </design>
+      <content>
+        <title>Future Outlook: 10 Trends</title>
+        <timeline>
+          <phase label="Accelerating" color="#DC2626">
+            <trend>Health reformulation (SFDA tailwind)</trend>
+            <trend>E-commerce/quick-commerce maturation</trend>
+            <trend>Sustained premiumization</trend>
+          </phase>
+          <phase label="Building" color="#1F2937">
+            <trend>Flavor localization deepening</trend>
+            <trend>Functional snacking growth</trend>
+            <trend>Private label expansion</trend>
+          </phase>
+          <phase label="Emerging" color="#059669">
+            <trend>Sustainability &amp; packaging</trend>
+            <trend>D2C brand disruption</trend>
+            <trend>FOP regulatory evolution</trend>
+          </phase>
+        </timeline>
+      </content>
+    </slide>
+
+    <!-- Slide 13: Strategy -->
+    <slide id="13" type="recommendations">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#FFFFFF</background_color>
+        <layout>numbered_recommendations</layout>
+      </design>
+      <content>
+        <title>Strategic Imperatives</title>
+        <recommendations>
+          <recommendation number="1" color="#1F2937">
+            <heading>Execute Dual Strategy</heading>
+            <detail>Mass-market volume via promotions AND premium offerings via innovation - both essential to win</detail>
+          </recommendation>
+          <recommendation number="2" color="#DC2626">
+            <heading>Localize Authentically</heading>
+            <detail>Partner local culinary experts, time launches to Ramadan/Eid cultural moments</detail>
+          </recommendation>
+          <recommendation number="3" color="#059669">
+            <heading>Win Digital Shelf</heading>
+            <detail>Optimize quick-commerce presence, digital-first SKUs, ratings and search management</detail>
+          </recommendation>
+          <recommendation number="4" color="#374151">
+            <heading>Master Seasonality</heading>
+            <detail>3-4 week Ramadan planning, limited editions, gift bundles, promotional value packs</detail>
+          </recommendation>
+        </recommendations>
+      </content>
+    </slide>
+
+    <!-- Slide 14: Closing -->
+    <slide id="14" type="closing">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#1F2937</background_color>
+        <layout>executive_close</layout>
+      </design>
+      <content>
+        <title color="#FFFFFF">A Market Transformed</title>
+        <closing_statement color="#DC2626">
+          From price-and-availability to health, premium, digital, and cultural authenticity
+        </closing_statement>
+        <key_metrics color="#FFFFFF">
+          <metric>
+            <value>+45%</value>
+            <label>E-commerce Growth</label>
+          </metric>
+          <metric>
+            <value>62%</value>
+            <label>Health Priority</label>
+          </metric>
+          <metric>
+            <value>71%</value>
+            <label>Quality Willingness</label>
+          </metric>
+        </key_metrics>
+        <footer color="#9CA3AF">Research Confidence: 80/100</footer>
+      </content>
+    </slide>
+  </slides>
+</presentation>
+

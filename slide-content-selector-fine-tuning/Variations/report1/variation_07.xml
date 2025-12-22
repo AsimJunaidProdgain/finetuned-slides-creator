@@ -1,0 +1,433 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<presentation>
+  <metadata>
+    <title>Global Retail Fuels Value Pool (2000-2050)</title>
+    <report_type>market_analysis</report_type>
+    <total_slides>10</total_slides>
+    <color_scheme>vibrant_multi</color_scheme>
+    <audience>executive</audience>
+    <slide_dimensions>
+      <width>1920</width>
+      <height>1080</height>
+      <aspect_ratio>16:9</aspect_ratio>
+    </slide_dimensions>
+  </metadata>
+
+  <!-- Slide 1: Title - Geometric -->
+  <slide number="1" type="title" template="title_geometric_v9">
+    <design>
+      <background_color>#6C5CE7</background_color>
+      <accent_color>#00CEC9</accent_color>
+      <layout>centered</layout>
+      <geometric_shapes>
+        <shape type="circle" x="1600" y="100" radius="200" color="#A29BFE" opacity="0.3"/>
+        <shape type="circle" x="150" y="800" radius="150" color="#00CEC9" opacity="0.2"/>
+      </geometric_shapes>
+    </design>
+    <content>
+      <title x="80" y="380" width="1760" height="150" size="52" weight="bold" color="#FFFFFF" align="center">
+        Global Retail Fuels
+      </title>
+      <subtitle x="80" y="550" width="1760" height="80" size="24" weight="light" color="#DFE6E9" align="center">
+        $3.76 Trillion Market Analysis | 2000-2050
+      </subtitle>
+      <metadata_bar x="80" y="850" width="1760" height="60" position="bottom">
+        <item color="#A29BFE">Motor Gasoline &amp; Diesel</item>
+        <item color="#A29BFE">December 2025</item>
+      </metadata_bar>
+    </content>
+  </slide>
+
+  <!-- Slide 2: Executive Summary - Infographic -->
+  <slide number="2" type="executive_summary" template="exec_summary_infographic_v10">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#6C5CE7</accent_color>
+      <layout>infographic</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="32" weight="bold" color="#2D3436">
+        The Story in Numbers
+      </title>
+      <infographic_flow x="80" y="150" width="1760" height="750">
+        <info_block x="80" y="150" width="400" height="300" shape="hexagon" color="#6C5CE7">
+          <icon size="48">📊</icon>
+          <value size="42" weight="bold" color="#FFFFFF">$3.76T</value>
+          <label size="14" color="#DFE6E9">2024 Market Size</label>
+        </info_block>
+        <connector from="1" to="2" type="arrow" color="#00CEC9"/>
+        <info_block x="560" y="150" width="400" height="300" shape="hexagon" color="#00CEC9">
+          <icon size="48">🎯</icon>
+          <value size="42" weight="bold" color="#FFFFFF">$5.81T</value>
+          <label size="14" color="#DFE6E9">2050 Forecast</label>
+        </info_block>
+        <connector from="2" to="3" type="arrow" color="#FDCB6E"/>
+        <info_block x="1040" y="150" width="400" height="300" shape="hexagon" color="#FDCB6E">
+          <icon size="48">📈</icon>
+          <value size="42" weight="bold" color="#2D3436">+54%</value>
+          <label size="14" color="#636E72">Value Growth</label>
+        </info_block>
+        <connector from="3" to="4" type="arrow" color="#E17055"/>
+        <info_block x="1440" y="150" width="400" height="300" shape="hexagon" color="#E17055">
+          <icon size="48">📉</icon>
+          <value size="42" weight="bold" color="#FFFFFF">-18%</value>
+          <label size="14" color="#DFE6E9">Volume Decline</label>
+        </info_block>
+        <key_message x="80" y="520" width="1760" height="200" background="#F8F9FA" border_radius="16">
+          <headline size="24" weight="bold" color="#6C5CE7">The Paradox</headline>
+          <text size="18" color="#636E72">Market value grows while volume shrinks. Post-2030 growth is entirely price-driven as EV adoption accelerates.</text>
+        </key_message>
+        <supporting_stats x="80" y="750" width="1760" height="120">
+          <stat icon="🗓️" value="2028-30" label="Volume Peak"/>
+          <stat icon="📊" value="21×" label="Scenario Range"/>
+          <stat icon="⛽" value="52%" label="Gasoline Share 2050"/>
+        </supporting_stats>
+      </infographic_flow>
+    </content>
+    <footer x="80" y="980" width="1760" height="60">
+      <source size="10" color="#B2BEC3">Source: OPEC ASB, IEA WEO</source>
+    </footer>
+  </slide>
+
+  <!-- Slide 3: Historical Performance -->
+  <slide number="3" type="data_visualization" template="data_viz_progression_v9">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#6C5CE7</accent_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="28" weight="bold" color="#2D3436">
+        24 Years of Market Evolution
+      </title>
+      <subtitle x="80" y="130" width="1760" height="40" size="16" color="#636E72">
+        From $1.29T to $3.76T — A 191% journey with major disruptions
+      </subtitle>
+      <visualization x="80" y="190" width="1760" height="680" type="area_chart">
+        <chart_config>
+          <chart_type>area</chart_type>
+          <x_axis>
+            <label>Year</label>
+            <type>time</type>
+          </x_axis>
+          <y_axis>
+            <label>Trillion USD</label>
+            <format>$0.0T</format>
+          </y_axis>
+          <colors>
+            <primary>#6C5CE7</primary>
+            <gradient_to>#A29BFE</gradient_to>
+            <fill_opacity>0.6</fill_opacity>
+          </colors>
+          <grid_lines color="#DFE6E9">true</grid_lines>
+        </chart_config>
+        <data_series>
+          <series name="Value Pool" color="#6C5CE7" type="area">
+            <point x="2000" y="1.29"/>
+            <point x="2004" y="1.75"/>
+            <point x="2008" y="3.34"/>
+            <point x="2009" y="2.19"/>
+            <point x="2012" y="3.57"/>
+            <point x="2016" y="2.25"/>
+            <point x="2019" y="2.94"/>
+            <point x="2020" y="2.25"/>
+            <point x="2022" y="4.65"/>
+            <point x="2024" y="3.76"/>
+          </series>
+        </data_series>
+        <annotations color="#E17055">
+          <annotation x="2008" y="3.34" type="callout">🛢️ Oil $147</annotation>
+          <annotation x="2020" y="2.25" type="callout">🦠 COVID</annotation>
+          <annotation x="2022" y="4.65" type="callout">📈 Record</annotation>
+        </annotations>
+      </visualization>
+    </content>
+    <footer x="80" y="980" width="1760" height="60">
+      <source size="10" color="#B2BEC3">CAGR: 4.55% | Source: OPEC ASB 2025</source>
+    </footer>
+  </slide>
+
+  <!-- Slide 4: Product Split - Visual -->
+  <slide number="4" type="comparison" template="comparison_versus_v5">
+    <design>
+      <background_color>#F8F9FA</background_color>
+      <accent_color>#6C5CE7</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="28" weight="bold" color="#2D3436" align="center">
+        Gasoline vs Diesel: The 2024 Split
+      </title>
+      <versus_layout x="80" y="150" width="1760" height="720">
+        <left_item x="80" y="150" width="800" height="720" background="#6C5CE7" border_radius="24">
+          <icon size="64" color="#FFFFFF">⛽</icon>
+          <header size="32" weight="bold" color="#FFFFFF">Gasoline</header>
+          <value size="72" weight="bold" color="#FFFFFF">$1.76T</value>
+          <stats_grid columns="2">
+            <stat label="Volume" value="1,581B L" color="#DFE6E9"/>
+            <stat label="Share" value="48.5%" color="#DFE6E9"/>
+            <stat label="Avg Price" value="$1.11/L" color="#DFE6E9"/>
+            <stat label="2050 Share" value="52% ↑" color="#00CEC9"/>
+          </stats_grid>
+        </left_item>
+        <versus_badge x="880" y="470" size="100" background="#FDCB6E" color="#2D3436">VS</versus_badge>
+        <right_item x="1040" y="150" width="800" height="720" background="#00CEC9" border_radius="24">
+          <icon size="64" color="#FFFFFF">🚛</icon>
+          <header size="32" weight="bold" color="#FFFFFF">Diesel</header>
+          <value size="72" weight="bold" color="#FFFFFF">$2.00T</value>
+          <stats_grid columns="2">
+            <stat label="Volume" value="1,675B L" color="#DFE6E9"/>
+            <stat label="Share" value="51.5%" color="#DFE6E9"/>
+            <stat label="Avg Price" value="$1.19/L" color="#DFE6E9"/>
+            <stat label="2050 Share" value="48% ↓" color="#E17055"/>
+          </stats_grid>
+        </right_item>
+      </versus_layout>
+    </content>
+    <footer x="80" y="980" width="1760" height="60">
+      <source size="10" color="#B2BEC3">Source: OPEC ASB 2025</source>
+    </footer>
+  </slide>
+
+  <!-- Slide 5: Volume Drivers -->
+  <slide number="5" type="text_visual" template="takeaways_icon_grid_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#6C5CE7</accent_color>
+      <layout>grid</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="28" weight="bold" color="#2D3436">
+        What Drove Volume Growth?
+      </title>
+      <subtitle x="80" y="130" width="1760" height="40" size="16" color="#636E72">
+        +22% cumulative growth from 2.67T to 3.26T liters (2000-2024)
+      </subtitle>
+      <icon_grid x="80" y="200" width="1760" height="680" columns="2">
+        <item x="80" y="200" width="840" height="300" background="#6C5CE7" border_radius="16">
+          <icon size="48" color="#FFFFFF">🚗</icon>
+          <heading size="20" weight="bold" color="#FFFFFF">Fleet Doubled</heading>
+          <text size="15" color="#DFE6E9">700M → 1.4B vehicles globally. China alone added 300M+ vehicles.</text>
+        </item>
+        <item x="960" y="200" width="840" height="300" background="#00CEC9" border_radius="16">
+          <icon size="48" color="#FFFFFF">📈</icon>
+          <heading size="20" weight="bold" color="#FFFFFF">Emerging Market Boom</heading>
+          <text size="15" color="#DFE6E9">China, India, SE Asia drove demand growth with 0.6-0.8 GDP elasticity.</text>
+        </item>
+        <item x="80" y="520" width="840" height="300" background="#FDCB6E" border_radius="16">
+          <icon size="48" color="#2D3436">⚡</icon>
+          <heading size="20" weight="bold" color="#2D3436">Efficiency Offset</heading>
+          <text size="15" color="#636E72">OECD vehicle efficiency improved 25%, limiting per-vehicle consumption.</text>
+        </item>
+        <item x="960" y="520" width="840" height="300" background="#E17055" border_radius="16">
+          <icon size="48" color="#FFFFFF">🔋</icon>
+          <heading size="20" weight="bold" color="#FFFFFF">EV Emergence</heading>
+          <text size="15" color="#DFE6E9">30M EVs displaced ~1.3 mb/d by 2024. Impact accelerating rapidly.</text>
+        </item>
+      </icon_grid>
+    </content>
+  </slide>
+
+  <!-- Slide 6: Forecast -->
+  <slide number="6" type="data_visualization" template="data_viz_chart_callout_v5">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#6C5CE7</accent_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="28" weight="bold" color="#2D3436">
+        Base Case Forecast: IEA STEPS (2024-2050)
+      </title>
+      <visualization x="80" y="140" width="1400" height="740" type="line_chart">
+        <chart_config>
+          <chart_type>line</chart_type>
+          <x_axis>
+            <label>Year</label>
+            <type>time</type>
+          </x_axis>
+          <y_axis>
+            <label>Trillion USD</label>
+            <format>$0.0T</format>
+          </y_axis>
+          <colors>
+            <primary>#6C5CE7</primary>
+          </colors>
+          <line_width>3</line_width>
+        </chart_config>
+        <data_series>
+          <series name="Value Pool" color="#6C5CE7" type="line">
+            <point x="2024" y="3.76" label="Now"/>
+            <point x="2030" y="4.42"/>
+            <point x="2040" y="4.89"/>
+            <point x="2050" y="5.81" label="Target"/>
+          </series>
+        </data_series>
+      </visualization>
+      <callout_stack x="1500" y="200" width="380" height="600">
+        <callout background="#6C5CE7" border_radius="12">
+          <label size="12" color="#DFE6E9">Value Growth</label>
+          <value size="36" weight="bold" color="#FFFFFF">+54%</value>
+        </callout>
+        <callout background="#E17055" border_radius="12">
+          <label size="12" color="#DFE6E9">Volume Change</label>
+          <value size="36" weight="bold" color="#FFFFFF">-18%</value>
+        </callout>
+        <callout background="#00CEC9" border_radius="12">
+          <label size="12" color="#FFFFFF">Price CAGR</label>
+          <value size="36" weight="bold" color="#FFFFFF">2.5%</value>
+        </callout>
+      </callout_stack>
+    </content>
+    <footer x="80" y="980" width="1760" height="60">
+      <source size="10" color="#B2BEC3">Source: IEA WEO 2024 STEPS</source>
+    </footer>
+  </slide>
+
+  <!-- Slide 7: Scenario Comparison -->
+  <slide number="7" type="comparison" template="comparison_card_grid_v4">
+    <design>
+      <background_color>#F8F9FA</background_color>
+      <accent_color>#6C5CE7</accent_color>
+      <layout>grid</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="28" weight="bold" color="#2D3436">
+        2050: Four Possible Futures
+      </title>
+      <subtitle x="80" y="130" width="1760" height="40" size="16" color="#636E72">
+        From $0.38T to $7.96T — a 21× range of outcomes
+      </subtitle>
+      <card_grid x="80" y="200" width="1760" height="680" columns="4">
+        <card x="80" y="200" width="400" height="680" background="#FFFFFF" border_radius="16" shadow="true">
+          <badge color="#FFFFFF" background="#00B894">BULLISH</badge>
+          <header size="18" weight="bold" color="#00B894">OPEC Main</header>
+          <value size="48" weight="bold" color="#00B894">$7.96T</value>
+          <details>
+            <point icon="📊">3.90T liters</point>
+            <point icon="🚗">Slow EV adoption</point>
+            <point icon="🌏">Strong EM growth</point>
+          </details>
+        </card>
+        <card x="520" y="200" width="400" height="680" background="#6C5CE7" border_radius="16" shadow="true" highlight="true">
+          <badge color="#6C5CE7" background="#FFFFFF">BASE CASE</badge>
+          <header size="18" weight="bold" color="#FFFFFF">IEA STEPS</header>
+          <value size="48" weight="bold" color="#FFFFFF">$5.81T</value>
+          <details color="#DFE6E9">
+            <point icon="📊">2.65T liters</point>
+            <point icon="📋">Current policies</point>
+            <point icon="🔌">50% EV fleet</point>
+          </details>
+        </card>
+        <card x="960" y="200" width="400" height="680" background="#FFFFFF" border_radius="16" shadow="true">
+          <badge color="#FFFFFF" background="#FDCB6E">MODERATE</badge>
+          <header size="18" weight="bold" color="#FDCB6E">IEA APS</header>
+          <value size="48" weight="bold" color="#FDCB6E">$2.80T</value>
+          <details>
+            <point icon="📊">1.49T liters</point>
+            <point icon="🌡️">Pledges achieved</point>
+            <point icon="🔌">70% EV fleet</point>
+          </details>
+        </card>
+        <card x="1400" y="200" width="400" height="680" background="#FFFFFF" border_radius="16" shadow="true">
+          <badge color="#FFFFFF" background="#E17055">BEARISH</badge>
+          <header size="18" weight="bold" color="#E17055">Net Zero</header>
+          <value size="48" weight="bold" color="#E17055">$0.38T</value>
+          <details>
+            <point icon="📊">0.20T liters</point>
+            <point icon="🌍">1.5°C pathway</point>
+            <point icon="🔌">95%+ EV fleet</point>
+          </details>
+        </card>
+      </card_grid>
+    </content>
+    <footer x="80" y="980" width="1760" height="60">
+      <source size="10" color="#B2BEC3">Source: IEA WEO 2024, OPEC WOO 2025</source>
+    </footer>
+  </slide>
+
+  <!-- Slide 8: Key Insight -->
+  <slide number="8" type="key_insight" template="key_insight_centered_v1">
+    <design>
+      <background_color>#6C5CE7</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <icon x="860" y="180" size="80" color="#FDCB6E">💡</icon>
+      <title x="80" y="300" width="1760" height="100" size="44" weight="bold" color="#FFFFFF" align="center">
+        The Great Decoupling
+      </title>
+      <main_text x="200" y="430" width="1520" height="150" size="22" color="#DFE6E9" align="center" line_height="1.6">
+        For the first time in industry history, the market will grow in value while shrinking in volume. Price inflation becomes the sole growth driver after 2030.
+      </main_text>
+      <stat_comparison x="300" y="620" width="1320" height="250">
+        <stat_left background="#E17055" border_radius="16">
+          <label size="16" color="#DFE6E9">Volume</label>
+          <value size="64" weight="bold" color="#FFFFFF">-18%</value>
+        </stat_left>
+        <stat_right background="#00CEC9" border_radius="16">
+          <label size="16" color="#DFE6E9">Value</label>
+          <value size="64" weight="bold" color="#FFFFFF">+54%</value>
+        </stat_right>
+      </stat_comparison>
+    </content>
+  </slide>
+
+  <!-- Slide 9: Takeaways -->
+  <slide number="9" type="takeaways" template="takeaways_cards_v3">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#6C5CE7</accent_color>
+      <layout>grid</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="28" weight="bold" color="#2D3436">
+        What This Means
+      </title>
+      <card_grid x="80" y="150" width="1760" height="720" columns="2">
+        <card x="80" y="150" width="840" height="340" background="#F8F9FA" border_left="6" border_color="#6C5CE7" border_radius="8">
+          <number size="48" weight="bold" color="#6C5CE7">01</number>
+          <heading size="20" weight="bold" color="#2D3436">Market Entering Maturity</heading>
+          <text size="15" color="#636E72">OECD volumes already flat. Emerging market growth sustains demand until 2030, then global decline begins.</text>
+        </card>
+        <card x="960" y="150" width="840" height="340" background="#F8F9FA" border_left="6" border_color="#00CEC9" border_radius="8">
+          <number size="48" weight="bold" color="#00CEC9">02</number>
+          <heading size="20" weight="bold" color="#2D3436">Price-Driven Value</heading>
+          <text size="15" color="#636E72">Post-2030 value growth is entirely price-dependent. Carbon taxes and supply discipline enable pricing power.</text>
+        </card>
+        <card x="80" y="510" width="840" height="340" background="#F8F9FA" border_left="6" border_color="#FDCB6E" border_radius="8">
+          <number size="48" weight="bold" color="#FDCB6E">03</number>
+          <heading size="20" weight="bold" color="#2D3436">Product Mix Shift</heading>
+          <text size="15" color="#636E72">Gasoline share rises to 52% by 2050 as commercial electrification pressures diesel harder than passenger segment.</text>
+        </card>
+        <card x="960" y="510" width="840" height="340" background="#F8F9FA" border_left="6" border_color="#E17055" border_radius="8">
+          <number size="48" weight="bold" color="#E17055">04</number>
+          <heading size="20" weight="bold" color="#2D3436">Extreme Uncertainty</heading>
+          <text size="15" color="#636E72">21× scenario range means policy decisions in 2025-2035 are determinative. EV adoption is the key variable.</text>
+        </card>
+      </card_grid>
+    </content>
+  </slide>
+
+  <!-- Slide 10: Closing -->
+  <slide number="10" type="closing" template="closing_simple_v1">
+    <design>
+      <background_color>#6C5CE7</background_color>
+      <layout>centered</layout>
+      <geometric_shapes>
+        <shape type="circle" x="200" y="200" radius="100" color="#A29BFE" opacity="0.3"/>
+        <shape type="circle" x="1700" y="800" radius="150" color="#00CEC9" opacity="0.2"/>
+      </geometric_shapes>
+    </design>
+    <content>
+      <title x="80" y="420" width="1760" height="120" size="52" weight="bold" color="#FFFFFF" align="center">
+        Questions?
+      </title>
+      <subtitle x="80" y="570" width="1760" height="60" size="22" color="#DFE6E9" align="center">
+        Let's discuss the implications
+      </subtitle>
+    </content>
+  </slide>
+
+</presentation>
+

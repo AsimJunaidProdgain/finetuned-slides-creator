@@ -1,0 +1,184 @@
+<presentation>
+  <metadata>
+    <title>Global Retail Fuels Value Pool: Motor Gasoline and Diesel (2000-2050)</title>
+    <total_slides>11</total_slides>
+  </metadata>
+
+  <slide number="1" type="title">
+# Global Retail Fuels Value Pool
+
+**Price & Volume Dynamics: 2000-2050**
+
+- Scope: Motor gasoline + diesel at retail
+- Geographic: Global aggregate
+- Currency: Nominal USD
+  </slide>
+
+  <slide number="2" type="executive_summary">
+## Executive Summary
+
+**$3.76T** Market Today
+
+### The Dual Dynamic
+
+| Metric | 2000-2024 | 2024-2050 |
+|--------|-----------|-----------|
+| **Volume CAGR** | 0.8% | -0.8% |
+| **Price CAGR** | 3.7% | 2.5% |
+| **Value CAGR** | 4.55% | 1.7% |
+
+> Past: Volume + Price = Growth
+> Future: Price alone drives value as volumes decline
+
+*Source: OPEC ASB, IEA WEO*
+  </slide>
+
+  <slide number="3" type="data_visualization">
+## Price History: Tracking Crude Oil
+
+| Year | Gasoline | Diesel | Brent |
+|------|----------|--------|-------|
+| 2000 | $0.50/L | $0.47/L | $29/bbl |
+| 2008 | $1.07/L | $1.21/L | $97/bbl |
+| 2012 | $1.20/L | $1.26/L | $112/bbl |
+| 2016 | $0.73/L | $0.73/L | $44/bbl |
+| 2020 | $0.73/L | $0.81/L | $42/bbl |
+| 2022 | $1.32/L | $1.58/L | $101/bbl |
+| 2024 | $1.11/L | $1.19/L | $83/bbl |
+
+> 40-60% crude oil pass-through to retail prices
+
+*Source: EIA, IEA*
+  </slide>
+
+  <slide number="4" type="comparison">
+## Price Components: Where Does Money Go?
+
+| Component | % of Price | Variability |
+|-----------|------------|-------------|
+| **Crude Oil** | 40-60% | High |
+| **Refining + Distribution** | 10-15% | Moderate |
+| **Excise Taxes** | 20-40% | Policy-driven |
+| **VAT/Sales Tax** | 10-20% | Policy-driven |
+
+### Regional Price Benchmarks (2024)
+
+| Region | vs Global Avg |
+|--------|---------------|
+| 🇺🇸 USA | -20 to -30% |
+| 🇪🇺 Europe | +50 to +80% |
+| 🌍 EM | Wide variance |
+
+> Tax policy creates regional price divergence
+  </slide>
+
+  <slide number="5" type="key_insight">
+## The Diesel Premium Story
+
+> Diesel commanded up to **20% premium** during 2022 crisis; now normalized to **8%**
+
+| Year | Premium | Context |
+|------|---------|---------|
+| 2000-2007 | 0-5% | Balanced |
+| 2008 | 13% | Refinery constraints |
+| 2012-2014 | 5-8% | High diesel era |
+| 2020 | 11% | Freight held demand |
+| 2022 | **20%** | Russia ban, supply crisis |
+| 2024 | 8% | Normalized |
+
+Diesel premium reflects commercial demand inelasticity and refining tightness.
+  </slide>
+
+  <slide number="6" type="data_visualization">
+## Volume Trajectory: The Growth Story Ends
+
+| Year | Total (T L) | Gasoline | Diesel |
+|------|-------------|----------|--------|
+| 2000 | 2.67 | 1,278B | 1,394B |
+| 2010 | 2.87 | 1,385B | 1,480B |
+| 2019 | 3.19 | 1,540B | 1,648B |
+| 2020 | 2.91 | 1,377B | 1,533B |
+| 2024 | 3.26 | 1,581B | 1,675B |
+| 2030 | 3.30 | 1,624B | 1,677B |
+| 2050 | 2.65 | 1,380B | 1,274B |
+
+> Volume peaks 2028-2030, then -18% decline by 2050
+
+*Source: OPEC ASB, IEA STEPS*
+  </slide>
+
+  <slide number="7" type="key_metrics">
+## Volume Drivers: Push & Pull
+
+| Force | Direction | 2024 Impact |
+|-------|-----------|-------------|
+| 🚗 **Vehicle Fleet** | ↑ | +1.4B vehicles since 2000 |
+| 📈 **GDP Growth** | ↑ | Emerging markets drive demand |
+| ⚡ **Efficiency** | ↓ | -25% fuel/vehicle (OECD) |
+| 🔋 **EV Fleet** | ↓ | 30M EVs, -1.3M bpd |
+| 🚌 **Modal Shift** | ↓ | Transit, rail alternatives |
+
+> Net result: Volume growth slowed to 0.8% CAGR
+  </slide>
+
+  <slide number="8" type="data_visualization">
+## The Future: Price Must Do the Heavy Lifting
+
+| Year | Volume | Avg Price | Value |
+|------|--------|-----------|-------|
+| 2024 | 3.26T L | $1.15/L | $3.76T |
+| 2030 | 3.30T L | $1.34/L | $4.42T |
+| 2040 | 2.86T L | $1.71/L | $4.89T |
+| 2050 | 2.65T L | $2.19/L | $5.81T |
+
+| Change 2024→2050 | |
+|------------------|---|
+| Volume | **-18%** |
+| Price | **+90%** |
+| Value | **+55%** |
+
+> Price growth of 2.5%/year (inflation + carbon) sustains value
+
+*Source: IEA STEPS*
+  </slide>
+
+  <slide number="9" type="comparison">
+## Sensitivity: What Moves the 2050 Number?
+
+| Variable | Base | ±10% Impact |
+|----------|------|-------------|
+| **Price Growth** | 2.5%/yr | ±$1.9T (±17%) |
+| **EV Adoption** | 40% 2040 | ±$1.2T (±10%) |
+| **EM GDP** | 4.5%/yr | ±$0.8T (±7%) |
+| **Efficiency** | 1.0%/yr | ±$0.6T (±5%) |
+
+> 💡 **Price assumptions dominate** outcome uncertainty
+
+*Source: Report sensitivity analysis*
+  </slide>
+
+  <slide number="10" type="takeaways">
+## Key Insights
+
+1. 💰 **Price = 85% of historical value growth** — volume was secondary
+
+2. 📊 **Future is price-only** — volume declines post-2030, price must compensate
+
+3. ⛽ **Diesel premium volatile** — 0-20% depending on supply/demand
+
+4. 🌍 **Regional prices diverge** — tax policy creates 2× difference
+
+5. 🔮 **Price assumptions matter most** — inflation + carbon pricing are key variables
+  </slide>
+
+  <slide number="11" type="closing">
+# Questions?
+
+**Thank You**
+
+*Price data confidence: 75/100*
+*Volume data confidence: 85/100 (2011+)*
+  </slide>
+
+</presentation>
+

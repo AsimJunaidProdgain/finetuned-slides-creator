@@ -1,0 +1,428 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<presentation>
+  <metadata>
+    <title>Saudi Arabia Snacking: Consumer &amp; Health Trends</title>
+    <report_type>market_analysis</report_type>
+    <total_slides>12</total_slides>
+    <color_scheme>vibrant_multi</color_scheme>
+    <audience>executive</audience>
+    <slide_dimensions>
+      <width>1920</width>
+      <height>1080</height>
+      <aspect_ratio>16:9</aspect_ratio>
+    </slide_dimensions>
+  </metadata>
+
+  <!-- Slide 1: Title -->
+  <slide number="1" type="title" template="title_gradient_background_v4">
+    <design>
+      <background_color>#2C3E50</background_color>
+      <accent_color>#E74C3C</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title x="80" y="350" width="1760" height="150" size="48" weight="bold" color="#FFFFFF" align="center">
+        Consumer &amp; Health Trends in Saudi Snacking
+      </title>
+      <subtitle x="80" y="520" width="1760" height="80" size="24" weight="normal" color="#ECF0F1" align="center">
+        How Health Consciousness &amp; Regulation Are Reshaping the Market
+      </subtitle>
+      <metadata_bar x="80" y="920" width="1760" height="60" position="bottom">
+        <item>Research Period: 2023-2025</item>
+        <item>Focus: Consumer Behavior</item>
+        <item>December 2025</item>
+      </metadata_bar>
+    </content>
+  </slide>
+
+  <!-- Slide 2: Executive Summary -->
+  <slide number="2" type="executive_summary" template="exec_summary_three_metrics_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#E74C3C</accent_color>
+      <layout>split_horizontal</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="36" weight="bold" color="#2C3E50">
+        The Health-Conscious Saudi Consumer
+      </title>
+      <metrics_row x="80" y="160" width="1760" height="280">
+        <metric x="80" y="160" width="520" height="280">
+          <value size="72" weight="bold" color="#E74C3C">62%</value>
+          <label size="18" color="#333333">Consider Health in Purchases</label>
+        </metric>
+        <metric x="640" y="160" width="520" height="280">
+          <value size="72" weight="bold" color="#3498DB">48%</value>
+          <label size="18" color="#333333">Read Nutritional Labels</label>
+        </metric>
+        <metric x="1200" y="160" width="520" height="280">
+          <value size="72" weight="bold" color="#27AE60">50%+</value>
+          <label size="18" color="#333333">Increased Fresh Produce</label>
+        </metric>
+      </metrics_row>
+      <bullet_points x="80" y="480" width="1760" height="400" style="key_facts">
+        <point icon="trend_up">SFDA regulations (trans fat ban, menu disclosure) reinforce health trends</point>
+        <point icon="insight">Young demographics (71% under 35) driving digital and health orientation</point>
+        <point icon="target">Reformulation opportunity: baked, protein-enriched, reduced sugar</point>
+        <point icon="alert">Dual behavior: 78% seek promotions while 71% pay more for quality</point>
+      </bullet_points>
+    </content>
+    <footer x="80" y="980" width="1760" height="60">
+      <source size="12" color="#999999">Source: PwC Voice of Consumer 2024 Saudi Arabia</source>
+    </footer>
+  </slide>
+
+  <!-- Slide 3: Section Divider - Demographics -->
+  <slide number="3" type="section_divider" template="section_divider_accent_v1">
+    <design>
+      <background_color>#E74C3C</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number size="120" weight="bold" color="#FFFFFF" opacity="0.3">01</section_number>
+      <title x="80" y="400" width="1760" height="100" size="48" weight="bold" color="#FFFFFF" align="center">
+        Young &amp; Digital Demographics
+      </title>
+      <subtitle x="80" y="520" width="1760" height="60" size="20" color="#FFFFFF" opacity="0.8" align="center">
+        Understanding Saudi Arabia's snacking consumer base
+      </subtitle>
+    </content>
+  </slide>
+
+  <!-- Slide 4: Demographics Deep Dive -->
+  <slide number="4" type="data_visualization" template="data_viz_chart_left_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#E74C3C</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="32" weight="bold" color="#2C3E50">
+        Saudi Arabia's Youth-Driven Market
+      </title>
+      <section x="80" y="150" width="1000" height="750" position="left">
+        <visualization x="0" y="0" width="1000" height="600" type="pie_chart">
+          <chart_config>
+            <chart_type>donut</chart_type>
+            <colors>
+              <primary>#E74C3C</primary>
+              <secondary>#3498DB</secondary>
+              <tertiary>#95A5A6</tertiary>
+            </colors>
+          </chart_config>
+          <data_series>
+            <series name="Age Distribution">
+              <point x="Under 35" y="71" label="Youth"/>
+              <point x="35-54" y="20"/>
+              <point x="55+" y="9"/>
+            </series>
+          </data_series>
+        </visualization>
+      </section>
+      <section x="1120" y="150" width="720" height="750" position="right">
+        <bullet_points style="icon_bullets">
+          <point icon="users">71% population under 35 years</point>
+          <point icon="globe">High digital fluency and app usage</point>
+          <point icon="clock">On-the-go snacking occasions</point>
+          <point icon="target">School, university, work snacking</point>
+          <point icon="trend_up">40% demand convenience tech (self-checkout)</point>
+        </bullet_points>
+      </section>
+    </content>
+    <footer x="80" y="980" width="1760" height="60">
+      <source size="12" color="#999999">Source: GASTAT Census 2022, PwC 2024</source>
+    </footer>
+  </slide>
+
+  <!-- Slide 5: Health Consciousness -->
+  <slide number="5" type="key_insight" template="key_insight_split_metrics_v4">
+    <design>
+      <background_color>#F8F9FA</background_color>
+      <accent_color>#27AE60</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <icon x="860" y="120" size="96">🥗</icon>
+      <title x="80" y="250" width="1760" height="80" size="40" weight="bold" color="#27AE60" align="center">
+        Health Is Now a Purchase Driver
+      </title>
+      <main_text x="200" y="350" width="1520" height="120" size="22" color="#333333" align="center">
+        Saudi consumers increasingly prioritize health in food decisions, creating substantial opportunity for "better-for-you" snack positioning.
+      </main_text>
+      <supporting_metrics x="200" y="500" width="1520" height="300">
+        <metric x="200" y="500" width="350" height="200">
+          <label size="16" color="#666666">Consider Health</label>
+          <value size="56" weight="bold" color="#27AE60">62%</value>
+        </metric>
+        <metric x="600" y="500" width="350" height="200">
+          <label size="16" color="#666666">Read Labels</label>
+          <value size="56" weight="bold" color="#27AE60">48%</value>
+        </metric>
+        <metric x="1000" y="500" width="350" height="200">
+          <label size="16" color="#666666">Increase Fresh</label>
+          <value size="56" weight="bold" color="#27AE60">50%+</value>
+        </metric>
+        <metric x="1400" y="500" width="350" height="200">
+          <label size="16" color="#666666">Pay for Quality</label>
+          <value size="56" weight="bold" color="#27AE60">71%</value>
+        </metric>
+      </supporting_metrics>
+    </content>
+  </slide>
+
+  <!-- Slide 6: Section Divider - Regulation -->
+  <slide number="6" type="section_divider" template="section_divider_accent_v1">
+    <design>
+      <background_color>#3498DB</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number size="120" weight="bold" color="#FFFFFF" opacity="0.3">02</section_number>
+      <title x="80" y="400" width="1760" height="100" size="48" weight="bold" color="#FFFFFF" align="center">
+        Regulatory Tailwinds
+      </title>
+      <subtitle x="80" y="520" width="1760" height="60" size="20" color="#FFFFFF" opacity="0.8" align="center">
+        SFDA policies creating reformulation imperative
+      </subtitle>
+    </content>
+  </slide>
+
+  <!-- Slide 7: SFDA Regulatory Framework -->
+  <slide number="7" type="process_flow" template="process_horizontal_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#3498DB</accent_color>
+      <layout>horizontal</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="32" weight="bold" color="#2C3E50">
+        SFDA Health Policy Evolution
+      </title>
+      <subtitle x="80" y="130" width="1760" height="40" size="16" color="#666666">
+        Progressive regulation creating healthier snack ecosystem
+      </subtitle>
+      <process_steps x="80" y="200" width="1760" height="700" direction="horizontal" connector="arrow">
+        <step number="1" color="#E74C3C">
+          <icon>📋</icon>
+          <title>Labeling (2016)</title>
+          <description>Trans fat disclosure required on packaging</description>
+        </step>
+        <step number="2" color="#F39C12">
+          <icon>⚖️</icon>
+          <title>Limits (2017)</title>
+          <description>Maximum trans fat thresholds established</description>
+        </step>
+        <step number="3" color="#27AE60">
+          <icon>🚫</icon>
+          <title>PHO Ban (2020)</title>
+          <description>Complete elimination of industrial trans fats</description>
+        </step>
+        <step number="4" color="#3498DB">
+          <icon>📊</icon>
+          <title>Disclosure (2025)</title>
+          <description>Menu calories, saltshaker icons, activity equivalents</description>
+        </step>
+      </process_steps>
+      <callout_box x="600" y="750" width="720" height="120" style="info" border_color="#3498DB">
+        <text size="14">While focused on foodservice, menu disclosure raises consumer transparency expectations for retail snack labeling</text>
+      </callout_box>
+    </content>
+  </slide>
+
+  <!-- Slide 8: Product Reformulation Response -->
+  <slide number="8" type="comparison" template="comparison_three_column_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#27AE60</accent_color>
+      <layout>multi_column</layout>
+      <columns>3</columns>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="32" weight="bold" color="#2C3E50">
+        Health-Forward Innovation Response
+      </title>
+      <subtitle x="80" y="130" width="1760" height="40" size="16" color="#666666">
+        Brands reformulating to align with health consciousness and regulation
+      </subtitle>
+      <comparison_grid x="80" y="190" width="1760" height="700" columns="3">
+        <item position="1" x="80" y="190" width="520" height="700">
+          <header color="#27AE60" size="20" weight="bold">Baked Not Fried</header>
+          <icon size="48">🥔</icon>
+          <details>
+            <point>Forno Tomato &amp; Herbs 160g</point>
+            <point>Forno Cheese Onion 160g</point>
+            <point>No trans fats positioning</point>
+            <point>Healthier alternative claim</point>
+          </details>
+        </item>
+        <item position="2" x="640" y="190" width="520" height="700">
+          <header color="#3498DB" size="20" weight="bold">High Protein</header>
+          <icon size="48">💪</icon>
+          <details>
+            <point>Think Bars: 61.89 SAR/100g</point>
+            <point>Barebells, FULFIL on Noon</point>
+            <point>15-20g protein per bar</point>
+            <point>Fitness-oriented targeting</point>
+          </details>
+        </item>
+        <item position="3" x="1200" y="190" width="520" height="700">
+          <header color="#9B59B6" size="20" weight="bold">Clean Label</header>
+          <icon size="48">🌿</icon>
+          <details>
+            <point>Natural ingredients emphasis</point>
+            <point>No artificial colors/flavors</point>
+            <point>Reduced sugar formulations</point>
+            <point>Transparency messaging</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+    <footer x="80" y="980" width="1760" height="60">
+      <source size="12" color="#999999">Source: Carrefour, Noon Product Listings (December 2025)</source>
+    </footer>
+  </slide>
+
+  <!-- Slide 9: Value Paradox -->
+  <slide number="9" type="key_insight" template="key_insight_comparison_v9">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#E74C3C</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="36" weight="bold" color="#2C3E50">
+        The Consumer Paradox: Premium &amp; Promotion
+      </title>
+      <comparison_grid x="80" y="160" width="1760" height="700" columns="2">
+        <item position="1" x="80" y="160" width="800" height="700">
+          <header color="#E74C3C" size="24" weight="bold">Value-Seeking Behavior</header>
+          <metric>
+            <value size="72" weight="bold" color="#E74C3C">78%</value>
+            <label size="18">Actively Seek Promotions</label>
+          </metric>
+          <details>
+            <point icon="alert">80%+ monitor essential item prices</point>
+            <point icon="money">41% cite price as key consideration</point>
+            <point icon="chart">Food CPI only +1.1% YoY (Sept 2025)</point>
+          </details>
+        </item>
+        <item position="2" x="960" y="160" width="800" height="700">
+          <header color="#27AE60" size="24" weight="bold">Premium Willingness</header>
+          <metric>
+            <value size="72" weight="bold" color="#27AE60">71%</value>
+            <label size="18">Pay More for Quality</label>
+          </metric>
+          <details>
+            <point icon="star">25% FMCG spend on premium/luxury</point>
+            <point icon="trend_up">Galaxy Kunafa at 39.94 SAR/100g succeeds</point>
+            <point icon="target">Lindt at 31.95 SAR/100g available</point>
+          </details>
+        </item>
+      </comparison_grid>
+      <callout_box x="600" y="800" width="720" height="100" style="warning" border_color="#F39C12">
+        <text size="14" weight="bold">Implication: Segment-specific strategies required—premium for indulgence, promotional for everyday</text>
+      </callout_box>
+    </content>
+  </slide>
+
+  <!-- Slide 10: Ramadan Impact -->
+  <slide number="10" type="data_visualization" template="data_viz_chart_callout_v5">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#9B59B6</accent_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="32" weight="bold" color="#2C3E50">
+        Ramadan: The Consumption Spike
+      </title>
+      <subtitle x="80" y="130" width="1760" height="40" size="16" color="#666666">
+        53% of consumers increase spending by &gt;50% during Ramadan
+      </subtitle>
+      <visualization x="80" y="190" width="1200" height="650" type="bar_chart">
+        <chart_config>
+          <chart_type>bar</chart_type>
+          <x_axis>
+            <label>Shopping Timing</label>
+            <type>category</type>
+          </x_axis>
+          <y_axis>
+            <label>% of Consumers</label>
+            <type>percentage</type>
+          </y_axis>
+          <colors>
+            <primary>#9B59B6</primary>
+          </colors>
+        </chart_config>
+        <data_series>
+          <series name="Ramadan Shopping Start" color="#9B59B6">
+            <point x="Last Week Before" y="39"/>
+            <point x="Two Weeks Before" y="35"/>
+            <point x="Earlier" y="26"/>
+          </series>
+        </data_series>
+      </visualization>
+      <section x="1320" y="190" width="560" height="650" position="right">
+        <bullet_points style="key_facts">
+          <point icon="trend_up">53% increase spend 50%+</point>
+          <point icon="target">48% prefer large stores</point>
+          <point icon="money">Promotions drive traffic</point>
+          <point icon="star">Dates, maamoul, premium gifts peak</point>
+        </bullet_points>
+      </section>
+    </content>
+    <footer x="80" y="980" width="1760" height="60">
+      <source size="12" color="#999999">Source: Steady Pace Consultancy Ramadan Study (February 2025)</source>
+    </footer>
+  </slide>
+
+  <!-- Slide 11: Strategic Recommendations -->
+  <slide number="11" type="recommendations" template="recommendations_priority_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#E74C3C</accent_color>
+      <layout>centered_list</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="36" weight="bold" color="#2C3E50">
+        Recommendations for Health-Forward Strategy
+      </title>
+      <recommendation_list x="80" y="160" width="1760" height="750">
+        <recommendation priority="1" badge_color="#E74C3C" x="80" y="160" width="1760" height="180">
+          <heading size="20" weight="bold">Accelerate Reformulation Pipeline</heading>
+          <text size="16">Expand baked, reduced-sugar, high-protein SKUs to capitalize on 62% health-conscious segment before competitors.</text>
+        </recommendation>
+        <recommendation priority="2" badge_color="#F39C12" x="80" y="360" width="1760" height="180">
+          <heading size="20" weight="bold">Transparent Labeling as Differentiator</heading>
+          <text size="16">Go beyond SFDA requirements with front-of-pack nutrition scores to build trust with label-reading 48%.</text>
+        </recommendation>
+        <recommendation priority="3" badge_color="#27AE60" x="80" y="560" width="1760" height="180">
+          <heading size="20" weight="bold">Dual-Track Portfolio Architecture</heading>
+          <text size="16">Maintain value tier for promotion-seekers (78%) while developing premium health tier for quality-payers (71%).</text>
+        </recommendation>
+        <recommendation priority="4" badge_color="#3498DB" x="80" y="760" width="1760" height="180">
+          <heading size="20" weight="bold">Ramadan Health Positioning</heading>
+          <text size="16">Launch Ramadan-specific healthy options (dates-based, portion-controlled) capturing health + cultural resonance.</text>
+        </recommendation>
+      </recommendation_list>
+    </content>
+  </slide>
+
+  <!-- Slide 12: Closing -->
+  <slide number="12" type="closing" template="closing_simple_v1">
+    <design>
+      <background_color>#2C3E50</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title x="80" y="400" width="1760" height="150" size="64" weight="bold" color="#FFFFFF" align="center">
+        Questions?
+      </title>
+      <subtitle x="80" y="580" width="1760" height="80" size="28" color="#ECF0F1" align="center" opacity="0.9">
+        Thank you
+      </subtitle>
+    </content>
+  </slide>
+
+</presentation>
+

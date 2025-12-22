@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<presentation>
+  <metadata>
+    <title>Website Hyperpersonalization: Vendor Comparison Guide</title>
+    <total_slides>10</total_slides>
+  </metadata>
+
+  <slide number="1" type="title">
+# Hyperpersonalization Vendor Comparison
+
+**Enterprise Platform Evaluation for Builder.io Integration**
+
+- 6 Enterprise Platforms Analyzed
+- Focus: API-First Architecture
+- December 2025
+  </slide>
+
+  <slide number="2" type="executive_summary">
+## Vendor Landscape Overview
+
+**6 Platforms** Evaluated for Builder.io Compatibility
+
+### Selection Criteria
+
+- 🔌 **API-First Architecture** — REST/GraphQL integration support
+- 🗃️ **CDP/CRM Activation** — Data connector ecosystem
+- 🤖 **AI/ML Capability** — Recommendation and decisioning maturity
+- ⚡ **Energy Sector Fit** — Industry precedent and compliance
+
+> All platforms support headless integration; decision hinges on ecosystem fit
+
+*Source: Vendor documentation, analyst research 2024-2025*
+  </slide>
+
+  <slide number="3" type="table_data">
+## Full Vendor Comparison
+
+| Vendor | AI/ML | Builder.io Fit | CDP Integration | Est. Cost |
+|--------|-------|----------------|-----------------|-----------|
+| **Adobe Target** | ⭐⭐⭐⭐⭐ | ⭐⭐⭐ | ⭐⭐⭐⭐⭐ | $100-500K |
+| **Optimizely** | ⭐⭐⭐ | ⭐⭐⭐⭐ | ⭐⭐⭐⭐ | $50-300K |
+| **Dynamic Yield** | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐ | ⭐⭐⭐⭐ | $150-400K |
+| **Salesforce MCP** | ⭐⭐⭐⭐ | ⭐⭐⭐ | ⭐⭐⭐⭐⭐ | $75-250K |
+| **Monetate** | ⭐⭐⭐ | ⭐⭐⭐ | ⭐⭐⭐ | $60-200K |
+| **Sitecore** | ⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | $100-350K |
+
+> Pricing estimates based on typical enterprise contracts
+  </slide>
+
+  <slide number="4" type="key_insight">
+## Adobe Target
+
+> **Best for:** Organizations already invested in Adobe Experience Cloud ecosystem
+
+### Strengths
+- 🤖 **Adobe Sensei AI** — Industry-leading Auto-Target and Auto-Allocate
+- 🌐 **Omnichannel** — Web, mobile, email, in-store via Journey Optimizer
+- ⚡ **Server-Side SDKs** — Java, Node.js, Python for sub-50ms latency
+
+### Considerations
+- ⚠️ **4-8 weeks** custom engineering for Builder.io integration
+- ⚠️ Premium pricing; significant ecosystem commitment
+- ✅ E.ON energy sector case study documented
+  </slide>
+
+  <slide number="5" type="key_insight">
+## Optimizely
+
+> **Best for:** Experimentation-first organizations prioritizing statistical rigor
+
+### Strengths
+- 🧪 **Stats Engine** — Sequential testing for faster experiment conclusions
+- 🚩 **Feature Flags** — Tie personalization to progressive rollouts
+- 💻 **Developer-Friendly** — 15+ SDK languages, clean documentation
+
+### Considerations
+- ⚠️ AI/ML recommendations module newer than competitors
+- ✅ More affordable than Adobe at similar traffic volume
+- ✅ Edge SDK compatible with Vercel, Cloudflare
+  </slide>
+
+  <slide number="6" type="key_insight">
+## Sitecore Personalize
+
+> **Best for:** Composable/headless architectures with native CDP requirement
+
+### Strengths
+- 🏗️ **Composable-First** — Microservices, API-first design philosophy
+- 🗃️ **Native CDP** — Unified customer data platform included
+- 🔧 **Decision Model Studio** — No-code decisioning logic builder
+
+### Considerations
+- ✅ SMUD (utility) case study — energy sector precedent
+- ✅ Best architectural fit for Builder.io and modern stacks
+- ✅ CDP bundling reduces total cost of ownership
+  </slide>
+
+  <slide number="7" type="comparison">
+## Ecosystem Lock-In Analysis
+
+| Vendor | Ecosystem Dependency | Flexibility |
+|--------|---------------------|-------------|
+| **Adobe Target** | High (Adobe stack) | Limited |
+| **Optimizely** | Low | High |
+| **Dynamic Yield** | Medium (Mastercard) | Medium |
+| **Salesforce MCP** | High (Salesforce) | Limited |
+| **Monetate** | Low | High |
+| **Sitecore** | Medium (Sitecore CDP) | Medium-High |
+
+> ⚠️ Salesforce and Adobe require evaluating broader ecosystem commitment
+  </slide>
+
+  <slide number="8" type="table_data">
+## Energy Sector Fit Assessment
+
+| Vendor | Precedent | Compliance | Recommendation |
+|--------|-----------|------------|----------------|
+| **Adobe** | ✅ E.ON | Strong | Good fit |
+| **Optimizely** | ❌ None | Strong | Evaluate |
+| **Dynamic Yield** | ❌ None | Strong | Not ideal |
+| **Salesforce** | ⚠️ CRM common | Strong | Good if Salesforce shop |
+| **Monetate** | ❌ None | Moderate | Not ideal |
+| **Sitecore** | ✅ SMUD | Strong | Excellent fit |
+
+> Adobe and Sitecore have documented utility implementations
+  </slide>
+
+  <slide number="9" type="recommendations">
+## Vendor Recommendations
+
+### Primary Recommendations
+
+1. 🥇 **Sitecore Personalize** — Best composable fit, native CDP, SMUD precedent
+
+2. 🥈 **Optimizely** — Best experimentation, developer-friendly, flexible
+
+### Conditional Recommendations
+
+3. ⚠️ **Adobe Target** — If already using Adobe Experience Cloud
+
+4. ⚠️ **Salesforce MCP** — If already using Salesforce CRM/Data Cloud
+
+> Request demos from top 2-3 vendors before final selection
+  </slide>
+
+  <slide number="10" type="closing">
+# Questions?
+
+**Thank You**
+
+Next Step: Schedule vendor demos and RFP process
+  </slide>
+
+</presentation>
+

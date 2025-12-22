@@ -1,0 +1,470 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<presentation>
+  <metadata>
+    <title>Website Hyperpersonalization: Enterprise Solutions</title>
+    <report_type>solution_guide</report_type>
+    <total_slides>11</total_slides>
+    <color_scheme>navy_executive</color_scheme>
+    <audience>executive</audience>
+    <slide_dimensions>
+      <width>1920</width>
+      <height>1080</height>
+      <aspect_ratio>16:9</aspect_ratio>
+    </slide_dimensions>
+  </metadata>
+
+  <!-- Slide 1: Title - Navy Executive -->
+  <slide number="1" type="title" template="title_executive_v10">
+    <design>
+      <background_color>#0F172A</background_color>
+      <accent_color>#F59E0B</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <logo_placeholder x="80" y="60" width="180" height="50" color="#FFFFFF" opacity="0.6"/>
+      <title x="80" y="350" width="1760" height="150" size="56" weight="bold" color="#FFFFFF" align="center">
+        Hyperpersonalization
+      </title>
+      <subtitle x="80" y="520" width="1760" height="80" size="22" weight="light" color="#94A3B8" align="center">
+        Enterprise Solutions &amp; Implementation Strategy
+      </subtitle>
+      <accent_line x="810" y="650" width="300" height="4" color="#F59E0B"/>
+      <metadata_row x="560" y="780" width="800" height="60">
+        <item color="#64748B">Builder.io Integration</item>
+        <item color="#F59E0B">|</item>
+        <item color="#64748B">6 Platforms Evaluated</item>
+        <item color="#F59E0B">|</item>
+        <item color="#64748B">2025</item>
+      </metadata_row>
+    </content>
+  </slide>
+
+  <!-- Slide 2: Executive Summary -->
+  <slide number="2" type="executive_summary" template="exec_summary_executive_v9">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0F172A</accent_color>
+      <secondary_color>#F59E0B</secondary_color>
+      <layout>split_horizontal</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="32" weight="bold" color="#0F172A">
+        Executive Summary
+      </title>
+      <metrics_row x="80" y="180" width="1760" height="300">
+        <metric x="80" y="180" width="400" height="280" background="#0F172A" border_radius="12">
+          <value size="56" weight="bold" color="#F59E0B">10-30%</value>
+          <label size="14" weight="medium" color="#FFFFFF">Revenue Lift</label>
+          <context size="11" color="#64748B">Personalized experiences</context>
+        </metric>
+        <metric x="520" y="180" width="400" height="280" background="#1E293B" border_radius="12">
+          <value size="56" weight="bold" color="#F59E0B">50%</value>
+          <label size="14" weight="medium" color="#FFFFFF">More Efficient</label>
+          <context size="11" color="#64748B">Marketing spend</context>
+        </metric>
+        <metric x="960" y="180" width="400" height="280" background="#334155" border_radius="12">
+          <value size="56" weight="bold" color="#F59E0B">5-15%</value>
+          <label size="14" weight="medium" color="#FFFFFF">CLV Increase</label>
+          <context size="11" color="#94A3B8">Customer lifetime value</context>
+        </metric>
+        <metric x="1400" y="180" width="400" height="280" background="#475569" border_radius="12">
+          <value size="56" weight="bold" color="#FFFFFF">12 mo</value>
+          <label size="14" weight="medium" color="#FFFFFF">Timeline</label>
+          <context size="11" color="#94A3B8">Phased rollout</context>
+        </metric>
+      </metrics_row>
+      <key_points x="80" y="520" width="1760" height="380" background="#F8FAFC" border_radius="12">
+        <title size="16" weight="bold" color="#0F172A">Key Findings</title>
+        <bullet_points columns="2" style="executive">
+          <point icon="▸" color="#F59E0B">Component-level personalization eliminates manual page variants</point>
+          <point icon="▸" color="#F59E0B">Real-time AI/ML decisioning enables 1:1 individualization</point>
+          <point icon="▸" color="#F59E0B">All 6 evaluated platforms support Builder.io integration</point>
+          <point icon="▸" color="#F59E0B">Phased crawl-walk-run approach recommended</point>
+        </bullet_points>
+      </key_points>
+    </content>
+    <footer x="80" y="980" width="1760" height="60">
+      <source size="10" color="#94A3B8">Source: McKinsey &amp; Company, BCG Research</source>
+    </footer>
+  </slide>
+
+  <!-- Slide 3: Definition -->
+  <slide number="3" type="key_insight" template="key_insight_executive_v7">
+    <design>
+      <background_color>#0F172A</background_color>
+      <accent_color>#F59E0B</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <overline x="80" y="120" width="1760" height="40" size="12" weight="bold" color="#F59E0B" letter_spacing="3" align="center">
+        STRATEGIC DEFINITION
+      </overline>
+      <title x="200" y="200" width="1520" height="120" size="40" weight="bold" color="#FFFFFF" align="center">
+        What is Hyperpersonalization?
+      </title>
+      <definition_box x="200" y="360" width="1520" height="150" border="1" border_color="#334155" border_radius="8">
+        <text size="20" color="#E2E8F0" align="center" line_height="1.6">
+          Real-time data, AI/ML algorithms, and dynamic component rendering delivering individually tailored experiences—moving beyond segments to 1:1 individualization.
+        </text>
+      </definition_box>
+      <pillars x="100" y="560" width="1720" height="380" columns="4">
+        <pillar x="100" y="560" width="400" height="360" background="#1E293B" border_radius="8">
+          <icon size="36" color="#F59E0B">🎯</icon>
+          <title size="15" weight="bold" color="#FFFFFF">Component-Level</title>
+          <text size="12" color="#94A3B8">Modify individual elements based on context</text>
+        </pillar>
+        <pillar x="540" y="560" width="400" height="360" background="#1E293B" border_radius="8">
+          <icon size="36" color="#F59E0B">⚡</icon>
+          <title size="15" weight="bold" color="#FFFFFF">Real-Time</title>
+          <text size="12" color="#94A3B8">Act on behavioral signals instantly</text>
+        </pillar>
+        <pillar x="980" y="560" width="400" height="360" background="#1E293B" border_radius="8">
+          <icon size="36" color="#F59E0B">🤖</icon>
+          <title size="15" weight="bold" color="#FFFFFF">AI/ML-Driven</title>
+          <text size="12" color="#94A3B8">Automated optimal variant selection</text>
+        </pillar>
+        <pillar x="1420" y="560" width="400" height="360" background="#1E293B" border_radius="8">
+          <icon size="36" color="#F59E0B">👤</icon>
+          <title size="15" weight="bold" color="#FFFFFF">1:1 Individual</title>
+          <text size="12" color="#94A3B8">Beyond segments to individuals</text>
+        </pillar>
+      </pillars>
+    </content>
+  </slide>
+
+  <!-- Slide 4: Platform Comparison -->
+  <slide number="4" type="table_data" template="table_executive_v5">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0F172A</accent_color>
+      <secondary_color>#F59E0B</secondary_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="32" weight="bold" color="#0F172A">
+        Platform Evaluation Summary
+      </title>
+      <data_table x="80" y="170" width="1760" height="700" style="executive">
+        <header background="#0F172A" color="#FFFFFF">
+          <column width="18%">Platform</column>
+          <column width="28%">Core Strength</column>
+          <column width="18%">Builder.io Fit</column>
+          <column width="18%">Annual Cost</column>
+          <column width="18%">Recommendation</column>
+        </header>
+        <rows>
+          <row highlight="true" background="#FFFBEB">
+            <cell weight="bold" color="#0F172A">Sitecore</cell>
+            <cell color="#374151">Content-centric; Composable DXP</cell>
+            <cell color="#374151">Full API ✓</cell>
+            <cell color="#374151">$100K-$350K+</cell>
+            <cell badge="true" badge_color="#F59E0B" badge_text_color="#0F172A">TOP PICK</cell>
+          </row>
+          <row highlight="true" background="#FFFBEB">
+            <cell weight="bold" color="#0F172A">Optimizely</cell>
+            <cell color="#374151">Experimentation-first; Feature flags</cell>
+            <cell color="#374151">REST API ✓</cell>
+            <cell color="#374151">$50K-$300K+</cell>
+            <cell badge="true" badge_color="#F59E0B" badge_text_color="#0F172A">TOP PICK</cell>
+          </row>
+          <row>
+            <cell weight="bold" color="#0F172A">Adobe Target</cell>
+            <cell color="#374151">Adobe ecosystem; AI Auto-Target</cell>
+            <cell color="#374151">API/headless ✓</cell>
+            <cell color="#374151">$100K-$500K+</cell>
+            <cell color="#059669">Strong Fit</cell>
+          </row>
+          <row>
+            <cell weight="medium" color="#6B7280">Dynamic Yield</cell>
+            <cell color="#6B7280">Omnichannel; Recommendations</cell>
+            <cell color="#6B7280">API-driven ✓</cell>
+            <cell color="#6B7280">$150K-$400K+</cell>
+            <cell color="#6B7280">Good Option</cell>
+          </row>
+          <row>
+            <cell weight="medium" color="#6B7280">Salesforce MCP</cell>
+            <cell color="#6B7280">Real-time decisioning; Einstein AI</cell>
+            <cell color="#6B7280">API integration ✓</cell>
+            <cell color="#6B7280">$96K+ (list)</cell>
+            <cell color="#6B7280">Good Option</cell>
+          </row>
+          <row>
+            <cell weight="medium" color="#9CA3AF">Monetate</cell>
+            <cell color="#9CA3AF">Merchandising/retail focus</cell>
+            <cell color="#9CA3AF">Headless API ✓</cell>
+            <cell color="#9CA3AF">$60K-$200K+</cell>
+            <cell color="#9CA3AF">Niche</cell>
+          </row>
+        </rows>
+      </data_table>
+    </content>
+    <footer x="80" y="980" width="1760" height="60">
+      <note size="10" color="#94A3B8">Pricing estimates; request vendor quotes for accuracy</note>
+    </footer>
+  </slide>
+
+  <!-- Slide 5: Decision Framework -->
+  <slide number="5" type="text_visual" template="text_visual_executive_v4">
+    <design>
+      <background_color>#F8FAFC</background_color>
+      <accent_color>#0F172A</accent_color>
+      <secondary_color>#F59E0B</secondary_color>
+      <layout>grid</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="32" weight="bold" color="#0F172A">
+        Decision Framework
+      </title>
+      <factor_grid x="80" y="180" width="1760" height="780" columns="2">
+        <factor x="80" y="180" width="840" height="370" background="#FFFFFF" border_left="4" border_color="#F59E0B" border_radius="8">
+          <number size="36" weight="bold" color="#F59E0B">01</number>
+          <heading size="18" weight="bold" color="#0F172A">API-First Architecture</heading>
+          <text size="14" color="#64748B">Builder.io requires server-side or edge integration via REST/GraphQL APIs. All platforms support this with varying complexity.</text>
+        </factor>
+        <factor x="960" y="180" width="840" height="370" background="#FFFFFF" border_left="4" border_color="#F59E0B" border_radius="8">
+          <number size="36" weight="bold" color="#F59E0B">02</number>
+          <heading size="18" weight="bold" color="#0F172A">CDP/CRM Data Activation</heading>
+          <text size="14" color="#64748B">Your existing data infrastructure is foundational. Salesforce and Sitecore offer tighter native integration.</text>
+        </factor>
+        <factor x="80" y="570" width="840" height="370" background="#FFFFFF" border_left="4" border_color="#F59E0B" border_radius="8">
+          <number size="36" weight="bold" color="#F59E0B">03</number>
+          <heading size="18" weight="bold" color="#0F172A">Behavioral Data Capture</heading>
+          <text size="14" color="#64748B">Native JavaScript SDKs for event tracking. Ensure behavioral events write back to CDP for unified profiles.</text>
+        </factor>
+        <factor x="960" y="570" width="840" height="370" background="#FFFFFF" border_left="4" border_color="#F59E0B" border_radius="8">
+          <number size="36" weight="bold" color="#F59E0B">04</number>
+          <heading size="18" weight="bold" color="#0F172A">Industry Precedent</heading>
+          <text size="14" color="#64748B">Adobe (E.ON) and Sitecore (SMUD) have documented energy sector implementations.</text>
+        </factor>
+      </factor_grid>
+    </content>
+  </slide>
+
+  <!-- Slide 6: Maturity Model -->
+  <slide number="6" type="process_flow" template="process_executive_v3">
+    <design>
+      <background_color>#0F172A</background_color>
+      <accent_color>#F59E0B</accent_color>
+      <layout>horizontal</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="32" weight="bold" color="#FFFFFF">
+        Maturity Model
+      </title>
+      <subtitle x="80" y="140" width="1760" height="40" size="14" color="#64748B">
+        Most enterprises are at Stage 1-2; moving to Stage 3-4 unlocks significant value
+      </subtitle>
+      <maturity_flow x="80" y="220" width="1760" height="720">
+        <stage x="80" y="350" width="380" height="500" level="1" active="false">
+          <indicator size="60" background="#334155" color="#64748B">1</indicator>
+          <title size="16" weight="bold" color="#64748B">Segmentation</title>
+          <text size="12" color="#475569">Static rules, limited scale</text>
+        </stage>
+        <connector x="480" y="500" width="60" color="#334155"/>
+        <stage x="540" y="300" width="380" height="550" level="2" active="false">
+          <indicator size="60" background="#475569" color="#94A3B8">2</indicator>
+          <title size="16" weight="bold" color="#94A3B8">Targeting</title>
+          <text size="12" color="#64748B">Behavioral triggers, CDP</text>
+        </stage>
+        <connector x="940" y="450" width="60" color="#475569"/>
+        <stage x="1000" y="250" width="380" height="600" level="3" active="false">
+          <indicator size="60" background="#64748B" color="#E2E8F0">3</indicator>
+          <title size="16" weight="bold" color="#E2E8F0">Optimization</title>
+          <text size="12" color="#94A3B8">A/B testing, auto-allocation</text>
+        </stage>
+        <connector x="1400" y="400" width="60" color="#F59E0B"/>
+        <stage x="1460" y="200" width="380" height="650" level="4" active="true" highlight="true">
+          <indicator size="60" background="#F59E0B" color="#0F172A">4</indicator>
+          <title size="16" weight="bold" color="#F59E0B">Real-Time 1:1</title>
+          <text size="12" color="#FBBF24">AI decisioning, edge computing</text>
+          <badge background="#F59E0B" color="#0F172A">TARGET</badge>
+        </stage>
+      </maturity_flow>
+    </content>
+  </slide>
+
+  <!-- Slide 7: Implementation Timeline -->
+  <slide number="7" type="timeline" template="timeline_executive_v5">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0F172A</accent_color>
+      <secondary_color>#F59E0B</secondary_color>
+      <layout>horizontal</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="32" weight="bold" color="#0F172A">
+        12-Month Implementation Roadmap
+      </title>
+      <timeline x="80" y="200" width="1760" height="750">
+        <phase x="80" y="250" width="540" height="600" number="1">
+          <header background="#0F172A" color="#FFFFFF" border_radius="8 8 0 0">
+            <badge background="#F59E0B" color="#0F172A">Phase 1</badge>
+            <title size="20" weight="bold">Foundation</title>
+            <period size="12">Months 1-3</period>
+          </header>
+          <body background="#F8FAFC" border_radius="0 0 8 8">
+            <item icon="▸" color="#F59E0B">Pilot 2-3 high-traffic pages</item>
+            <item icon="▸" color="#F59E0B">Rule-based personalization</item>
+            <item icon="▸" color="#F59E0B">Establish measurement baseline</item>
+            <item icon="▸" color="#F59E0B">Build governance workflows</item>
+          </body>
+        </phase>
+        <phase x="660" y="250" width="540" height="600" number="2">
+          <header background="#1E293B" color="#FFFFFF" border_radius="8 8 0 0">
+            <badge background="#FBBF24" color="#0F172A">Phase 2</badge>
+            <title size="20" weight="bold">Expansion</title>
+            <period size="12">Months 4-6</period>
+          </header>
+          <body background="#F8FAFC" border_radius="0 0 8 8">
+            <item icon="○" color="#64748B">Behavioral personalization via CDP</item>
+            <item icon="○" color="#64748B">Introduce A/B testing</item>
+            <item icon="○" color="#64748B">Build 10-15 component variants</item>
+            <item icon="○" color="#64748B">Expand measurement framework</item>
+          </body>
+        </phase>
+        <phase x="1240" y="250" width="540" height="600" number="3">
+          <header background="#334155" color="#FFFFFF" border_radius="8 8 0 0">
+            <badge background="#FCD34D" color="#0F172A">Phase 3</badge>
+            <title size="20" weight="bold">Scale</title>
+            <period size="12">Months 7-12</period>
+          </header>
+          <body background="#F8FAFC" border_radius="0 0 8 8">
+            <item icon="○" color="#64748B">Deploy AI/ML recommendations</item>
+            <item icon="○" color="#64748B">Scale to 20+ experiences</item>
+            <item icon="○" color="#64748B">Real-time event streaming</item>
+            <item icon="○" color="#64748B">Edge decisioning (&lt;100ms)</item>
+          </body>
+        </phase>
+      </timeline>
+    </content>
+  </slide>
+
+  <!-- Slide 8: Investment -->
+  <slide number="8" type="table_data" template="table_investment_executive_v2">
+    <design>
+      <background_color>#F8FAFC</background_color>
+      <accent_color>#0F172A</accent_color>
+      <secondary_color>#F59E0B</secondary_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="32" weight="bold" color="#0F172A">
+        Investment Requirements
+      </title>
+      <investment_table x="200" y="180" width="1520" height="550" background="#FFFFFF" border_radius="8">
+        <row x="200" y="200" width="1520" height="120" border_bottom="1" border_color="#E2E8F0">
+          <category color="#0F172A">Platform Licensing</category>
+          <amount color="#F59E0B" weight="bold">$50K-$500K+/year</amount>
+          <note color="#64748B">Varies by vendor</note>
+        </row>
+        <row x="200" y="340" width="1520" height="120" border_bottom="1" border_color="#E2E8F0">
+          <category color="#0F172A">Professional Services</category>
+          <amount color="#F59E0B" weight="bold">$100K-$300K</amount>
+          <note color="#64748B">Initial integration</note>
+        </row>
+        <row x="200" y="480" width="1520" height="120" border_bottom="1" border_color="#E2E8F0">
+          <category color="#0F172A">Ongoing Management</category>
+          <amount color="#F59E0B" weight="bold">1-2 FTE</amount>
+          <note color="#64748B">MarTech + Content</note>
+        </row>
+        <row x="200" y="620" width="1520" height="120">
+          <category color="#0F172A">Content Production</category>
+          <amount color="#F59E0B" weight="bold">+20-40%</amount>
+          <note color="#64748B">Variant workload</note>
+        </row>
+      </investment_table>
+      <total_bar x="200" y="780" width="1520" height="100" background="#0F172A" border_radius="8">
+        <text size="22" weight="bold" color="#F59E0B" align="center">Year 1 Total Investment: $200K - $800K+</text>
+      </total_bar>
+    </content>
+  </slide>
+
+  <!-- Slide 9: Recommendations -->
+  <slide number="9" type="recommendations" template="recommendations_executive_v4">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0F172A</accent_color>
+      <secondary_color>#F59E0B</secondary_color>
+      <layout>centered_list</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="32" weight="bold" color="#0F172A">
+        Strategic Recommendations
+      </title>
+      <recommendation_list x="150" y="180" width="1620" height="750">
+        <recommendation priority="1" x="150" y="180" width="1620" height="200" background="#0F172A" border_radius="8">
+          <badge size="50" background="#F59E0B" color="#0F172A">1</badge>
+          <heading size="18" weight="bold" color="#FFFFFF">Choose Sitecore or Optimizely</heading>
+          <text size="14" color="#94A3B8">Best API-first architecture for Builder.io. Strong composable support and proven headless capabilities.</text>
+        </recommendation>
+        <recommendation priority="2" x="150" y="410" width="1620" height="200" background="#F8FAFC" border="1" border_color="#E2E8F0" border_radius="8">
+          <badge size="50" background="#1E293B" color="#FFFFFF">2</badge>
+          <heading size="18" weight="bold" color="#0F172A">Implement Server-Side Decisioning</heading>
+          <text size="14" color="#64748B">Avoid client-side flicker. Use edge functions for sub-100ms latency.</text>
+        </recommendation>
+        <recommendation priority="3" x="150" y="640" width="1620" height="200" background="#F8FAFC" border="1" border_color="#E2E8F0" border_radius="8">
+          <badge size="50" background="#334155" color="#FFFFFF">3</badge>
+          <heading size="18" weight="bold" color="#0F172A">Start with Pilot (2-3 Pages)</heading>
+          <text size="14" color="#64748B">Validate approach before full deployment. Build organizational muscle.</text>
+        </recommendation>
+      </recommendation_list>
+    </content>
+  </slide>
+
+  <!-- Slide 10: Key Takeaways -->
+  <slide number="10" type="takeaways" template="takeaways_executive_v6">
+    <design>
+      <background_color>#F8FAFC</background_color>
+      <accent_color>#0F172A</accent_color>
+      <secondary_color>#F59E0B</secondary_color>
+      <layout>centered_list</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="32" weight="bold" color="#0F172A">
+        Key Takeaways
+      </title>
+      <takeaway_list x="150" y="180" width="1620" height="750">
+        <takeaway x="150" y="180" width="1620" height="140" background="#FFFFFF" border_left="4" border_color="#F59E0B" border_radius="8">
+          <number size="28" weight="bold" color="#F59E0B">01</number>
+          <heading size="16" weight="bold" color="#0F172A">10-30% Revenue Uplift Proven</heading>
+          <text size="13" color="#64748B">McKinsey/BCG validates ROI across 150+ programs. Payback typically 12-18 months.</text>
+        </takeaway>
+        <takeaway x="150" y="340" width="1620" height="140" background="#FFFFFF" border_left="4" border_color="#F59E0B" border_radius="8">
+          <number size="28" weight="bold" color="#F59E0B">02</number>
+          <heading size="16" weight="bold" color="#0F172A">All 6 Platforms Fit Builder.io</heading>
+          <text size="13" color="#64748B">API-first architecture supported by all evaluated vendors.</text>
+        </takeaway>
+        <takeaway x="150" y="500" width="1620" height="140" background="#FFFFFF" border_left="4" border_color="#F59E0B" border_radius="8">
+          <number size="28" weight="bold" color="#F59E0B">03</number>
+          <heading size="16" weight="bold" color="#0F172A">Phased Implementation Critical</heading>
+          <text size="13" color="#64748B">Crawl-walk-run approach over 12 months minimizes risk.</text>
+        </takeaway>
+        <takeaway x="150" y="660" width="1620" height="140" background="#FFFFFF" border_left="4" border_color="#F59E0B" border_radius="8">
+          <number size="28" weight="bold" color="#F59E0B">04</number>
+          <heading size="16" weight="bold" color="#0F172A">Hyperpersonalization ≠ A/B Testing</heading>
+          <text size="13" color="#64748B">Delivers different optimal variants to different users simultaneously.</text>
+        </takeaway>
+      </takeaway_list>
+    </content>
+  </slide>
+
+  <!-- Slide 11: Closing -->
+  <slide number="11" type="closing" template="closing_executive_v5">
+    <design>
+      <background_color>#0F172A</background_color>
+      <accent_color>#F59E0B</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title x="80" y="400" width="1760" height="120" size="52" weight="bold" color="#FFFFFF" align="center">
+        Questions?
+      </title>
+      <accent_line x="810" y="550" width="300" height="4" color="#F59E0B"/>
+      <subtitle x="80" y="600" width="1760" height="80" size="18" color="#64748B" align="center">
+        Let's discuss your personalization roadmap
+      </subtitle>
+    </content>
+  </slide>
+
+</presentation>
+

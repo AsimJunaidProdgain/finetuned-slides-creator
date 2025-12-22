@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<presentation>
+  <metadata>
+    <title>Italy Small Domestic Appliances Market Overview</title>
+    <report_type>market_analysis</report_type>
+    <total_slides>10</total_slides>
+    <color_scheme>professional_blue</color_scheme>
+    <audience>executive</audience>
+  </metadata>
+
+  <slide number="1" type="title" template="title_corporate_centered_v1">
+    <design>
+      <background_color>#2E86AB</background_color>
+      <accent_color>#FFFFFF</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title size="48" weight="bold" color="#FFFFFF" align="center">
+        Italy Small Domestic Appliances Market
+      </title>
+      <subtitle size="24" color="#FFFFFF" align="center">
+        Market Overview 2020-2030
+      </subtitle>
+      <metadata_bar position="bottom">
+        <item>€2.10 Billion Market (2024)</item>
+        <item>December 2025</item>
+      </metadata_bar>
+    </content>
+  </slide>
+
+  <slide number="2" type="executive_summary" template="exec_summary_metric_hero_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#2E86AB</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title size="36" weight="bold" color="#2E86AB">Market Executive Summary</title>
+      <section position="left">
+        <metric_highlight>
+          <value size="72" weight="bold" color="#2E86AB">€2.10B</value>
+          <label size="20" color="#666666">Market Size 2024</label>
+          <context size="14" color="#999999">18.3 million units | $2.27B</context>
+        </metric_highlight>
+        <bullet_points style="key_facts">
+          <point icon="trend_up">Forecast €2.69B by 2030 (CAGR 5.4%)</point>
+          <point icon="chart">Kitchen: 44% | Home Care: 31% | Personal Care: 25%</point>
+          <point icon="target">E-commerce: 13.2% share (growing)</point>
+        </bullet_points>
+      </section>
+      <section position="right">
+        <callout_box style="info" border_color="#2E86AB">
+          <icon>☕</icon>
+          <title>Italian Coffee Culture</title>
+          <text>Coffee machines consistently rank as top-performing subcategory (+4.6% value growth 2023). De'Longhi's 62.3% revenue concentration in coffee underscores Italy's unique market position.</text>
+        </callout_box>
+      </section>
+    </content>
+  </slide>
+
+  <slide number="3" type="data_visualization" template="data_viz_chart_hero_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#2E86AB</accent_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Market Value Trajectory (2020-2025e)</title>
+      <subtitle size="16" color="#666666">EUR Million | Pandemic Boom to Normalization</subtitle>
+      <visualization type="bar_chart">
+        <data_series>
+          <series name="Market Value" color="#2E86AB">
+            <point x="2020" y="1750" label="Pandemic"/>
+            <point x="2021" y="1950" label="+11.4%"/>
+            <point x="2022" y="2020"/>
+            <point x="2023" y="2030"/>
+            <point x="2024" y="2100"/>
+            <point x="2025e" y="2060" label="-1.9%"/>
+          </series>
+        </data_series>
+      </visualization>
+      <key_insight position="bottom_right" style="callout">
+        <text>2025 correction driven by ASP pressure &amp; delayed purchases awaiting stimulus</text>
+      </key_insight>
+    </content>
+  </slide>
+
+  <slide number="4" type="comparison" template="comparison_three_column_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#2E86AB</accent_color>
+      <layout>multi_column</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Category Breakdown (2024)</title>
+      <comparison_grid columns="3">
+        <item>
+          <header color="#2E86AB">Kitchen (44%)</header>
+          <metric><value size="48" color="#2E86AB">€924M</value><label>Coffee machines lead</label></metric>
+          <details>
+            <point>Coffee machines: +4.6%</point>
+            <point>Air fryers: +8.1%</point>
+            <point>Italian coffee culture driver</point>
+          </details>
+        </item>
+        <item>
+          <header color="#27AE60">Home Care (31%)</header>
+          <metric><value size="48" color="#27AE60">€651M</value><label>Premiumization</label></metric>
+          <details>
+            <point>Robot vacuums growing</point>
+            <point>Steam technology popular</point>
+            <point>Dyson, BSH leadership</point>
+          </details>
+        </item>
+        <item>
+          <header color="#E74C3C">Personal Care (25%)</header>
+          <metric><value size="48" color="#E74C3C">€525M</value><label>Mature segment</label></metric>
+          <details>
+            <point>Oral hygiene: +1.9%</point>
+            <point>Hair care declining</point>
+            <point>Versuni/Philips leads</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+  </slide>
+
+  <slide number="5" type="key_insight" template="key_insight_centered_v1">
+    <design>
+      <background_color>#FEF9E7</background_color>
+      <accent_color>#F39C12</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <icon size="96">📈</icon>
+      <title size="40" weight="bold" color="#F39C12" align="center">Replacement Cycle Opportunity (2026-2028)</title>
+      <main_text size="22" color="#333333" align="center">
+        3.2 million units purchased during 2020-2021 pandemic surge will enter 5-7 year replacement window, driving 300,000-400,000 additional replacement units annually during peak years.
+      </main_text>
+      <supporting_metrics>
+        <metric><label>Pandemic Surge</label><value color="#F39C12">3.2M units</value></metric>
+        <metric><label>Replacement Window</label><value color="#27AE60">2026-2028</value></metric>
+      </supporting_metrics>
+    </content>
+  </slide>
+
+  <slide number="6" type="table_data" template="table_clean_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#2E86AB</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Five-Year Forecast (2025-2030)</title>
+      <data_table style="striped">
+        <columns>
+          <column>Year</column><column>Base (€M)</column><column>Conservative</column><column>Optimistic</column><column>Volume (M units)</column>
+        </columns>
+        <rows>
+          <row><cell>2025e</cell><cell>€2,060</cell><cell>€2,060</cell><cell>€2,060</cell><cell>19.5</cell></row>
+          <row><cell>2026</cell><cell>€2,165</cell><cell>€2,080</cell><cell>€2,250</cell><cell>20.2</cell></row>
+          <row><cell>2027</cell><cell>€2,280</cell><cell>€2,145</cell><cell>€2,415</cell><cell>20.9</cell></row>
+          <row><cell>2028</cell><cell>€2,405</cell><cell>€2,210</cell><cell>€2,600</cell><cell>21.7</cell></row>
+          <row><cell>2029</cell><cell>€2,540</cell><cell>€2,275</cell><cell>€2,805</cell><cell>22.5</cell></row>
+          <row highlight="true"><cell>2030</cell><cell>€2,685</cell><cell>€2,340</cell><cell>€3,030</cell><cell>23.4</cell></row>
+        </rows>
+      </data_table>
+    </content>
+    <footer><source>Source: Multi-factor forecast model | Base CAGR: 5.4%</source></footer>
+  </slide>
+
+  <slide number="7" type="text_visual" template="text_visual_split_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#27AE60</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold" color="#27AE60">Growth Drivers</title>
+      <section position="left">
+        <subtitle size="20" weight="bold" color="#27AE60">Positive Factors</subtitle>
+        <bullet_points style="icon_bullets">
+          <point icon="star">Premiumization (+2.0-2.5% annual)</point>
+          <point icon="trend_up">Smart appliance adoption</point>
+          <point icon="target">Replacement cycle peak (2026-28)</point>
+          <point icon="chart">E-commerce expansion (→18-20% by 2030)</point>
+        </bullet_points>
+      </section>
+      <section position="right">
+        <subtitle size="20" weight="bold" color="#E74C3C">Constraints</subtitle>
+        <bullet_points style="icon_bullets">
+          <point icon="warning">Market saturation (26.3M households)</point>
+          <point icon="warning">Weak GDP growth (+0.7% CAGR)</point>
+          <point icon="warning">Extended product lifecycles</point>
+          <point icon="warning">Chinese brand price pressure</point>
+        </bullet_points>
+      </section>
+    </content>
+  </slide>
+
+  <slide number="8" type="comparison" template="comparison_two_column_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#2E86AB</accent_color>
+      <layout>multi_column</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Key Players</title>
+      <comparison_grid columns="2">
+        <item>
+          <header color="#2E86AB">Market Leaders</header>
+          <details>
+            <point>**De'Longhi Group** - €3.5B global, coffee dominance</point>
+            <point>**Groupe SEB** - €8.3B global, Rowenta/Tefal</point>
+            <point>**Versuni (Philips)** - €2.9B, personal care leader</point>
+            <point>**BSH (Bosch/Siemens)** - €15.3B group</point>
+            <point>**Dyson** - £6.6B, ultra-premium positioning</point>
+          </details>
+        </item>
+        <item>
+          <header color="#27AE60">Italian Specialists</header>
+          <details>
+            <point>**Tenacta (Imetec/Bellissima)** - Mid-market</point>
+            <point>**Ariete** (De'Longhi) - Italian design</point>
+            <point>Strong "Made in Italy" positioning</point>
+            <point>Local brand loyalty advantage</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+  </slide>
+
+  <slide number="9" type="takeaways" template="takeaways_numbered_list_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#2E86AB</accent_color>
+      <layout>centered_list</layout>
+    </design>
+    <content>
+      <title size="36" weight="bold">Key Takeaways</title>
+      <takeaway_list style="numbered_highlights">
+        <takeaway number="1"><heading color="#2E86AB">€2.10B → €2.69B</heading><text>5.4% CAGR driven by premiumization, replacement cycles, and smart appliance adoption</text></takeaway>
+        <takeaway number="2"><heading color="#27AE60">Kitchen Dominance</heading><text>44% share led by Italian coffee culture; coffee machines and air fryers driving growth</text></takeaway>
+        <takeaway number="3"><heading color="#F39C12">Replacement Window</heading><text>2026-2028 peak as 3.2M pandemic-era units enter 5-7 year replacement cycle</text></takeaway>
+        <takeaway number="4"><heading color="#E74C3C">E-commerce Acceleration</heading><text>13.2% → 18-20% by 2030; omnichannel imperative for all players</text></takeaway>
+      </takeaway_list>
+    </content>
+  </slide>
+
+  <slide number="10" type="closing" template="closing_simple_v1">
+    <design>
+      <background_color>#2E86AB</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title size="64" weight="bold" color="#FFFFFF" align="center">Questions?</title>
+      <subtitle size="28" color="#FFFFFF" align="center">Thank you</subtitle>
+    </content>
+  </slide>
+
+</presentation>

@@ -1,0 +1,498 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<presentation>
+  <metadata>
+    <title>Global Public Transit Fleet &amp; Infrastructure Market</title>
+    <author>Infrastructure Research Team</author>
+    <date>2025-12-17</date>
+    <version>1.0</version>
+    <template_id>infrastructure_blue_01</template_id>
+  </metadata>
+
+  <design_config>
+    <color_palette>
+      <primary>#0A2E5C</primary>
+      <secondary>#1565C0</secondary>
+      <accent>#00897B</accent>
+      <highlight>#FF6F00</highlight>
+      <background>#FFFFFF</background>
+      <text_primary>#1A1A1A</text_primary>
+      <text_secondary>#5C5C5C</text_secondary>
+    </color_palette>
+    <typography>
+      <heading_font>Barlow</heading_font>
+      <body_font>IBM Plex Sans</body_font>
+      <base_size>16px</base_size>
+    </typography>
+  </design_config>
+
+  <slides>
+    <!-- Slide 1: Title -->
+    <slide id="1" type="title">
+      <design>
+        <background_style>gradient</background_style>
+        <gradient_colors>#0A2E5C,#1565C0</gradient_colors>
+        <layout>centered</layout>
+      </design>
+      <content>
+        <title color="#FFFFFF">Global Public Transit Fleet &amp; Infrastructure Market</title>
+        <subtitle color="#00897B">Market Analysis 2020-2030</subtitle>
+        <metadata_display color="#B3C5D7">
+          <item>Historical: 2020-2024 | Forecast: 2025-2030</item>
+          <item>Scope: CAPEX for Urban Transit Fleet &amp; Infrastructure</item>
+        </metadata_display>
+      </content>
+    </slide>
+
+    <!-- Slide 2: Executive Summary -->
+    <slide id="2" type="executive_summary">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#FFFFFF</background_color>
+        <layout>hero_with_context</layout>
+        <accent_bar color="#00897B" position="top" height="4px"/>
+      </design>
+      <content>
+        <title>Market at a Glance</title>
+        <hero_metric>
+          <value color="#0A2E5C">$182.5B</value>
+          <label>2024 Market Size</label>
+          <growth color="#00897B">5.3% CAGR (2020-2024)</growth>
+        </hero_metric>
+        <forecast_callout color="#FF6F00">
+          <target>$257.8B by 2030</target>
+          <cagr>5.9% CAGR (2025-2030)</cagr>
+        </forecast_callout>
+        <key_composition>
+          <item>Infrastructure CAPEX: $117.3B (64.3%)</item>
+          <item>Fleet CAPEX: $65.2B (35.7%)</item>
+        </key_composition>
+      </content>
+    </slide>
+
+    <!-- Slide 3: Market Evolution Chart -->
+    <slide id="3" type="chart">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#F8FAFC</background_color>
+        <layout>chart_full</layout>
+      </design>
+      <content>
+        <title>Historical Market Growth (2020-2024)</title>
+        <subtitle>Global Public Transit CAPEX (USD Billion)</subtitle>
+        <visualization>
+          <chart_type>stacked_bar</chart_type>
+          <data>
+            <categories>2020,2021,2022,2023,2024</categories>
+            <series name="Fleet CAPEX" color="#1565C0">
+              <values>52.8,55.3,59.1,62.4,65.2</values>
+            </series>
+            <series name="Infrastructure CAPEX" color="#00897B">
+              <values>95.4,99.7,106.2,112.8,117.3</values>
+            </series>
+          </data>
+          <styling>
+            <show_totals>true</show_totals>
+            <y_axis_label>USD Billion</y_axis_label>
+          </styling>
+        </visualization>
+        <insight>Infrastructure consistently represents 64-65% of total market value</insight>
+      </content>
+    </slide>
+
+    <!-- Slide 4: Regional Distribution -->
+    <slide id="4" type="data_breakdown">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#FFFFFF</background_color>
+        <layout>metrics_with_chart</layout>
+      </design>
+      <content>
+        <title>Regional Distribution (2024)</title>
+        <visualization>
+          <chart_type>horizontal_bar</chart_type>
+          <data>
+            <series name="Market Size">
+              <datapoint label="Asia-Pacific" value="89.4" percent="49.0%"/>
+              <datapoint label="Europe" value="42.6" percent="23.3%"/>
+              <datapoint label="North America" value="34.5" percent="18.9%"/>
+              <datapoint label="Latin America" value="10.2" percent="5.6%"/>
+              <datapoint label="Middle East &amp; Africa" value="5.8" percent="3.2%"/>
+            </series>
+          </data>
+          <styling>
+            <bar_colors>#0A2E5C,#1565C0,#00897B,#FF6F00,#FFC107</bar_colors>
+          </styling>
+        </visualization>
+        <key_insight>Asia-Pacific dominates with 49% share, driven by China and India metro expansions</key_insight>
+      </content>
+    </slide>
+
+    <!-- Slide 5: Modal Breakdown -->
+    <slide id="5" type="pie_breakdown">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#F8FAFC</background_color>
+        <layout>pie_with_legend</layout>
+      </design>
+      <content>
+        <title>Modal Breakdown (2024)</title>
+        <subtitle>Total Market: $182.5 Billion</subtitle>
+        <visualization>
+          <chart_type>pie</chart_type>
+          <data>
+            <segment label="Metro/Subway" value="87.3" percent="47.8%" color="#0A2E5C"/>
+            <segment label="Bus Fleet &amp; Infra" value="58.7" percent="32.2%" color="#1565C0"/>
+            <segment label="Light Rail/Tram" value="24.8" percent="13.6%" color="#00897B"/>
+            <segment label="Commuter Rail" value="11.7" percent="6.4%" color="#FF6F00"/>
+          </data>
+        </visualization>
+        <callout>Metro/Subway accounts for nearly half of market at $87.3B</callout>
+      </content>
+    </slide>
+
+    <!-- Slide 6: Electrification Transformation -->
+    <slide id="6" type="comparison">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#FFFFFF</background_color>
+        <layout>before_after</layout>
+      </design>
+      <content>
+        <title>Bus Fleet Electrification</title>
+        <subtitle>Propulsion Mix Evolution (% of Bus Units)</subtitle>
+        <comparison>
+          <side position="left" label="2020">
+            <metrics>
+              <metric label="Diesel" value="54%" color="#5C5C5C"/>
+              <metric label="CNG" value="23%" color="#8B8B8B"/>
+              <metric label="Hybrid" value="15%" color="#1565C0"/>
+              <metric label="Battery Electric" value="8%" color="#00897B"/>
+            </metrics>
+          </side>
+          <side position="right" label="2024">
+            <metrics>
+              <metric label="Diesel" value="38%" color="#5C5C5C" trend="down"/>
+              <metric label="CNG" value="22%" color="#8B8B8B"/>
+              <metric label="Hybrid" value="12%" color="#1565C0" trend="down"/>
+              <metric label="Battery Electric" value="26%" color="#00897B" trend="up"/>
+              <metric label="Hydrogen FC" value="2%" color="#FF6F00" trend="new"/>
+            </metrics>
+          </side>
+        </comparison>
+        <highlight_callout color="#00897B">
+          <text>BEV share tripled from 8% to 26% in 4 years</text>
+        </highlight_callout>
+      </content>
+    </slide>
+
+    <!-- Slide 7: Cost Economics -->
+    <slide id="7" type="table">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#F8FAFC</background_color>
+        <layout>data_table</layout>
+      </design>
+      <content>
+        <title>Fleet Electrification Economics</title>
+        <subtitle>Total CAPEX per Bus (2024)</subtitle>
+        <table>
+          <header>
+            <column>Metric</column>
+            <column>Diesel</column>
+            <column>BEV</column>
+            <column>Hydrogen FCEV</column>
+          </header>
+          <rows>
+            <row>
+              <cell>Vehicle ASP</cell>
+              <cell>$560,000</cell>
+              <cell>$1,000,000</cell>
+              <cell>$1,300,000</cell>
+            </row>
+            <row>
+              <cell>Infrastructure/Bus</cell>
+              <cell>Minimal</cell>
+              <cell>~$350,000</cell>
+              <cell>~$950,000</cell>
+            </row>
+            <row highlight="true">
+              <cell>Total CAPEX</cell>
+              <cell>~$560,000</cell>
+              <cell>~$1,350,000</cell>
+              <cell>~$2,250,000</cell>
+            </row>
+            <row>
+              <cell>Premium vs Diesel</cell>
+              <cell>Baseline</cell>
+              <cell>+141%</cell>
+              <cell>+302%</cell>
+            </row>
+          </rows>
+        </table>
+        <note>Despite higher CAPEX, TCO increasingly favors BEV over 12-15 year lifespan</note>
+      </content>
+    </slide>
+
+    <!-- Slide 8: Major Growth Drivers -->
+    <slide id="8" type="icon_list">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#FFFFFF</background_color>
+        <layout>three_column_icons</layout>
+      </design>
+      <content>
+        <title>Key Growth Drivers</title>
+        <drivers>
+          <driver icon="policy" color="#0A2E5C">
+            <heading>Policy &amp; Funding</heading>
+            <items>
+              <item>US IIJA: $108B transit funding</item>
+              <item>Canada CPTF: $3B/year permanent</item>
+              <item>EU CEF Transport: €25.8B</item>
+              <item>India PM-eBus Sewa</item>
+            </items>
+          </driver>
+          <driver icon="city" color="#00897B">
+            <heading>Urbanization</heading>
+            <items>
+              <item>APAC: 2.35B urban population</item>
+              <item>Metro expansion in Tier-2/3 cities</item>
+              <item>Southeast Asia transit buildout</item>
+            </items>
+          </driver>
+          <driver icon="leaf" color="#FF6F00">
+            <heading>Decarbonization</heading>
+            <items>
+              <item>Zero-emission mandates</item>
+              <item>EU Fit for 55</item>
+              <item>California CARB targets</item>
+            </items>
+          </driver>
+        </drivers>
+      </content>
+    </slide>
+
+    <!-- Slide 9: Competitive Landscape - Rail -->
+    <slide id="9" type="table">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#F8FAFC</background_color>
+        <layout>competitive_table</layout>
+      </design>
+      <content>
+        <title>Rail Rolling Stock OEMs</title>
+        <subtitle>"Big Five" European Dominance</subtitle>
+        <table>
+          <header>
+            <column>OEM</column>
+            <column>Backlog (2024)</column>
+            <column>Notable Wins</column>
+          </header>
+          <rows>
+            <row highlight="true">
+              <cell>Alstom (France)</cell>
+              <cell>€94.96B</cell>
+              <cell>Cologne S-Bahn €3.6B, Hamburg €670M</cell>
+            </row>
+            <row>
+              <cell>Siemens Mobility</cell>
+              <cell>€48B</cell>
+              <cell>Austria ~€1.3B, US light rail €0.4B</cell>
+            </row>
+            <row>
+              <cell>Stadler (Switzerland)</cell>
+              <cell>CHF 29.2B</cell>
+              <cell>MARTA CBTC $500M</cell>
+            </row>
+            <row>
+              <cell>CAF (Spain)</cell>
+              <cell>€14.7B</cell>
+              <cell>Regional rail, metro orders</cell>
+            </row>
+            <row>
+              <cell>Hitachi Rail</cell>
+              <cell>~€39B</cell>
+              <cell>Thales GTS acquisition</cell>
+            </row>
+          </rows>
+        </table>
+      </content>
+    </slide>
+
+    <!-- Slide 10: Forecast -->
+    <slide id="10" type="chart">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#FFFFFF</background_color>
+        <layout>forecast_chart</layout>
+      </design>
+      <content>
+        <title>Market Forecast (2024-2030)</title>
+        <subtitle>Base Case Scenario</subtitle>
+        <visualization>
+          <chart_type>line</chart_type>
+          <data>
+            <series name="Total Market" color="#0A2E5C">
+              <datapoint year="2024" value="182.5"/>
+              <datapoint year="2025" value="194.9"/>
+              <datapoint year="2026" value="207.5"/>
+              <datapoint year="2027" value="219.9"/>
+              <datapoint year="2028" value="231.9"/>
+              <datapoint year="2029" value="243.6"/>
+              <datapoint year="2030" value="257.8"/>
+            </series>
+          </data>
+          <styling>
+            <y_axis_label>USD Billion</y_axis_label>
+            <show_area>true</show_area>
+            <area_opacity>0.2</area_opacity>
+          </styling>
+        </visualization>
+        <forecast_summary>
+          <metric>2030 Target: $257.8B</metric>
+          <metric>CAGR: 5.9%</metric>
+        </forecast_summary>
+      </content>
+    </slide>
+
+    <!-- Slide 11: Regional Forecast -->
+    <slide id="11" type="table">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#F8FAFC</background_color>
+        <layout>forecast_table</layout>
+      </design>
+      <content>
+        <title>Regional Forecast (2030)</title>
+        <table>
+          <header>
+            <column>Region</column>
+            <column>2024</column>
+            <column>2030</column>
+            <column>CAGR</column>
+            <column>Key Drivers</column>
+          </header>
+          <rows>
+            <row highlight="true">
+              <cell>Asia-Pacific</cell>
+              <cell>$89.4B</cell>
+              <cell>$131.2B</cell>
+              <cell>6.6%</cell>
+              <cell>India metros, SE Asia urbanization</cell>
+            </row>
+            <row>
+              <cell>Europe</cell>
+              <cell>$42.6B</cell>
+              <cell>$57.9B</cell>
+              <cell>5.3%</cell>
+              <cell>CBTC retrofits, Green Deal</cell>
+            </row>
+            <row>
+              <cell>North America</cell>
+              <cell>$34.5B</cell>
+              <cell>$45.8B</cell>
+              <cell>4.8%</cell>
+              <cell>IIJA legacy, ZEB mandates</cell>
+            </row>
+            <row>
+              <cell>Latin America</cell>
+              <cell>$10.2B</cell>
+              <cell>$13.6B</cell>
+              <cell>4.9%</cell>
+              <cell>Metro extensions, BRT</cell>
+            </row>
+            <row>
+              <cell>MEA</cell>
+              <cell>$5.8B</cell>
+              <cell>$9.3B</cell>
+              <cell>8.2%</cell>
+              <cell>Gulf metros, African mobility</cell>
+            </row>
+          </rows>
+        </table>
+      </content>
+    </slide>
+
+    <!-- Slide 12: Investment Opportunities -->
+    <slide id="12" type="opportunity_cards">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#FFFFFF</background_color>
+        <layout>three_opportunity_cards</layout>
+      </design>
+      <content>
+        <title>Investment Opportunities</title>
+        <opportunities>
+          <opportunity color="#00897B">
+            <heading>EV Charging Infrastructure</heading>
+            <market_size>$2.3B → $8.5B by 2030</market_size>
+            <detail>Depot and on-route charging for 150K+ electric buses</detail>
+            <players>ABB, Siemens, Heliox</players>
+          </opportunity>
+          <opportunity color="#1565C0">
+            <heading>CBTC/ATO Retrofits</heading>
+            <market_size>$12.8B → $19.2B by 2030</market_size>
+            <detail>Legacy metro upgrades for capacity and safety</detail>
+            <players>Siemens, Hitachi Rail, Alstom</players>
+          </opportunity>
+          <opportunity color="#FF6F00">
+            <heading>Fare Collection</heading>
+            <market_size>$4.2B → $6.8B by 2030</market_size>
+            <detail>ABT and mobile payment integration</detail>
+            <players>Cubic, Conduent, Thales</players>
+          </opportunity>
+        </opportunities>
+      </content>
+    </slide>
+
+    <!-- Slide 13: Challenges -->
+    <slide id="13" type="risk_list">
+      <design>
+        <background_style>solid</background_style>
+        <background_color>#F8FAFC</background_color>
+        <layout>risk_cards</layout>
+      </design>
+      <content>
+        <title>Key Challenges &amp; Barriers</title>
+        <risks>
+          <risk icon="chain" color="#FF6F00">
+            <heading>Supply Chain</heading>
+            <detail>Battery materials volatility, semiconductor constraints, 24-48 month lead times</detail>
+          </risk>
+          <risk icon="construction" color="#0A2E5C">
+            <heading>Project Execution</heading>
+            <detail>Cost overruns (NYC SAS: $1.7B/km vs $95-300M avg), frequent delays</detail>
+          </risk>
+          <risk icon="document" color="#1565C0">
+            <heading>Policy Uncertainty</heading>
+            <detail>US IIJA expires 2026, local fiscal stress, technology standards gaps</detail>
+          </risk>
+          <risk icon="people" color="#00897B">
+            <heading>Labor Shortages</heading>
+            <detail>Skilled trades and engineering talent competition</detail>
+          </risk>
+        </risks>
+      </content>
+    </slide>
+
+    <!-- Slide 14: Closing -->
+    <slide id="14" type="closing">
+      <design>
+        <background_style>gradient</background_style>
+        <gradient_colors>#0A2E5C,#1565C0</gradient_colors>
+        <layout>centered_impact</layout>
+      </design>
+      <content>
+        <title color="#FFFFFF">Global Transit: Electrifying the Future</title>
+        <key_takeaways color="#B3C5D7">
+          <takeaway>$182.5B market growing to $257.8B by 2030</takeaway>
+          <takeaway>BEV buses tripled market share (8% → 26%)</takeaway>
+          <takeaway>Asia-Pacific leads at 49% global share</takeaway>
+          <takeaway>Metro/Subway dominates at 47.8% of market</takeaway>
+        </key_takeaways>
+        <confidence_note color="#00897B">Research Confidence: 78/100</confidence_note>
+      </content>
+    </slide>
+  </slides>
+</presentation>
+

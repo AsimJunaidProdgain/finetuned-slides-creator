@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<presentation>
+  <metadata>
+    <title>Transit Market: Forecast &amp; Scenario Analysis</title>
+    <report_type>market_analysis</report_type>
+    <total_slides>10</total_slides>
+    <color_scheme>professional_blue</color_scheme>
+    <audience>executive</audience>
+  </metadata>
+
+  <slide number="1" type="title" template="title_gradient_background_v4">
+    <design>
+      <background_color>#2980B9</background_color>
+      <accent_color>#FFFFFF</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title size="48" weight="bold" color="#FFFFFF" align="center">
+        Market Forecast &amp; Scenario Analysis
+      </title>
+      <subtitle size="24" color="#FFFFFF" align="center">
+        Global Transit 2024-2030: Growth Projections &amp; Scenarios
+      </subtitle>
+      <metadata_bar position="bottom">
+        <item>Forecast Analysis</item>
+        <item>December 2025</item>
+      </metadata_bar>
+    </content>
+  </slide>
+
+  <slide number="2" type="executive_summary" template="exec_summary_three_metrics_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#2980B9</accent_color>
+      <layout>split_horizontal</layout>
+    </design>
+    <content>
+      <title size="36" weight="bold" color="#2980B9">Forecast Summary: 2024-2030</title>
+      <metrics_row>
+        <metric><value size="56" color="#2980B9">$182.5B</value><label>2024 Market</label></metric>
+        <metric><value size="56" color="#27AE60">$257.8B</value><label>2030 Forecast</label></metric>
+        <metric><value size="56" color="#E74C3C">5.9%</value><label>CAGR</label></metric>
+      </metrics_row>
+      <callout_box style="info" border_color="#2980B9">
+        <icon>📈</icon>
+        <title>Growth Drivers</title>
+        <text>Urbanization (+160M urban dwellers by 2030), electrification mandates, federal funding programs (IIJA, CEF, CPTF), and infrastructure modernization driving sustained growth.</text>
+      </callout_box>
+    </content>
+  </slide>
+
+  <slide number="3" type="data_visualization" template="data_viz_chart_hero_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#2980B9</accent_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Global Transit Market Forecast</title>
+      <subtitle size="16" color="#666666">Total CAPEX (USD Billion) - Base Scenario</subtitle>
+      <visualization type="line_chart">
+        <data_series>
+          <series name="Total Market" color="#2980B9">
+            <point x="2024" y="182.5"/>
+            <point x="2025" y="194.9"/>
+            <point x="2026" y="207.5"/>
+            <point x="2027" y="219.9"/>
+            <point x="2028" y="231.9"/>
+            <point x="2029" y="243.6"/>
+            <point x="2030" y="257.8"/>
+          </series>
+          <series name="Fleet CAPEX" color="#27AE60">
+            <point x="2024" y="65.2"/>
+            <point x="2025" y="70.1"/>
+            <point x="2026" y="75.3"/>
+            <point x="2027" y="80.2"/>
+            <point x="2028" y="85.1"/>
+            <point x="2029" y="90.0"/>
+            <point x="2030" y="95.6"/>
+          </series>
+          <series name="Infrastructure CAPEX" color="#E74C3C">
+            <point x="2024" y="117.3"/>
+            <point x="2025" y="124.8"/>
+            <point x="2026" y="132.2"/>
+            <point x="2027" y="139.7"/>
+            <point x="2028" y="146.8"/>
+            <point x="2029" y="153.6"/>
+            <point x="2030" y="162.2"/>
+          </series>
+        </data_series>
+      </visualization>
+    </content>
+  </slide>
+
+  <slide number="4" type="table_data" template="table_clean_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#2980B9</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Regional Forecast Comparison</title>
+      <data_table style="striped">
+        <columns>
+          <column>Region</column><column>2024</column><column>2030F</column><column>CAGR</column><column>Key Driver</column>
+        </columns>
+        <rows>
+          <row highlight="true"><cell>Asia-Pacific</cell><cell>$89.4B</cell><cell>$131.2B</cell><cell>6.6%</cell><cell>Metro expansion, electrification</cell></row>
+          <row><cell>Europe</cell><cell>$42.6B</cell><cell>$57.9B</cell><cell>5.3%</cell><cell>Modernization, Green Deal</cell></row>
+          <row><cell>North America</cell><cell>$34.5B</cell><cell>$45.8B</cell><cell>4.8%</cell><cell>IIJA, CPTF funding</cell></row>
+          <row><cell>Latin America</cell><cell>$10.2B</cell><cell>$13.6B</cell><cell>4.9%</cell><cell>BRT/metro expansion</cell></row>
+          <row><cell>MEA</cell><cell>$5.8B</cell><cell>$9.3B</cell><cell>8.2%</cell><cell>Gulf metros, MDB funding</cell></row>
+        </rows>
+      </data_table>
+    </content>
+  </slide>
+
+  <slide number="5" type="comparison" template="comparison_three_column_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#2980B9</accent_color>
+      <layout>multi_column</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Scenario Analysis: 2030 Projections</title>
+      <comparison_grid columns="3">
+        <item>
+          <header color="#DC3545">Conservative</header>
+          <metric><value size="48" color="#DC3545">$235B</value><label>CAGR 4.3%</label></metric>
+          <details>
+            <point>Slower electrification</point>
+            <point>Funding delays</point>
+            <point>Economic headwinds</point>
+          </details>
+        </item>
+        <item>
+          <header color="#2980B9">Base Case</header>
+          <metric><value size="48" color="#2980B9">$257.8B</value><label>CAGR 5.9%</label></metric>
+          <details>
+            <point>Current trajectory</point>
+            <point>Policy continuity</point>
+            <point>Moderate expansion</point>
+          </details>
+        </item>
+        <item>
+          <header color="#27AE60">Accelerated</header>
+          <metric><value size="48" color="#27AE60">$285B</value><label>CAGR 7.7%</label></metric>
+          <details>
+            <point>Faster electrification</point>
+            <point>Climate policy acceleration</point>
+            <point>Tech cost reduction</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+  </slide>
+
+  <slide number="6" type="data_visualization" template="data_viz_chart_hero_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#2980B9</accent_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Modal Segment Forecast 2024-2030</title>
+      <visualization type="bar_chart">
+        <data_series>
+          <series name="2024" color="#2980B9">
+            <point x="Metro/Subway" y="87.3"/>
+            <point x="Bus" y="58.7"/>
+            <point x="Light Rail" y="24.8"/>
+            <point x="Commuter Rail" y="11.7"/>
+          </series>
+          <series name="2030F" color="#27AE60">
+            <point x="Metro/Subway" y="121.5"/>
+            <point x="Bus" y="84.2"/>
+            <point x="Light Rail" y="34.9"/>
+            <point x="Commuter Rail" y="17.2"/>
+          </series>
+        </data_series>
+      </visualization>
+      <key_insight position="bottom_right" style="callout">
+        <text>Bus segment fastest growth (6.2% CAGR) driven by electrification</text>
+      </key_insight>
+    </content>
+  </slide>
+
+  <slide number="7" type="key_insight" template="key_insight_split_metrics_v4">
+    <design>
+      <background_color>#E8F6F3</background_color>
+      <accent_color>#27AE60</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <icon size="96">⚡</icon>
+      <title size="40" weight="bold" color="#27AE60" align="center">Electrification Impact on Growth</title>
+      <main_text size="22" color="#333333" align="center">
+        BEV bus adoption accelerating from 26% (2024) to projected 55-60% of global procurement by 2030. Electrification infrastructure (charging, grid) becomes critical enabler.
+      </main_text>
+      <supporting_metrics>
+        <metric><label>BEV Share 2024</label><value color="#F39C12">26%</value></metric>
+        <metric><label>BEV Share 2030F</label><value color="#27AE60">55-60%</value></metric>
+        <metric><label>Charging Infra Growth</label><value color="#E74C3C">+24% CAGR</value></metric>
+      </supporting_metrics>
+    </content>
+  </slide>
+
+  <slide number="8" type="text_visual" template="text_visual_split_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#E74C3C</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold" color="#E74C3C">Key Risks to Forecast</title>
+      <section position="left">
+        <subtitle size="20" weight="bold" color="#E74C3C">Downside Risks</subtitle>
+        <bullet_points style="icon_bullets">
+          <point icon="warning">Federal funding uncertainty (post-IIJA)</point>
+          <point icon="warning">Technology cost reduction slower than expected</point>
+          <point icon="warning">Supply chain disruptions (batteries, chips)</point>
+          <point icon="warning">Fiscal constraints in emerging markets</point>
+        </bullet_points>
+      </section>
+      <section position="right">
+        <subtitle size="20" weight="bold" color="#27AE60">Upside Drivers</subtitle>
+        <bullet_points style="icon_bullets">
+          <point icon="star">Accelerated climate policy (IRA, Green Deal)</point>
+          <point icon="star">Battery cost breakthrough</point>
+          <point icon="star">Urbanization exceeds projections</point>
+          <point icon="star">Private capital mobilization (ESG)</point>
+        </bullet_points>
+      </section>
+    </content>
+  </slide>
+
+  <slide number="9" type="takeaways" template="takeaways_numbered_list_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#2980B9</accent_color>
+      <layout>centered_list</layout>
+    </design>
+    <content>
+      <title size="36" weight="bold">Forecast Takeaways</title>
+      <takeaway_list style="numbered_highlights">
+        <takeaway number="1"><heading color="#2980B9">Base Case: $257.8B by 2030</heading><text>5.9% CAGR driven by urbanization, electrification, and federal funding programs</text></takeaway>
+        <takeaway number="2"><heading color="#27AE60">APAC Leads Growth</heading><text>6.6% CAGR to $131.2B; China/India metro expansion, SE Asia urbanization</text></takeaway>
+        <takeaway number="3"><heading color="#F39C12">MEA Highest CAGR</heading><text>8.2% growth from low base; Gulf metros and African mobility programs</text></takeaway>
+        <takeaway number="4"><heading color="#E74C3C">Electrification Acceleration</heading><text>BEV bus share to reach 55-60% by 2030; charging infrastructure critical enabler</text></takeaway>
+      </takeaway_list>
+    </content>
+  </slide>
+
+  <slide number="10" type="closing" template="closing_simple_v1">
+    <design>
+      <background_color>#2980B9</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title size="64" weight="bold" color="#FFFFFF" align="center">Questions?</title>
+      <subtitle size="28" color="#FFFFFF" align="center">Thank you</subtitle>
+    </content>
+  </slide>
+
+</presentation>
+

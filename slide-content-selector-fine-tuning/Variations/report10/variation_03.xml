@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<presentation>
+  <metadata>
+    <title>myRA AI Market Size Analysis: TAM, SAM, SOM</title>
+    <source_document>report10.md</source_document>
+    <variation_id>03</variation_id>
+    <template_style>minimal-data</template_style>
+    <color_scheme>
+      <primary>#111827</primary>
+      <secondary>#374151</secondary>
+      <accent>#10B981</accent>
+      <background>#F9FAFB</background>
+      <text_primary>#111827</text_primary>
+      <text_secondary>#6B7280</text_secondary>
+    </color_scheme>
+    <total_slides>11</total_slides>
+  </metadata>
+
+  <slide number="1" type="title">
+    <design>
+      <layout>minimal-center</layout>
+      <background_style>solid-light</background_style>
+      <typography>
+        <title_weight>bold</title_weight>
+        <title_size>64px</title_size>
+      </typography>
+    </design>
+    <content>
+      <title>myRA AI Market Analysis</title>
+      <subtitle>TAM · SAM · SOM</subtitle>
+      <metadata_display>
+        <item>2025-2030</item>
+      </metadata_display>
+    </content>
+  </slide>
+
+  <slide number="2" type="metrics-hero">
+    <design>
+      <layout>three-numbers</layout>
+      <background_style>solid</background_style>
+      <number_style>extra-large-minimal</number_style>
+    </design>
+    <content>
+      <title>The Opportunity</title>
+      <metrics>
+        <metric>
+          <value>$6.2B</value>
+          <label>TAM</label>
+          <subtext>113,750 organizations</subtext>
+        </metric>
+        <metric>
+          <value>$2.6B</value>
+          <label>SAM</label>
+          <subtext>47,685 addressable</subtext>
+        </metric>
+        <metric>
+          <value>$85.7M</value>
+          <label>SOM (Y3)</label>
+          <subtext>1,590 customers</subtext>
+        </metric>
+      </metrics>
+    </content>
+  </slide>
+
+  <slide number="3" type="geographic-split">
+    <design>
+      <layout>horizontal-bars-clean</layout>
+      <background_style>solid</background_style>
+      <bar_style>thin-minimal</bar_style>
+    </design>
+    <content>
+      <title>TAM by Geography</title>
+      <visualization type="horizontal-bar">
+        <data_series>
+          <datapoint label="North America" value="3.50" percentage="56%" color="#111827"/>
+          <datapoint label="Europe" value="2.52" percentage="41%" color="#374151"/>
+          <datapoint label="Middle East" value="0.20" percentage="3%" color="#6B7280"/>
+        </data_series>
+        <unit>USD Billions</unit>
+      </visualization>
+    </content>
+  </slide>
+
+  <slide number="4" type="segment-breakdown">
+    <design>
+      <layout>data-table-minimal</layout>
+      <background_style>solid</background_style>
+      <table_style>clean-lines</table_style>
+    </design>
+    <content>
+      <title>TAM by Segment</title>
+      <table>
+        <rows>
+          <row>
+            <segment>Corporates</segment>
+            <orgs>98,025</orgs>
+            <tam>$4.94B</tam>
+            <acv>$50K</acv>
+          </row>
+          <row>
+            <segment>Banks/FI</segment>
+            <orgs>9,700</orgs>
+            <tam>$802M</tam>
+            <acv>$83K</acv>
+          </row>
+          <row>
+            <segment>Consulting</segment>
+            <orgs>1,000</orgs>
+            <tam>$243M</tam>
+            <acv>$243K</acv>
+          </row>
+          <row>
+            <segment>PE/VC</segment>
+            <orgs>225</orgs>
+            <tam>$49M</tam>
+            <acv>$219K</acv>
+          </row>
+        </rows>
+      </table>
+      <insight>Premium segments (Consulting, PE/VC) command 5x higher ACVs</insight>
+    </content>
+  </slide>
+
+  <slide number="5" type="sam-funnel">
+    <design>
+      <layout>funnel-minimal</layout>
+      <background_style>solid</background_style>
+      <funnel_style>vertical-stages</funnel_style>
+    </design>
+    <content>
+      <title>SAM Filtering</title>
+      <funnel_stages>
+        <stage>
+          <label>TAM Universe</label>
+          <value>113,750 orgs</value>
+        </stage>
+        <stage>
+          <label>Have Research Functions</label>
+          <value>55,365 orgs</value>
+          <filter>45% mid-market, 85% enterprise</filter>
+        </stage>
+        <stage>
+          <label>AI Adoption Ready</label>
+          <value>47,685 orgs</value>
+          <filter>72% weighted average</filter>
+        </stage>
+      </funnel_stages>
+      <final_sam>$2.57B (41.3% of TAM)</final_sam>
+    </content>
+  </slide>
+
+  <slide number="6" type="som-buildup">
+    <design>
+      <layout>calculation-steps</layout>
+      <background_style>solid</background_style>
+      <step_style>numbered-minimal</step_style>
+    </design>
+    <content>
+      <title>SOM: Year 3 Target</title>
+      <calculation>
+        <step number="1">
+          <description>Market Share Target</description>
+          <value>3.3% of SAM</value>
+        </step>
+        <step number="2">
+          <description>SAM Value</description>
+          <value>$2.6B</value>
+        </step>
+        <step number="3">
+          <description>SOM Calculation</description>
+          <value>$85.7M</value>
+        </step>
+      </calculation>
+      <validation>
+        <method>GTM Capacity: 20 AEs × $562K/AE = $75-95M ✓</method>
+        <method>Customer Model: 1,590 × $54K = $86M ✓</method>
+      </validation>
+    </content>
+  </slide>
+
+  <slide number="7" type="competitive-benchmark">
+    <design>
+      <layout>comparison-minimal</layout>
+      <background_style>solid</background_style>
+    </design>
+    <content>
+      <title>AlphaSense Benchmark</title>
+      <benchmark>
+        <metric label="ARR">$500M+</metric>
+        <metric label="Customers">6,500</metric>
+        <metric label="Avg ACV">$77K</metric>
+        <metric label="S&amp;P 100">88%</metric>
+      </benchmark>
+      <interpretation>
+        <point>AlphaSense ACV 42% higher than our $54.7K blended estimate</point>
+        <point>Higher enterprise concentration explains premium</point>
+        <point>Validates TAM methodology as conservative</point>
+      </interpretation>
+    </content>
+  </slide>
+
+  <slide number="8" type="growth-trajectory">
+    <design>
+      <layout>line-chart-minimal</layout>
+      <background_style>solid</background_style>
+      <chart_style>thin-lines</chart_style>
+    </design>
+    <content>
+      <title>5-Year Growth</title>
+      <visualization type="line-chart">
+        <data_series name="TAM" color="#374151">
+          <values>6.22, 6.85, 7.58, 8.42, 9.37, 10.44</values>
+        </data_series>
+        <data_series name="SAM" color="#10B981">
+          <values>2.57, 3.15, 3.92, 4.90, 6.10, 7.56</values>
+        </data_series>
+        <x_axis>2025, 2026, 2027, 2028, 2029, 2030</x_axis>
+        <y_axis label="USD Billions"/>
+      </visualization>
+      <cagr>TAM: 10.9% | SAM: 24.1% | SOM: 58.3%</cagr>
+    </content>
+  </slide>
+
+  <slide number="9" type="growth-drivers">
+    <design>
+      <layout>list-minimal</layout>
+      <background_style>solid</background_style>
+      <list_style>numbered</list_style>
+    </design>
+    <content>
+      <title>Growth Drivers</title>
+      <drivers>
+        <driver number="1">
+          <name>Enterprise AI Adoption</name>
+          <detail>72% → 90% readiness by 2030</detail>
+        </driver>
+        <driver number="2">
+          <name>Research Function Proliferation</name>
+          <detail>Mid-market: 45% → 63%</detail>
+        </driver>
+        <driver number="3">
+          <name>Traditional MR Reallocation</name>
+          <detail>AI platforms 2-5x faster at 50-70% cost</detail>
+        </driver>
+        <driver number="4">
+          <name>GenAI Infrastructure</name>
+          <detail>$644B spend enables application adoption</detail>
+        </driver>
+      </drivers>
+    </content>
+  </slide>
+
+  <slide number="10" type="customer-roadmap">
+    <design>
+      <layout>timeline-minimal</layout>
+      <background_style>solid</background_style>
+      <timeline_style>horizontal-dots</timeline_style>
+    </design>
+    <content>
+      <title>SOM Roadmap</title>
+      <timeline>
+        <point year="2025">
+          <customers>480</customers>
+          <arr>$26M</arr>
+        </point>
+        <point year="2027">
+          <customers>1,590</customers>
+          <arr>$86M</arr>
+        </point>
+        <point year="2030">
+          <customers>4,730</customers>
+          <arr>$255M</arr>
+        </point>
+      </timeline>
+      <scaling>Sales team: 20 AEs (Y3) → 70 AEs (Y5)</scaling>
+    </content>
+  </slide>
+
+  <slide number="11" type="summary">
+    <design>
+      <layout>final-minimal</layout>
+      <background_style>solid-dark</background_style>
+      <background_color>#111827</background_color>
+      <text_color>#FFFFFF</text_color>
+    </design>
+    <content>
+      <title>Summary</title>
+      <key_numbers>
+        <number label="TAM 2025">$6.2B</number>
+        <number label="TAM 2030">$10.4B</number>
+        <number label="SAM CAGR">24.1%</number>
+        <number label="SOM Y3">$85.7M</number>
+      </key_numbers>
+      <conclusion>White space exists—SAM expanding faster than any player can capture</conclusion>
+      <confidence>Confidence: 64/100</confidence>
+    </content>
+  </slide>
+</presentation>
+

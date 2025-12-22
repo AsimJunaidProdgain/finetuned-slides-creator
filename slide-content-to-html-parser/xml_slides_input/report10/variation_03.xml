@@ -1,0 +1,199 @@
+<presentation>
+  <metadata>
+    <title>myRA AI Market Size Analysis: TAM, SAM, SOM for AI-Powered Enterprise Research Platforms</title>
+    <total_slides>11</total_slides>
+  </metadata>
+
+  <slide number="1" type="title">
+# myRA AI Market Opportunity
+
+**AI-Powered Enterprise Research Platforms**
+
+- Market Sizing: TAM, SAM, SOM
+- 5-Year Forecast: 2025-2030
+- December 2025
+  </slide>
+
+  <slide number="2" type="executive_summary">
+## Executive Summary
+
+**The Market Opportunity**
+
+| Layer | 2025 | 2030 | CAGR |
+|-------|------|------|------|
+| **TAM** | $6.22B | $10.44B | 10.9% |
+| **SAM** | $2.57B | $7.56B | 24.1% |
+| **SOM** | $26M | $255M | 58.3% |
+
+### Key Insight
+
+> SAM is expanding **faster** (24.1% CAGR) than any single player can capture — significant white space for new entrants
+
+*Source: Statistics Canada, Eurostat, IMF, AlphaSense*
+  </slide>
+
+  <slide number="3" type="key_metrics">
+## Market Universe (2025)
+
+| Metric | Value |
+|--------|-------|
+| **Total Organizations** | 113,750 |
+| **Mid-Market (500-4,999)** | 103,300 (91%) |
+| **Enterprise (5,000+)** | 10,450 (9%) |
+| **Weighted Avg ACV** | $54,700 |
+
+### Geographic Distribution
+
+| Region | Organizations | TAM Share |
+|--------|---------------|-----------|
+| 🇺🇸 North America | 64,700 | 56% |
+| 🇪🇺 Europe | 45,800 | 41% |
+| 🌍 Middle East | 3,250 | 3% |
+
+*Source: Statistics Canada, UK ONS, GDP estimates*
+  </slide>
+
+  <slide number="4" type="comparison">
+## Segment Economics
+
+| Segment | Seat Count | ACV Range | Value Driver |
+|---------|------------|-----------|--------------|
+| **Consulting** | 25-60 seats | $185-425K | Client deliverables |
+| **PE/VC** | 22-55 seats | $165-380K | Due diligence |
+| **Banks** | 10-30 seats | $68-195K | M&A research |
+| **Corporates** | 6-20 seats | $42-135K | Strategy, CD |
+
+> Premium segments (consulting, PE) = **5× higher ACVs** than corporates
+
+*Source: myRA pricing tiers, SaaS benchmarks*
+  </slide>
+
+  <slide number="5" type="data_visualization">
+## SAM Construction
+
+**TAM: $6.22B → SAM: $2.57B (41.3%)**
+
+| Filter | Effect | Rationale |
+|--------|--------|-----------|
+| **Research Function** | -47% | Not all orgs have research teams |
+| **AI Readiness** | -28% | Digital maturity varies by region |
+| **Budget Threshold** | -1% | Minimum $40K annual budget |
+
+### Regional AI Readiness
+
+| Region | 2025 | 2030 | Change |
+|--------|------|------|--------|
+| North America | 75% | 92% | +17pp |
+| Europe | 70% | 91% | +21pp |
+| Middle East | 60% | 85% | +25pp |
+
+*Source: Eurostat, McKinsey, Census BTOS*
+  </slide>
+
+  <slide number="6" type="key_insight">
+## Competitive Context
+
+> AlphaSense owns **19.5%** of SAM — proving the market is real
+
+| Metric | AlphaSense | myRA Target |
+|--------|------------|-------------|
+| **ARR** | $500M | $86M (Y3) |
+| **Customers** | 6,500 | 1,590 (Y3) |
+| **Avg ACV** | $77K | $54K |
+| **SAM Share** | 19.5% | 3.3% (Y3) |
+
+### Traditional Competitors
+
+| Player | Revenue | Model |
+|--------|---------|-------|
+| Gartner Research | $5.1B | Analyst-curated |
+| Forrester | $433M | Decisions platform |
+
+*Source: Company filings, AlphaSense press release*
+  </slide>
+
+  <slide number="7" type="data_visualization">
+## 5-Year Forecast
+
+| Year | TAM | SAM | SOM | Customers |
+|------|-----|-----|-----|-----------|
+| 2025 | $6.22B | $2.57B | $26M | 480 |
+| 2026 | $6.85B | $3.15B | $48M | 890 |
+| 2027 | $7.58B | $3.92B | $86M | 1,590 |
+| 2028 | $8.42B | $4.90B | $122M | 2,270 |
+| 2029 | $9.37B | $6.10B | $180M | 3,350 |
+| 2030 | $10.44B | $7.56B | $255M | 4,730 |
+
+### Growth Drivers
+
+- **TAM:** Org growth +1.7%/yr, ACV inflation +8.5%/yr
+- **SAM:** AI adoption expands 72% → 90%
+- **SOM:** Sales team scales 20 → 70 AEs
+
+*Source: IMF forecasts, SaaS benchmarks*
+  </slide>
+
+  <slide number="8" type="comparison">
+## Scenario Analysis (2030)
+
+| Scenario | TAM | SAM | SOM | Key Assumption |
+|----------|-----|-----|-----|----------------|
+| 🔴 **Conservative** | $9.35B | $4.95B | $149M | AI adoption 55% |
+| 🟡 **Base Case** | $10.44B | $7.56B | $255M | AI adoption 90% |
+| 🟢 **Aggressive** | $11.71B | $9.53B | $429M | AI adoption 95% |
+
+> Base case assumes current trajectory; scenarios bound the range
+
+*Source: Scenario modeling*
+  </slide>
+
+  <slide number="9" type="key_metrics">
+## GTM Capacity Validation
+
+| Assumption | Value | Source |
+|------------|-------|--------|
+| **AE Quota** | $750K | KBCM/Sapphire 2024 |
+| **Attainment** | 75% | Median enterprise SaaS |
+| **Ramp Time** | 4 months | Industry benchmark |
+| **Sales Cycle** | 6 months | Enterprise average |
+
+### Year 3 Calculation
+
+```
+20 AEs × $750K × 75% = $11.25M new ARR
++ Base ARR + Expansion - Churn
+= $75-95M range
+```
+
+> GTM model validates $85.7M SOM target
+
+*Source: KBCM & Sapphire 2024 SaaS Survey*
+  </slide>
+
+  <slide number="10" type="takeaways">
+## Key Takeaways
+
+1. 📊 **$6.22B TAM** — 113,750 organizations with 500+ employees
+
+2. 🎯 **$2.57B SAM** — 41% addressable after research function + AI filters
+
+3. 💰 **$85.7M SOM** (Y3) — validated three ways (share, GTM, customer count)
+
+4. 📈 **24.1% SAM CAGR** — AI adoption acceleration drives expansion
+
+5. 🏆 **AlphaSense proves market** — 19.5% share at $500M ARR
+
+6. 🌍 **NA + Europe = 97%** — focus GTM on these regions first
+  </slide>
+
+  <slide number="11" type="closing">
+# Questions?
+
+**Thank You**
+
+*Confidence: 64/100*
+*SAM growth faster than any player can capture — white space exists*
+  </slide>
+
+</presentation>
+

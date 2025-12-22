@@ -1,0 +1,231 @@
+<presentation>
+  <metadata>
+    <title>myRA AI Market Size Analysis: TAM, SAM, SOM for AI-Powered Enterprise Research Platforms</title>
+    <total_slides>12</total_slides>
+  </metadata>
+
+  <slide number="1" type="title">
+# myRA AI Market Size Analysis
+
+**Segment Deep Dive**
+
+- TAM/SAM/SOM by Customer Segment
+- Premium vs Volume Strategy
+- December 2025
+  </slide>
+
+  <slide number="2" type="executive_summary">
+## Executive Summary
+
+**The Segment Strategy Question**
+
+| Segment Type | TAM | Avg ACV | Addressability |
+|--------------|-----|---------|----------------|
+| **Premium** (Consulting, PE) | $0.29B | $230K | 85-90% |
+| **Volume** (Corporates) | $4.94B | $50K | 42% |
+| **Moderate** (Banks/FI) | $0.80B | $83K | 53% |
+
+> **Barbell strategy recommended:** Premium for ACVs, Volume for scale
+
+*Source: Statistics Canada, Eurostat, company estimates*
+  </slide>
+
+  <slide number="3" type="comparison">
+## Segment Overview
+
+| Segment | Orgs | % Volume | Avg ACV | TAM | % Value |
+|---------|------|----------|---------|-----|---------|
+| **Consulting** | 1,000 | 0.9% | $242K | $243M | 3.9% |
+| **PE/VC** | 225 | 0.2% | $219K | $49M | 0.8% |
+| **Banks/FI** | 9,700 | 8.5% | $83K | $802M | 12.9% |
+| **Corporates** | 98,025 | 86.2% | $50K | $4,940M | 79.4% |
+| **Other** | 4,800 | 4.2% | $40K | $190M | 3.1% |
+
+> Top 2% of organizations (consulting + PE + banks) = 18% of TAM value
+
+*Source: FEACO, Invest Europe, regulatory data*
+  </slide>
+
+  <slide number="4" type="key_insight">
+## Premium Segments: Consulting & PE/VC
+
+> **1.1% of organizations, 5% of TAM value, 90% addressability**
+
+### Why High ACVs?
+
+| Factor | Consulting | PE/VC |
+|--------|------------|-------|
+| **Use Case** | Client deliverables, thought leadership | Due diligence, portfolio monitoring |
+| **Seat Count** | 25-60 seats | 22-55 seats |
+| **Deployment** | Project teams, BD, strategy | Investment professionals |
+| **ROI Justification** | Revenue-enabling | Deal impact |
+
+### ACV Breakdown
+
+| Size | Consulting | PE/VC |
+|------|------------|-------|
+| Mid-Market | $185K | $165K |
+| Enterprise | $425K | $380K |
+
+*Source: myRA pricing tiers, SaaS benchmarks*
+  </slide>
+
+  <slide number="5" type="data_visualization">
+## Volume Segment: Corporates
+
+> **86% of organizations, 79% of TAM value, 42% addressability**
+
+### Characteristics
+
+| Dimension | Value |
+|-----------|-------|
+| **Organizations** | 98,025 |
+| **TAM** | $4.94B |
+| **SAM** | $2.05B |
+| **Avg ACV** | $50K |
+| **Addressability** | 42% |
+
+### Why Lower Addressability?
+
+| Factor | Impact |
+|--------|--------|
+| Research function prevalence | Lower in mid-market (45%) |
+| AI readiness | Moderate (65-70%) |
+| Budget competition | Multiple tool categories |
+
+*Source: Calculated from TAM filters*
+  </slide>
+
+  <slide number="6" type="comparison">
+## Segment Addressability (SAM)
+
+| Segment | TAM Orgs | SAM Orgs | Rate | SAM Value |
+|---------|----------|----------|------|-----------|
+| **Consulting** | 1,000 | 900 | **90%** | $218M |
+| **PE/VC** | 225 | 200 | **89%** | $44M |
+| **Banks/FI** | 9,700 | 5,100 | **53%** | $422M |
+| **Corporates** | 98,025 | 40,685 | **42%** | $2,051M |
+| **Other** | 4,800 | 800 | **17%** | $32M |
+
+### Insight
+
+- Premium segments: Near-universal research functions + high AI readiness
+- Volume segment: Lower research prevalence in mid-market pulls rate down
+
+*Source: Calculated from TAM filters*
+  </slide>
+
+  <slide number="7" type="table_data">
+## GTM Strategy by Segment
+
+| Segment | Priority | Motion | Sales Cycle | Target ACV |
+|---------|----------|--------|-------------|------------|
+| **Consulting** | 🟢 High | Field sales | 4-6 months | $200K+ |
+| **PE/VC** | 🟢 High | Field sales | 4-6 months | $175K+ |
+| **Banks/FI** | 🟡 Medium | Field + hybrid | 9-12 months | $80K+ |
+| **Corporates** | 🟡 Volume | Inside + PLG | 6-9 months | $45K+ |
+| **Other** | 🔴 Low | Opportunistic | 12-18 months | $35K+ |
+
+### Resource Allocation
+
+| Segment | % of AEs | Rationale |
+|---------|----------|-----------|
+| Consulting + PE | 30% | Premium ACVs |
+| Banks/FI | 25% | Moderate ACVs + volume |
+| Corporates | 40% | Volume play |
+| Other | 5% | Opportunistic |
+
+*Source: GTM best practices*
+  </slide>
+
+  <slide number="8" type="data_visualization">
+## Segment SOM Targets (Year 3)
+
+| Segment | SAM (Y3) | Target % | SOM | Customers |
+|---------|----------|----------|-----|-----------|
+| **Consulting** | $285M | 6.5% | $18.5M | 76 |
+| **PE/VC** | $56M | 8.0% | $4.5M | 21 |
+| **Banks/FI** | $685M | 5.0% | $34.3M | 415 |
+| **Corporates** | $2,520M | 4.0% | $100.8M | 1,968 |
+| **Other** | $120M | 2.5% | $3.0M | 76 |
+| **Total** | $3,666M | 4.4% | $161.1M | 2,556 |
+
+### GTM Constraint
+
+Unconstrained SOM: $161M → GTM-constrained: **$85.7M**
+
+*20 AEs cannot capture full segment potential*
+
+*Source: GTM capacity model*
+  </slide>
+
+  <slide number="9" type="comparison">
+## Mid-Market vs Enterprise
+
+| Dimension | Mid-Market | Enterprise |
+|-----------|------------|------------|
+| **Size** | 500-4,999 employees | 5,000+ employees |
+| **Organizations** | 103,300 (91%) | 10,450 (9%) |
+| **TAM Value** | $4.5B (73%) | $1.7B (27%) |
+| **Avg ACV** | $44K | $139K |
+| **Research Function** | 45% | 85% |
+| **Sales Motion** | Inside + PLG | Field sales |
+| **Sales Cycle** | 6-9 months | 9-12 months |
+
+### Strategic Implication
+
+- **Enterprise:** Field sales, $100K+ landing packages
+- **Mid-Market:** Product-led growth, inside sales efficiency
+
+*Source: Calculated from TAM/SAM analysis*
+  </slide>
+
+  <slide number="10" type="recommendations">
+## Segment Strategy Recommendations
+
+### Phase 1 (Y1-2): Premium Focus
+
+- **Target:** Consulting + PE/VC
+- **Rationale:** High ACVs, fast cycles, case study value
+- **Goal:** 200 premium customers @ $200K = $40M ARR
+
+### Phase 2 (Y2-3): Expand to Banks
+
+- **Target:** Banks/Financial Services
+- **Rationale:** Moderate ACVs, compliance-driven
+- **Goal:** 500 bank customers @ $80K = $40M ARR
+
+### Phase 3 (Y3+): Scale Volume
+
+- **Target:** Corporate mid-market
+- **Rationale:** Volume play via PLG
+- **Goal:** 2,000 corporates @ $45K = $90M ARR
+  </slide>
+
+  <slide number="11" type="takeaways">
+## Key Takeaways
+
+1. 🏢 **Premium segments** (consulting, PE) = 1% of orgs, 5% of value
+
+2. 📊 **Corporates** = 86% of orgs, 79% of value, lower addressability
+
+3. 🎯 **90% addressability** for consulting/PE vs 42% for corporates
+
+4. 💰 **Barbell strategy** — premium for ACVs, volume for scale
+
+5. 📈 **Phased approach** — premium first, banks second, corporates scale
+
+6. 👥 **Resource allocation** — 30% AEs on premium, 40% on volume
+  </slide>
+
+  <slide number="12" type="closing">
+# Questions?
+
+**Thank You**
+
+*Confidence: 64/100*
+*Segment economics drive GTM strategy*
+  </slide>
+
+</presentation>
+

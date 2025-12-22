@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<presentation>
+  <metadata>
+    <title>Italy SDA: Competitive Landscape</title>
+    <report_type>market_analysis</report_type>
+    <total_slides>11</total_slides>
+    <color_scheme>professional_dark</color_scheme>
+    <audience>executive</audience>
+  </metadata>
+
+  <slide number="1" type="title" template="title_corporate_centered_v1">
+    <design>
+      <background_color>#2C3E50</background_color>
+      <accent_color>#E74C3C</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title size="48" weight="bold" color="#FFFFFF" align="center">
+        Italy Small Domestic Appliances
+      </title>
+      <subtitle size="24" color="#E74C3C" align="center">
+        Competitive Landscape Analysis
+      </subtitle>
+      <metadata_bar position="bottom">
+        <item>Key Players &amp; Positioning</item>
+        <item>December 2025</item>
+      </metadata_bar>
+    </content>
+  </slide>
+
+  <slide number="2" type="executive_summary" template="exec_summary_metric_hero_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#2C3E50</accent_color>
+      <layout>split_horizontal</layout>
+    </design>
+    <content>
+      <title size="36" weight="bold" color="#2C3E50">Competitive Overview</title>
+      <section position="full">
+        <bullet_points style="key_facts">
+          <point icon="star">De'Longhi Group: €3.5B global, Italian market leader in Kitchen (coffee)</point>
+          <point icon="chart">Groupe SEB: €8.3B global, Rowenta/Tefal strong in Home Care</point>
+          <point icon="target">Versuni (Philips): €2.9B, Personal Care dominance</point>
+          <point icon="trend_up">BSH (Bosch/Siemens): €15.3B, premium engineering positioning</point>
+          <point icon="insight">Dyson: £6.6B, ultra-premium disruptor in Home/Personal Care</point>
+        </bullet_points>
+      </section>
+    </content>
+  </slide>
+
+  <slide number="3" type="comparison" template="comparison_four_column_v3">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#2C3E50</accent_color>
+      <layout>multi_column</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Major International Players</title>
+      <comparison_grid columns="4">
+        <item><header color="#E74C3C">De'Longhi</header><metric><value size="28" color="#E74C3C">€3.5B</value><label>FY24</label></metric><details><point>Italian HQ</point><point>Coffee: 62.3%</point><point>Market leader</point></details></item>
+        <item><header color="#3498DB">Groupe SEB</header><metric><value size="28" color="#3498DB">€8.3B</value><label>FY24</label></metric><details><point>French HQ</point><point>Rowenta/Tefal</point><point>Home Care</point></details></item>
+        <item><header color="#27AE60">Versuni</header><metric><value size="28" color="#27AE60">€2.9B</value><label>2023</label></metric><details><point>Philips brand</point><point>Personal Care</point><point>Oral hygiene</point></details></item>
+        <item><header color="#9B59B6">BSH</header><metric><value size="28" color="#9B59B6">€15.3B</value><label>FY24</label></metric><details><point>Bosch/Siemens</point><point>SDA +5.5%</point><point>Premium tier</point></details></item>
+      </comparison_grid>
+    </content>
+  </slide>
+
+  <slide number="4" type="text_visual" template="text_visual_split_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#E74C3C</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold" color="#E74C3C">De'Longhi: Italian Champion</title>
+      <section position="left">
+        <subtitle size="20" weight="bold" color="#E74C3C">Brand Portfolio</subtitle>
+        <bullet_points style="icon_bullets">
+          <point icon="star">**De'Longhi**: Coffee, cooking, comfort</point>
+          <point icon="star">**Kenwood**: Food preparation</point>
+          <point icon="star">**Braun** (licensed): Personal care, irons</point>
+          <point icon="star">**Ariete**: Italian design positioning</point>
+          <point icon="star">**Nutribullet**: Blenders, nutrition</point>
+        </bullet_points>
+      </section>
+      <section position="right">
+        <callout_box style="success" border_color="#27AE60">
+          <icon>🇮🇹</icon>
+          <title>Strategic Advantages</title>
+          <text>Italian coffee culture expertise, manufacturing heritage, strong retail partnerships (MediaWorld, Unieuro), integrated supply chain and service network.</text>
+        </callout_box>
+      </section>
+    </content>
+  </slide>
+
+  <slide number="5" type="key_insight" template="key_insight_centered_v1">
+    <design>
+      <background_color>#F5EEF8</background_color>
+      <accent_color>#9B59B6</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <icon size="96">🚀</icon>
+      <title size="40" weight="bold" color="#9B59B6" align="center">Dyson: Ultra-Premium Disruptor</title>
+      <main_text size="22" color="#333333" align="center">
+        £6.6 billion global revenue (2024). Premium positioning at €300-€600 for vacuums, €300-€500 for hair care. Proprietary motor technology and design leadership. Direct-to-consumer model driving brand control.
+      </main_text>
+      <supporting_metrics>
+        <metric><label>2024 Revenue</label><value color="#9B59B6">£6.6B</value></metric>
+        <metric><label>Vacuum Range</label><value color="#2C3E50">€300-€600</value></metric>
+      </supporting_metrics>
+    </content>
+  </slide>
+
+  <slide number="6" type="comparison" template="comparison_two_column_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#2C3E50</accent_color>
+      <layout>multi_column</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Emerging Challengers</title>
+      <comparison_grid columns="2">
+        <item>
+          <header color="#E74C3C">Chinese Brands</header>
+          <details>
+            <point>**Xiaomi ecosystem**: Robot vacuums, smart home</point>
+            <point>**Dreame, Roborock**: LiDAR navigation, AI features</point>
+            <point>30-50% lower pricing vs Western brands</point>
+            <point>Amazon, AliExpress distribution</point>
+            <point>**Threat Level**: Medium and rising</point>
+          </details>
+        </item>
+        <item>
+          <header color="#27AE60">Italian Specialists</header>
+          <details>
+            <point>**Tenacta Group** (Imetec/Bellissima)</point>
+            <point>350+ employees, HQ Azzano San Paolo</point>
+            <point>Mid-market Italian brand positioning</point>
+            <point>"Made in Italy" resonance</point>
+            <point>35 countries, expanding footprint</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+  </slide>
+
+  <slide number="7" type="table_data" template="table_clean_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#2C3E50</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Category Leadership by Segment</title>
+      <data_table style="striped">
+        <columns>
+          <column>Category</column><column>Leader</column><column>Challengers</column><column>Key Brands</column>
+        </columns>
+        <rows>
+          <row highlight="true"><cell>Kitchen (Coffee)</cell><cell>De'Longhi</cell><cell>BSH, Smeg</cell><cell>Magnifica, Rivelia</cell></row>
+          <row><cell>Kitchen (Cooking)</cell><cell>Groupe SEB</cell><cell>De'Longhi, Philips</cell><cell>Tefal, Moulinex</cell></row>
+          <row><cell>Home Care (Vacuum)</cell><cell>Dyson/BSH</cell><cell>Dreame, Roborock</cell><cell>Dyson V15, Bosch</cell></row>
+          <row><cell>Home Care (Ironing)</cell><cell>Groupe SEB</cell><cell>Philips, BSH</cell><cell>Rowenta</cell></row>
+          <row><cell>Personal Care (Shaving)</cell><cell>Versuni</cell><cell>Braun</cell><cell>Philips OneBlade</cell></row>
+          <row><cell>Personal Care (Hair)</cell><cell>Dyson</cell><cell>Philips, Bellissima</cell><cell>Supersonic</cell></row>
+        </rows>
+      </data_table>
+    </content>
+  </slide>
+
+  <slide number="8" type="data_visualization" template="data_viz_chart_hero_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#2C3E50</accent_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Distribution Channel Mix (2024)</title>
+      <visualization type="bar_chart">
+        <data_series>
+          <series name="Share %" color="#2C3E50">
+            <point x="Specialist Retail" y="55" label="MediaWorld, Unieuro"/>
+            <point x="Hypermarkets" y="18" label="Carrefour, Auchan"/>
+            <point x="E-commerce" y="13.2" label="Amazon, D2C"/>
+            <point x="Department Stores" y="8" label="Rinascente"/>
+            <point x="Other" y="5.8"/>
+          </series>
+        </data_series>
+      </visualization>
+      <key_insight position="bottom_right" style="callout">
+        <text>E-commerce growing from 10.4% (2021) → 18-20% by 2030</text>
+      </key_insight>
+    </content>
+  </slide>
+
+  <slide number="9" type="text_visual" template="text_visual_split_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#F39C12</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold" color="#F39C12">Strategic Implications</title>
+      <section position="left">
+        <subtitle size="20" weight="bold" color="#F39C12">For Incumbents</subtitle>
+        <bullet_points style="icon_bullets">
+          <point icon="target">Accelerate smart/IoT R&amp;D</point>
+          <point icon="target">Defend premiumization vs Chinese</point>
+          <point icon="target">Build authorized service networks</point>
+          <point icon="target">Strengthen Italian brand heritage</point>
+        </bullet_points>
+      </section>
+      <section position="right">
+        <subtitle size="20" weight="bold" color="#F39C12">For Challengers</subtitle>
+        <bullet_points style="icon_bullets">
+          <point icon="star">Price-sensitive segment opportunity</point>
+          <point icon="star">Amazon/online distribution</point>
+          <point icon="star">Build brand trust and service</point>
+          <point icon="star">Target younger demographics</point>
+        </bullet_points>
+      </section>
+    </content>
+  </slide>
+
+  <slide number="10" type="takeaways" template="takeaways_numbered_list_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#2C3E50</accent_color>
+      <layout>centered_list</layout>
+    </design>
+    <content>
+      <title size="36" weight="bold">Competitive Takeaways</title>
+      <takeaway_list style="numbered_highlights">
+        <takeaway number="1"><heading color="#E74C3C">De'Longhi Dominance</heading><text>Italian champion with coffee expertise; 62.3% revenue from coffee underscores structural advantage</text></takeaway>
+        <takeaway number="2"><heading color="#9B59B6">Dyson Premium Play</heading><text>Ultra-premium disruptor driving ASP increases; limited volume but significant value influence</text></takeaway>
+        <takeaway number="3"><heading color="#27AE60">Chinese Threat Rising</heading><text>Xiaomi, Dreame, Roborock gaining Home Care share via Amazon; 30-50% price advantage</text></takeaway>
+        <takeaway number="4"><heading color="#3498DB">Omnichannel Imperative</heading><text>E-commerce 13.2% → 18-20%; retailers and brands must excel in both digital and physical</text></takeaway>
+      </takeaway_list>
+    </content>
+  </slide>
+
+  <slide number="11" type="closing" template="closing_simple_v1">
+    <design>
+      <background_color>#2C3E50</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title size="64" weight="bold" color="#FFFFFF" align="center">Questions?</title>
+      <subtitle size="28" color="#E74C3C" align="center">Thank you</subtitle>
+    </content>
+  </slide>
+
+</presentation>

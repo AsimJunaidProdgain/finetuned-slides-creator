@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<presentation>
+  <metadata>
+    <title>India Road Marking Paint: Strategic Investment Briefing</title>
+    <report_type>market_analysis</report_type>
+    <total_slides>12</total_slides>
+    <color_scheme>executive_green</color_scheme>
+    <audience>executive</audience>
+  </metadata>
+
+  <slide number="1" type="title" template="title_gradient_background_v4">
+    <design>
+      <background_color>#1E8449</background_color>
+      <accent_color>#FFFFFF</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title size="48" weight="bold" color="#FFFFFF" align="center">
+        India Road Marking Paint Market
+      </title>
+      <subtitle size="24" color="#FFFFFF" align="center">
+        Strategic Investment Briefing 2020-2029
+      </subtitle>
+      <metadata_bar position="bottom">
+        <item>₹451 Cr (2024) → ₹699 Cr (2029)</item>
+        <item>December 2025</item>
+      </metadata_bar>
+    </content>
+  </slide>
+
+  <slide number="2" type="executive_summary" template="exec_summary_three_metrics_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E8449</accent_color>
+      <layout>split_horizontal</layout>
+    </design>
+    <content>
+      <title size="36" weight="bold" color="#1E8449">Investment Thesis Summary</title>
+      <metrics_row>
+        <metric><value size="56" color="#1E8449">₹451Cr</value><label>2024 Market</label></metric>
+        <metric><value size="56" color="#27AE60">₹699Cr</value><label>2029 Forecast</label></metric>
+        <metric><value size="56" color="#E74C3C">9.3%</value><label>Value CAGR</label></metric>
+      </metrics_row>
+      <callout_box style="info" border_color="#1E8449">
+        <icon>📈</icon>
+        <title>Growth Drivers</title>
+        <text>Bharatmala highway expansion, lane augmentation, 25% annual maintenance cycle on 146,000+ km NH network, and ASP inflation driving value growth.</text>
+      </callout_box>
+    </content>
+  </slide>
+
+  <slide number="3" type="key_metrics" template="key_metrics_four_kpi_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E8449</accent_color>
+      <layout>grid_4</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Key Market Metrics (2024)</title>
+      <metrics_grid columns="4">
+        <metric_card>
+          <value size="48" color="#1E8449">35,400</value>
+          <label>Volume (tonnes)</label>
+          <context>5.6% CAGR (2020-24)</context>
+        </metric_card>
+        <metric_card>
+          <value size="48" color="#27AE60">$53.9M</value>
+          <label>USD Value</label>
+          <context>6.3% USD CAGR</context>
+        </metric_card>
+        <metric_card>
+          <value size="48" color="#E74C3C">70%</value>
+          <label>Thermoplastic Share</label>
+          <context>MoRTH mandated</context>
+        </metric_card>
+        <metric_card>
+          <value size="48" color="#F39C12">55-75%</value>
+          <label>Top 3 Concentration</label>
+          <context>Oligopoly structure</context>
+        </metric_card>
+      </metrics_grid>
+    </content>
+  </slide>
+
+  <slide number="4" type="data_visualization" template="data_viz_chart_hero_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E8449</accent_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Historical Market Growth (2020-2024)</title>
+      <subtitle size="16" color="#666666">Market Value (₹ Crores)</subtitle>
+      <visualization type="bar_chart">
+        <data_series>
+          <series name="Value" color="#1E8449">
+            <point x="2020" y="312.1" label="COVID"/>
+            <point x="2021" y="370.9" label="+15.1%"/>
+            <point x="2022" y="370.3"/>
+            <point x="2023" y="388.8"/>
+            <point x="2024" y="451.4" label="+13.5%"/>
+          </series>
+        </data_series>
+      </visualization>
+      <key_insight position="bottom_right" style="callout">
+        <text>Value CAGR 9.6% (INR) | Volume CAGR 5.6%</text>
+      </key_insight>
+    </content>
+  </slide>
+
+  <slide number="5" type="comparison" template="comparison_three_column_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E8449</accent_color>
+      <layout>multi_column</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Product Segmentation (2024)</title>
+      <comparison_grid columns="3">
+        <item>
+          <header color="#1E8449">Thermoplastic (70%)</header>
+          <metric><value size="36" color="#1E8449">24,780</value><label>tonnes</label></metric>
+          <details>
+            <point>National Highway dominant</point>
+            <point>MoRTH Clause 803 mandated</point>
+            <point>3-5 year lifespan</point>
+            <point>ASP: ₹95-110/kg</point>
+          </details>
+        </item>
+        <item>
+          <header color="#3498DB">Water-based (20%)</header>
+          <metric><value size="36" color="#3498DB">7,080</value><label>tonnes</label></metric>
+          <details>
+            <point>Urban roads focus</point>
+            <point>Low VOC emissions</point>
+            <point>12-18 month lifespan</point>
+            <point>ASP: ₹140-165/kg</point>
+          </details>
+        </item>
+        <item>
+          <header color="#E74C3C">Solvent-based (10%)</header>
+          <metric><value size="36" color="#E74C3C">3,540</value><label>tonnes</label></metric>
+          <details>
+            <point>Declining segment</point>
+            <point>Cold region/rapid-dry niche</point>
+            <point>12-24 month lifespan</point>
+            <point>ASP: ₹150-175/kg</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+  </slide>
+
+  <slide number="6" type="table_data" template="table_clean_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E8449</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Competitive Landscape</title>
+      <data_table style="striped">
+        <columns>
+          <column>Company</column><column>Est. Share</column><column>FY24 Revenue</column><column>Strength</column>
+        </columns>
+        <rows>
+          <row highlight="true"><cell>Automark Industries</cell><cell>30-40%</cell><cell>₹253.5 Cr</cell><cell>Integrated supply-and-apply</cell></row>
+          <row><cell>STP Limited</cell><cell>15-25%</cell><cell>₹362.7 Cr*</cell><cell>Diversified coatings</cell></row>
+          <row><cell>Kataline Limited</cell><cell>10-20%</cell><cell>N/A</cell><cell>South India presence</cell></row>
+          <row><cell>Asian Paints PPG</cell><cell>10-15%</cell><cell>N/A</cell><cell>Brand credibility</cell></row>
+          <row><cell>Others</cell><cell>15-25%</cell><cell>—</cell><cell>Regional SMEs</cell></row>
+        </rows>
+      </data_table>
+    </content>
+    <footer><source>*Total revenue across segments | Source: CRISIL, ICRA Rating Reports</source></footer>
+  </slide>
+
+  <slide number="7" type="text_visual" template="text_visual_split_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#F39C12</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold" color="#F39C12">Infrastructure Demand Drivers</title>
+      <section position="left">
+        <subtitle size="20" weight="bold" color="#F39C12">New Construction</subtitle>
+        <bullet_points style="icon_bullets">
+          <point icon="target">NH Construction: 10,000-12,000 km/year</point>
+          <point icon="chart">Lane Augmentation: 8,000-10,000 lane-km/year</point>
+          <point icon="star">Material rate: 240 kg/lane-km new</point>
+        </bullet_points>
+        <subtitle size="20" weight="bold" color="#F39C12">Maintenance Cycle</subtitle>
+        <bullet_points style="icon_bullets">
+          <point icon="clock">25% annual repainting rate</point>
+          <point icon="target">Material rate: 144 kg/lane-km</point>
+          <point icon="globe">146,000+ km NH base</point>
+        </bullet_points>
+      </section>
+      <section position="right">
+        <callout_box style="warning" border_color="#F39C12">
+          <icon>📊</icon>
+          <title>Demand Formula</title>
+          <text>Total Demand = (New Construction × 240kg) + (NH Base × 25% × 144kg) + Non-NH (45% of NH). State Highways and urban roads add 40-45% incremental demand.</text>
+        </callout_box>
+      </section>
+    </content>
+  </slide>
+
+  <slide number="8" type="data_visualization" template="data_viz_chart_hero_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E8449</accent_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Market Forecast 2024-2029</title>
+      <subtitle size="16" color="#666666">Value (₹ Crores) | Volume CAGR 5.4% | Value CAGR 9.3%</subtitle>
+      <visualization type="line_chart">
+        <data_series>
+          <series name="Value (₹ Cr)" color="#1E8449">
+            <point x="2024" y="451.4"/>
+            <point x="2025" y="492.8"/>
+            <point x="2026" y="535.1"/>
+            <point x="2027" y="585.2"/>
+            <point x="2028" y="639.5"/>
+            <point x="2029" y="698.9"/>
+          </series>
+        </data_series>
+      </visualization>
+      <key_insight position="bottom_right" style="callout">
+        <text>2029: 46,200 tonnes | ₹699 Cr | $80.7M</text>
+      </key_insight>
+    </content>
+  </slide>
+
+  <slide number="9" type="comparison" template="comparison_three_column_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E8449</accent_color>
+      <layout>multi_column</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Scenario Analysis (2029)</title>
+      <comparison_grid columns="3">
+        <item>
+          <header color="#DC3545">Conservative</header>
+          <metric><value size="36" color="#DC3545">$67.2M</value><label>₹605 Cr</label></metric>
+          <details>
+            <point>Volume CAGR: 4.0%</point>
+            <point>Phase-II delays</point>
+            <point>Fiscal constraints</point>
+          </details>
+        </item>
+        <item>
+          <header color="#1E8449">Base Case</header>
+          <metric><value size="36" color="#1E8449">$80.7M</value><label>₹699 Cr</label></metric>
+          <details>
+            <point>Volume CAGR: 5.4%</point>
+            <point>Phase-I completes 2026-27</point>
+            <point>Phase-II starts 2027</point>
+          </details>
+        </item>
+        <item>
+          <header color="#27AE60">Optimistic</header>
+          <metric><value size="36" color="#27AE60">$93.0M</value><label>₹781 Cr</label></metric>
+          <details>
+            <point>Volume CAGR: 6.5%</point>
+            <point>Early Phase-II start</point>
+            <point>Infrastructure stimulus</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+  </slide>
+
+  <slide number="10" type="recommendations" template="recommendations_prioritized_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E8449</accent_color>
+      <layout>prioritized_list</layout>
+    </design>
+    <content>
+      <title size="36" weight="bold">Investment Recommendations</title>
+      <recommendation_list>
+        <recommendation priority="high" color="#E74C3C">
+          <title>Target Thermoplastic Leaders</title>
+          <description>Automark, STP, Kataline control 55-75% share; vertical integration into supply-and-apply creates moats</description>
+        </recommendation>
+        <recommendation priority="high" color="#E74C3C">
+          <title>Track Bharatmala Execution</title>
+          <description>Phase-I tail (2025-2027) and Phase-II (2027-2029) provide demand visibility; monitor NHAI annual reports</description>
+        </recommendation>
+        <recommendation priority="medium" color="#F39C12">
+          <title>Maintenance Cycle Opportunity</title>
+          <description>25% annual repainting on 146,000+ km base ensures recurring demand; 4-year thermoplastic lifecycle</description>
+        </recommendation>
+        <recommendation priority="medium" color="#F39C12">
+          <title>Monitor State Highway Expansion</title>
+          <description>Non-NH adds 40-45% demand; less transparent but significant growth opportunity</description>
+        </recommendation>
+      </recommendation_list>
+    </content>
+  </slide>
+
+  <slide number="11" type="takeaways" template="takeaways_numbered_list_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E8449</accent_color>
+      <layout>centered_list</layout>
+    </design>
+    <content>
+      <title size="36" weight="bold">Key Takeaways</title>
+      <takeaway_list style="numbered_highlights">
+        <takeaway number="1"><heading color="#1E8449">₹451Cr → ₹699Cr</heading><text>9.3% value CAGR driven by infrastructure expansion and ASP inflation (3.8% annually)</text></takeaway>
+        <takeaway number="2"><heading color="#27AE60">Oligopoly Structure</heading><text>Top 3 players control 55-75% share; MoRTH compliance creates entry barriers</text></takeaway>
+        <takeaway number="3"><heading color="#F39C12">Government Dependent</heading><text>60-70% volume through NHAI/State PWD tenders; Bharatmala provides pipeline visibility</text></takeaway>
+        <takeaway number="4"><heading color="#E74C3C">Thermoplastic Dominance</heading><text>70% share locked in by quality mandates; premium margins vs liquid paints</text></takeaway>
+      </takeaway_list>
+    </content>
+  </slide>
+
+  <slide number="12" type="closing" template="closing_simple_v1">
+    <design>
+      <background_color>#1E8449</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title size="64" weight="bold" color="#FFFFFF" align="center">Questions?</title>
+      <subtitle size="28" color="#FFFFFF" align="center">Thank you</subtitle>
+    </content>
+  </slide>
+
+</presentation>

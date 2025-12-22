@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<presentation>
+  <metadata>
+    <title>Global Bus Fleet Market: Deep Dive</title>
+    <report_type>market_analysis</report_type>
+    <total_slides>11</total_slides>
+    <color_scheme>professional_green</color_scheme>
+    <audience>executive</audience>
+  </metadata>
+
+  <slide number="1" type="title" template="title_corporate_centered_v1">
+    <design>
+      <background_color>#1E8449</background_color>
+      <accent_color>#FFFFFF</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title size="48" weight="bold" color="#FFFFFF" align="center">
+        Global Bus Fleet Market
+      </title>
+      <subtitle size="24" color="#FFFFFF" align="center">
+        Electrification, BRT Systems &amp; Fleet Transformation
+      </subtitle>
+      <metadata_bar position="bottom">
+        <item>Bus Segment Analysis 2020-2030</item>
+        <item>December 2025</item>
+      </metadata_bar>
+    </content>
+  </slide>
+
+  <slide number="2" type="executive_summary" template="exec_summary_metric_hero_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E8449</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title size="36" weight="bold" color="#1E8449">Bus Market Overview</title>
+      <section position="left">
+        <metric_highlight>
+          <value size="72" weight="bold" color="#1E8449">$58.7B</value>
+          <label size="20" color="#666666">Bus Segment 2024 (32.2% of total)</label>
+          <context size="14" color="#999999">Fleet: $26.1B | Infrastructure: $32.6B</context>
+        </metric_highlight>
+        <bullet_points style="key_facts">
+          <point icon="trend_up">Fastest growing segment: 6.2% CAGR forecast</point>
+          <point icon="target">BEV share: 26% of procurement (2024)</point>
+          <point icon="chart">Projected $84.2B by 2030</point>
+        </bullet_points>
+      </section>
+      <section position="right">
+        <callout_box style="success" border_color="#1E8449">
+          <icon>🚌</icon>
+          <title>Electrification Driver</title>
+          <text>Zero-emission mandates in US, EU, China, and India accelerating diesel-to-BEV transition. Total cost of ownership increasingly favorable.</text>
+        </callout_box>
+      </section>
+    </content>
+  </slide>
+
+  <slide number="3" type="data_visualization" template="data_viz_chart_hero_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E8449</accent_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Bus Propulsion Mix Evolution (2020-2024)</title>
+      <subtitle size="16" color="#666666">% of Global Bus Procurement by Type</subtitle>
+      <visualization type="stacked_bar">
+        <data_series>
+          <series name="Diesel" color="#7B7D7D"><point x="2020" y="54"/><point x="2024" y="38"/></series>
+          <series name="CNG" color="#F39C12"><point x="2020" y="23"/><point x="2024" y="22"/></series>
+          <series name="Hybrid" color="#3498DB"><point x="2020" y="15"/><point x="2024" y="12"/></series>
+          <series name="BEV" color="#27AE60"><point x="2020" y="8"/><point x="2024" y="26"/></series>
+          <series name="H2 Fuel Cell" color="#9B59B6"><point x="2020" y="0"/><point x="2024" y="2"/></series>
+        </data_series>
+      </visualization>
+      <key_insight position="bottom_right" style="callout">
+        <text>BEV grew 3.25× while diesel declined from 54% to 38%</text>
+      </key_insight>
+    </content>
+  </slide>
+
+  <slide number="4" type="table_data" template="table_clean_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E8449</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Bus Economics Comparison (2024)</title>
+      <data_table style="striped">
+        <columns>
+          <column>Propulsion</column><column>Vehicle ASP</column><column>Infrastructure</column><column>Total CAPEX</column><column>Premium</column>
+        </columns>
+        <rows>
+          <row><cell>Diesel</cell><cell>$560K</cell><cell>Minimal</cell><cell>~$560K</cell><cell>Baseline</cell></row>
+          <row><cell>CNG</cell><cell>$600K</cell><cell>$100K</cell><cell>~$700K</cell><cell>+25%</cell></row>
+          <row><cell>Diesel-Hybrid</cell><cell>$1,189K</cell><cell>Minimal</cell><cell>~$1,200K</cell><cell>+114%</cell></row>
+          <row highlight="true"><cell>Battery-Electric</cell><cell>$1,000K</cell><cell>~$350K</cell><cell>~$1,350K</cell><cell>+141%</cell></row>
+          <row><cell>Hydrogen FC</cell><cell>$1,300K</cell><cell>~$950K</cell><cell>~$2,250K</cell><cell>+302%</cell></row>
+        </rows>
+      </data_table>
+    </content>
+    <footer><source>Source: US GAO 2024, SFMTA Contract Data, Industry Analysis</source></footer>
+  </slide>
+
+  <slide number="5" type="key_insight" template="key_insight_centered_v1">
+    <design>
+      <background_color>#E8F6F3</background_color>
+      <accent_color>#1E8449</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <icon size="96">⚡</icon>
+      <title size="40" weight="bold" color="#1E8449" align="center">BEV Economics Inflection Point</title>
+      <main_text size="22" color="#333333" align="center">
+        Despite +141% CAPEX premium, BEV total cost of ownership becoming competitive. Lower fuel costs (~$0.12/mile vs $0.35/mile diesel), reduced maintenance, and declining battery costs (2-3% annually) driving TCO parity timeline to 2026-2028 on high-utilization routes.
+      </main_text>
+    </content>
+  </slide>
+
+  <slide number="6" type="comparison" template="comparison_three_column_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E8449</accent_color>
+      <layout>multi_column</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Global BEV Bus Policy Landscape</title>
+      <comparison_grid columns="3">
+        <item>
+          <header color="#3498DB">United States</header>
+          <icon size="48">🇺🇸</icon>
+          <details>
+            <point>California CARB ZEB mandate</point>
+            <point>EPA Clean Ports Program</point>
+            <point>FTA Low-No funding: $1.7B/yr</point>
+            <point>SFMTA: 185 BEBs ($241M)</point>
+          </details>
+        </item>
+        <item>
+          <header color="#E74C3C">European Union</header>
+          <icon size="48">🇪🇺</icon>
+          <details>
+            <point>Clean Vehicles Directive</point>
+            <point>UK ZEBRA: 1,396 ZEBs (£293M)</point>
+            <point>Germany BAFA subsidies</point>
+            <point>Daimler eCitaro leadership</point>
+          </details>
+        </item>
+        <item>
+          <header color="#F39C12">India</header>
+          <icon size="48">🇮🇳</icon>
+          <details>
+            <point>PM-eBus Sewa scheme</point>
+            <point>Rs 20,000 crore allocation</point>
+            <point>FAME-II: 5,135 delivered</point>
+            <point>Target: 10,000 e-buses</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+  </slide>
+
+  <slide number="7" type="text_visual" template="text_visual_split_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#F39C12</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold" color="#F39C12">BRT Systems: Global Expansion</title>
+      <section position="left">
+        <subtitle size="20" weight="bold" color="#F39C12">Major BRT Projects</subtitle>
+        <bullet_points style="icon_bullets">
+          <point icon="star">São Paulo BRT: $121M World Bank</point>
+          <point icon="star">Indonesia BBMA: $364M World Bank</point>
+          <point icon="star">Abidjan BRT: $300M IDA</point>
+          <point icon="star">Bogotá TransMilenio expansions</point>
+        </bullet_points>
+      </section>
+      <section position="right">
+        <callout_box style="info" border_color="#F39C12">
+          <icon>🛣️</icon>
+          <title>BRT Advantage</title>
+          <text>BRT delivers 70-90% of metro capacity at 10-20% of the cost. Ideal for emerging market cities with limited capital but high ridership needs.</text>
+        </callout_box>
+      </section>
+    </content>
+  </slide>
+
+  <slide number="8" type="table_data" template="table_clean_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E8449</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Leading Bus OEMs (2024)</title>
+      <data_table style="striped">
+        <columns>
+          <column>OEM</column><column>Region</column><column>Strength</column><column>Notable Contracts</column>
+        </columns>
+        <rows>
+          <row highlight="true"><cell>BYD</cell><cell>Global</cell><cell>BEV export champion</cell><cell>EU, LATAM, APAC orders</cell></row>
+          <row><cell>New Flyer (NFI)</cell><cell>North America</cell><cell>Buy America compliance</cell><cell>SFMTA $241M</cell></row>
+          <row><cell>Daimler Buses</cell><cell>Europe</cell><cell>Premium segment</cell><cell>eCitaro deployments</cell></row>
+          <row><cell>Tata Motors</cell><cell>India</cell><cell>Domestic scale</cell><cell>FAME-II deliveries</cell></row>
+          <row><cell>Yutong</cell><cell>China</cell><cell>Volume production</cell><cell>Domestic + export</cell></row>
+        </rows>
+      </data_table>
+    </content>
+  </slide>
+
+  <slide number="9" type="data_visualization" template="data_viz_chart_hero_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E8449</accent_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title size="32" weight="bold">Bus Segment Forecast 2024-2030</title>
+      <subtitle size="16" color="#666666">Market Size (USD Billion) - CAGR 6.2%</subtitle>
+      <visualization type="line_chart">
+        <data_series>
+          <series name="Bus Segment" color="#1E8449">
+            <point x="2024" y="58.7"/>
+            <point x="2025" y="62.8"/>
+            <point x="2026" y="67.3"/>
+            <point x="2027" y="71.9"/>
+            <point x="2028" y="76.7"/>
+            <point x="2029" y="80.5"/>
+            <point x="2030" y="84.2"/>
+          </series>
+        </data_series>
+      </visualization>
+      <key_insight position="bottom_right" style="callout">
+        <text>+43% growth | Fastest growing segment driven by BEV transition</text>
+      </key_insight>
+    </content>
+  </slide>
+
+  <slide number="10" type="takeaways" template="takeaways_numbered_list_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E8449</accent_color>
+      <layout>centered_list</layout>
+    </design>
+    <content>
+      <title size="36" weight="bold">Bus Market Takeaways</title>
+      <takeaway_list style="numbered_highlights">
+        <takeaway number="1"><heading color="#1E8449">Fastest Growth Segment</heading><text>6.2% CAGR vs 5.9% total market; $58.7B → $84.2B by 2030</text></takeaway>
+        <takeaway number="2"><heading color="#27AE60">BEV Transition Accelerating</heading><text>26% of procurement (2024); TCO parity expected 2026-2028 on high-utilization routes</text></takeaway>
+        <takeaway number="3"><heading color="#F39C12">BRT Expansion in Emerging Markets</heading><text>World Bank/MDB-funded projects in Brazil, Indonesia, Africa driving infrastructure investment</text></takeaway>
+        <takeaway number="4"><heading color="#E74C3C">Charging Infrastructure Critical</heading><text>$350K per bus depot charging; CaaS models emerging to address CAPEX barrier</text></takeaway>
+      </takeaway_list>
+    </content>
+  </slide>
+
+  <slide number="11" type="closing" template="closing_simple_v1">
+    <design>
+      <background_color>#1E8449</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title size="64" weight="bold" color="#FFFFFF" align="center">Questions?</title>
+      <subtitle size="28" color="#FFFFFF" align="center">Thank you</subtitle>
+    </content>
+  </slide>
+
+</presentation>
+

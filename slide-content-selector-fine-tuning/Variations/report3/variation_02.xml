@@ -1,0 +1,424 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<presentation>
+  <metadata>
+    <title>Global Base Oil Market Analysis</title>
+    <report_type>market_analysis</report_type>
+    <total_slides>10</total_slides>
+    <color_scheme>dark_industrial</color_scheme>
+    <audience>executive</audience>
+    <slide_dimensions>
+      <width>1920</width>
+      <height>1080</height>
+      <aspect_ratio>16:9</aspect_ratio>
+    </slide_dimensions>
+  </metadata>
+
+  <!-- Slide 1: Title - Dark Industrial -->
+  <slide number="1" type="title" template="title_dark_industrial_v2">
+    <design>
+      <background_color>#0A0A0A</background_color>
+      <accent_color>#FFB800</accent_color>
+      <layout>left_aligned</layout>
+    </design>
+    <content>
+      <accent_bar x="0" y="0" width="8" height="1080" color="#FFB800"/>
+      <title x="100" y="320" width="1200" height="180" size="58" weight="bold" color="#FFFFFF" align="left">
+        Global Base Oil Market
+      </title>
+      <subtitle x="100" y="520" width="1200" height="80" size="24" weight="light" color="#FFB800" align="left">
+        Trade Flows, Competition &amp; Industry Outlook
+      </subtitle>
+      <metadata_list x="100" y="700" width="800" height="200">
+        <item icon="📊" color="#888888">2020-2025 Analysis</item>
+        <item icon="📈" color="#888888">2025-2030 Forecast</item>
+        <item icon="🛢️" color="#888888">API Groups I-IV Coverage</item>
+      </metadata_list>
+    </content>
+  </slide>
+
+  <!-- Slide 2: Executive Summary - Dashboard -->
+  <slide number="2" type="executive_summary" template="exec_summary_dashboard_dark_v3">
+    <design>
+      <background_color>#0A0A0A</background_color>
+      <accent_color>#FFB800</accent_color>
+      <layout>grid</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="32" weight="bold" color="#FFFFFF">
+        Market Dashboard
+      </title>
+      <kpi_grid x="80" y="170" width="1760" height="380" columns="4">
+        <kpi x="80" y="170" width="400" height="350" background="#1A1A1A" border_radius="12">
+          <label size="12" color="#888888">GLOBAL DEMAND</label>
+          <value size="64" weight="bold" color="#FFB800">30</value>
+          <unit size="20" color="#FFB800">MMTPA</unit>
+          <trend color="#888888">Plateauing</trend>
+        </kpi>
+        <kpi x="520" y="170" width="400" height="350" background="#1A1A1A" border_radius="12">
+          <label size="12" color="#888888">NAMEPLATE CAPACITY</label>
+          <value size="64" weight="bold" color="#EF4444">60</value>
+          <unit size="20" color="#EF4444">MMTPA</unit>
+          <trend color="#EF4444">2× Oversupply</trend>
+        </kpi>
+        <kpi x="960" y="170" width="400" height="350" background="#1A1A1A" border_radius="12">
+          <label size="12" color="#888888">U.S. EXPORTS Q1 2024</label>
+          <value size="64" weight="bold" color="#22C55E">12.1M</value>
+          <unit size="20" color="#22C55E">bbl</unit>
+          <trend color="#22C55E">+32% YoY</trend>
+        </kpi>
+        <kpi x="1400" y="170" width="400" height="350" background="#1A1A1A" border_radius="12">
+          <label size="12" color="#888888">EV DISPLACEMENT 2030</label>
+          <value size="64" weight="bold" color="#F97316">5</value>
+          <unit size="20" color="#F97316">mb/d</unit>
+          <trend color="#F97316">Headwind</trend>
+        </kpi>
+      </kpi_grid>
+      <insights_box x="80" y="580" width="1760" height="320" background="#1A1A1A" border_radius="12">
+        <title size="16" weight="bold" color="#FFB800">Key Findings</title>
+        <bullet_points color="#CCCCCC">
+          <point icon="▸">Structural oversupply: +20 MMTPA Group II/III additions since 2011 vs -5 MMTPA Group I closures</point>
+          <point icon="▸">U.S.→Mexico corridor dominates: ~21M barrels annually, 40-50% of U.S. exports</point>
+          <point icon="▸">EV adoption eroding demand: 1.3 mb/d displaced in 2024, projected 5 mb/d by 2030</point>
+          <point icon="▸">Geopolitical disruptions: Red Sea routing adds 10-15 days freight time</point>
+        </bullet_points>
+      </insights_box>
+    </content>
+    <footer x="80" y="980" width="1760" height="60">
+      <source size="10" color="#666666">Sources: Lubes'n'Greases, IEA, ICIS</source>
+    </footer>
+  </slide>
+
+  <!-- Slide 3: Supply-Demand Gap -->
+  <slide number="3" type="data_visualization" template="chart_comparison_dark_v1">
+    <design>
+      <background_color>#1A1A1A</background_color>
+      <accent_color>#FFB800</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="32" weight="bold" color="#FFFFFF">
+        The Oversupply Challenge
+      </title>
+      <section x="80" y="170" width="900" height="750" position="left">
+        <visualization type="gauge_chart" x="100" y="100" width="700" height="500">
+          <gauge_config>
+            <min>0</min>
+            <max>100</max>
+            <value>50</value>
+            <label>Capacity Utilization</label>
+            <zones>
+              <zone start="0" end="60" color="#EF4444"/>
+              <zone start="60" end="80" color="#F97316"/>
+              <zone start="80" end="100" color="#22C55E"/>
+            </zones>
+          </gauge_config>
+        </visualization>
+        <callout_box x="100" y="620" width="700" height="100" background="#2A2A2A" border_radius="8">
+          <text size="18" weight="bold" color="#EF4444" align="center">~50% Utilization = Persistent Margin Pressure</text>
+        </callout_box>
+      </section>
+      <section x="1020" y="170" width="760" height="750" position="right">
+        <stat_card x="0" y="50" width="760" height="280" background="#22C55E20" border="1" border_color="#22C55E" border_radius="12">
+          <icon size="48" color="#22C55E">📈</icon>
+          <label size="14" color="#22C55E">CAPACITY ADDED (Since 2011)</label>
+          <value size="56" weight="bold" color="#22C55E">+20 MMTPA</value>
+          <detail size="14" color="#888888">Group II/III additions</detail>
+        </stat_card>
+        <stat_card x="0" y="360" width="760" height="280" background="#EF444420" border="1" border_color="#EF4444" border_radius="12">
+          <icon size="48" color="#EF4444">📉</icon>
+          <label size="14" color="#EF4444">CAPACITY CLOSED (Since 2011)</label>
+          <value size="56" weight="bold" color="#EF4444">-5 MMTPA</value>
+          <detail size="14" color="#888888">Group I retirements</detail>
+        </stat_card>
+      </section>
+    </content>
+  </slide>
+
+  <!-- Slide 4: Trade Corridors -->
+  <slide number="4" type="table_data" template="table_dark_ranked_v2">
+    <design>
+      <background_color>#0A0A0A</background_color>
+      <accent_color>#FFB800</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="32" weight="bold" color="#FFFFFF">
+        Top Trade Corridors (2024)
+      </title>
+      <data_table x="80" y="170" width="1760" height="700" style="dark_ranked">
+        <header background="#FFB800" color="#0A0A0A">
+          <column width="8%">#</column>
+          <column width="35%">Corridor</column>
+          <column width="22%">Volume</column>
+          <column width="20%">Value</column>
+          <column width="15%">Status</column>
+        </header>
+        <rows background="#1A1A1A" alternate="#2A2A2A">
+          <row highlight="true">
+            <cell weight="bold" color="#FFB800">1</cell>
+            <cell weight="bold" color="#FFFFFF">U.S. → Mexico</cell>
+            <cell color="#FFFFFF">20-23M bbl</cell>
+            <cell color="#FFB800">$2.6-3.0B</cell>
+            <cell badge_color="#22C55E">↑ Growing</cell>
+          </row>
+          <row>
+            <cell weight="bold" color="#CCCCCC">2</cell>
+            <cell color="#FFFFFF">Saudi/UAE → India</cell>
+            <cell color="#CCCCCC">8-12M bbl</cell>
+            <cell color="#CCCCCC">$1.1-1.4B</cell>
+            <cell badge_color="#22C55E">↑ Stable</cell>
+          </row>
+          <row>
+            <cell weight="bold" color="#CCCCCC">3</cell>
+            <cell color="#FFFFFF">U.S. → Brazil</cell>
+            <cell color="#CCCCCC">4-5M bbl</cell>
+            <cell color="#CCCCCC">$550-650M</cell>
+            <cell badge_color="#22C55E">↑ Growing</cell>
+          </row>
+          <row>
+            <cell weight="bold" color="#888888">4</cell>
+            <cell color="#CCCCCC">S. Korea → Asia-Pacific</cell>
+            <cell color="#888888">3-4M bbl</cell>
+            <cell color="#888888">$450-550M</cell>
+            <cell badge_color="#F97316">→ Stable</cell>
+          </row>
+          <row>
+            <cell weight="bold" color="#888888">5</cell>
+            <cell color="#CCCCCC">Singapore → Asia</cell>
+            <cell color="#888888">2-3M bbl</cell>
+            <cell color="#888888">$350-400M</cell>
+            <cell badge_color="#F97316">→ Stable</cell>
+          </row>
+        </rows>
+      </data_table>
+    </content>
+    <footer x="80" y="980" width="1760" height="60">
+      <source size="10" color="#666666">Source: U.S. EIA, Industry synthesis</source>
+    </footer>
+  </slide>
+
+  <!-- Slide 5: Competitive Landscape -->
+  <slide number="5" type="comparison" template="comparison_cards_dark_v1">
+    <design>
+      <background_color>#1A1A1A</background_color>
+      <accent_color>#FFB800</accent_color>
+      <layout>grid</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="32" weight="bold" color="#FFFFFF">
+        Top Producers
+      </title>
+      <producer_grid x="80" y="170" width="1760" height="780" columns="3">
+        <producer x="80" y="170" width="540" height="360" background="#2A2A2A" border="2" border_color="#FFB800" border_radius="12">
+          <badge background="#FFB800" color="#0A0A0A">#1</badge>
+          <name size="22" weight="bold" color="#FFFFFF">Saudi Aramco</name>
+          <capacity size="18" color="#FFB800">6+ MMTPA</capacity>
+          <assets size="13" color="#888888">Luberef, Motiva, S-OIL</assets>
+          <tag color="#22C55E">Global Leader</tag>
+        </producer>
+        <producer x="660" y="170" width="540" height="360" background="#2A2A2A" border_radius="12">
+          <badge background="#CCCCCC" color="#0A0A0A">#2</badge>
+          <name size="22" weight="bold" color="#FFFFFF">ExxonMobil</name>
+          <capacity size="18" color="#CCCCCC">~4-5 MMTPA</capacity>
+          <assets size="13" color="#888888">Singapore, Rotterdam, Baytown</assets>
+          <tag color="#3B82F6">Leader Claim</tag>
+        </producer>
+        <producer x="1240" y="170" width="540" height="360" background="#2A2A2A" border_radius="12">
+          <badge background="#CCCCCC" color="#0A0A0A">#3</badge>
+          <name size="22" weight="bold" color="#FFFFFF">SK Enmove</name>
+          <capacity size="18" color="#CCCCCC">~3 MMTPA</capacity>
+          <assets size="13" color="#888888">South Korea facilities</assets>
+          <tag color="#8B5CF6">Premium Leader</tag>
+        </producer>
+        <producer x="80" y="550" width="540" height="360" background="#2A2A2A" border_radius="12">
+          <badge background="#888888" color="#0A0A0A">#4</badge>
+          <name size="22" weight="bold" color="#CCCCCC">S-OIL</name>
+          <capacity size="18" color="#888888">2.6 MMTPA</capacity>
+          <assets size="13" color="#666666">Full Group I/II/III</assets>
+        </producer>
+        <producer x="660" y="550" width="540" height="360" background="#2A2A2A" border_radius="12">
+          <badge background="#888888" color="#0A0A0A">#5</badge>
+          <name size="22" weight="bold" color="#CCCCCC">ADNOC</name>
+          <capacity size="18" color="#888888">0.6 MMTPA</capacity>
+          <assets size="13" color="#666666">Ruwais Group II/III</assets>
+        </producer>
+        <producer x="1240" y="550" width="540" height="360" background="#2A2A2A" border_radius="12">
+          <badge background="#888888" color="#0A0A0A">#6</badge>
+          <name size="22" weight="bold" color="#CCCCCC">Chevron</name>
+          <capacity size="18" color="#888888">~2 MMTPA</capacity>
+          <assets size="13" color="#666666">Pascagoula, Porvoo</assets>
+        </producer>
+      </producer_grid>
+    </content>
+  </slide>
+
+  <!-- Slide 6: Industry Threats -->
+  <slide number="6" type="text_visual" template="text_visual_threats_dark_v1">
+    <design>
+      <background_color>#0A0A0A</background_color>
+      <accent_color>#EF4444</accent_color>
+      <layout>grid</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="32" weight="bold" color="#FFFFFF">
+        Critical Threats
+      </title>
+      <threat_grid x="80" y="170" width="1760" height="780" columns="2">
+        <threat x="80" y="170" width="840" height="370" background="#EF444420" border="1" border_color="#EF4444" border_radius="12">
+          <icon size="48" color="#EF4444">⚡</icon>
+          <title size="20" weight="bold" color="#EF4444">EV Demand Erosion</title>
+          <text size="15" color="#CCCCCC">EVs displacing 1.3 mb/d in 2024, projected 5 mb/d by 2030. Direct erosion of lubricant requirements.</text>
+          <severity>HIGH</severity>
+        </threat>
+        <threat x="960" y="170" width="840" height="370" background="#EF444420" border="1" border_color="#EF4444" border_radius="12">
+          <icon size="48" color="#EF4444">📦</icon>
+          <title size="20" weight="bold" color="#EF4444">Structural Oversupply</title>
+          <text size="15" color="#CCCCCC">60 MMTPA capacity vs 30 MMTPA demand. ~50% utilization creates persistent margin pressure.</text>
+          <severity>HIGH</severity>
+        </threat>
+        <threat x="80" y="560" width="840" height="370" background="#F9731620" border="1" border_color="#F97316" border_radius="12">
+          <icon size="48" color="#F97316">🌍</icon>
+          <title size="20" weight="bold" color="#F97316">Geopolitical Disruption</title>
+          <text size="15" color="#CCCCCC">Red Sea Houthi attacks forcing Cape routing. Adds 10-15 days and inflates freight costs.</text>
+          <severity>MEDIUM</severity>
+        </threat>
+        <threat x="960" y="560" width="840" height="370" background="#F9731620" border="1" border_color="#F97316" border_radius="12">
+          <icon size="48" color="#F97316">🏛️</icon>
+          <title size="20" weight="bold" color="#F97316">Regulatory Pressure</title>
+          <text size="15" color="#CCCCCC">EU circular economy mandates prioritizing re-refined base oils. Russian sanctions constraining supply.</text>
+          <severity>MEDIUM</severity>
+        </threat>
+      </threat_grid>
+    </content>
+  </slide>
+
+  <!-- Slide 7: Regional Positions -->
+  <slide number="7" type="comparison" template="comparison_exporters_importers_v1">
+    <design>
+      <background_color>#1A1A1A</background_color>
+      <accent_color>#FFB800</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="32" weight="bold" color="#FFFFFF">
+        Net Trade Positions (2024)
+      </title>
+      <section x="80" y="170" width="840" height="750" position="left">
+        <header size="20" weight="bold" color="#22C55E" background="#22C55E20" padding="16" border_radius="8">NET EXPORTERS</header>
+        <position_list>
+          <position name="United States" value="+40-50M bbl" color="#22C55E" bar_width="100%"/>
+          <position name="Middle East" value="+20-30M bbl" color="#22C55E" bar_width="60%"/>
+          <position name="South Korea" value="+8-12M bbl" color="#4ADE80" bar_width="25%"/>
+        </position_list>
+      </section>
+      <section x="1000" y="170" width="840" height="750" position="right">
+        <header size="20" weight="bold" color="#EF4444" background="#EF444420" padding="16" border_radius="8">NET IMPORTERS</header>
+        <position_list>
+          <position name="Mexico" value="-20-25M bbl" color="#EF4444" bar_width="100%"/>
+          <position name="India" value="-15-20M bbl" color="#EF4444" bar_width="80%"/>
+          <position name="Europe (EU-27)" value="-10-15M bbl" color="#F87171" bar_width="60%"/>
+          <position name="Brazil" value="-5-7M bbl" color="#FCA5A5" bar_width="30%"/>
+        </position_list>
+      </section>
+    </content>
+  </slide>
+
+  <!-- Slide 8: 2025-2030 Outlook -->
+  <slide number="8" type="text_visual" template="text_visual_outlook_dark_v1">
+    <design>
+      <background_color>#0A0A0A</background_color>
+      <accent_color>#FFB800</accent_color>
+      <layout>horizontal</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="32" weight="bold" color="#FFFFFF">
+        2025-2030 Outlook
+      </title>
+      <outlook_cards x="80" y="170" width="1760" height="780" columns="3">
+        <card x="80" y="170" width="540" height="700" background="#1A1A1A" border_top="4" border_color="#FFB800" border_radius="12">
+          <icon size="48" color="#FFB800">🏭</icon>
+          <title size="20" weight="bold" color="#FFB800">Capacity Realignment</title>
+          <bullet_points size="14" color="#CCCCCC">
+            <point>ExxonMobil Singapore expansion (Aug 2025)</point>
+            <point>Luberef Yanbu Group III upgrade (2028)</point>
+            <point>Continued Group I closures globally</point>
+          </bullet_points>
+        </card>
+        <card x="660" y="170" width="540" height="700" background="#1A1A1A" border_top="4" border_color="#3B82F6" border_radius="12">
+          <icon size="48" color="#3B82F6">📊</icon>
+          <title size="20" weight="bold" color="#3B82F6">Demand Plateau</title>
+          <bullet_points size="14" color="#CCCCCC">
+            <point>Light-duty EV adoption accelerating</point>
+            <point>Industrial/heavy-duty partially offsetting</point>
+            <point>~30 MMTPA ceiling through 2030</point>
+          </bullet_points>
+        </card>
+        <card x="1240" y="170" width="540" height="700" background="#1A1A1A" border_top="4" border_color="#22C55E" border_radius="12">
+          <icon size="48" color="#22C55E">🌐</icon>
+          <title size="20" weight="bold" color="#22C55E">Route Diversification</title>
+          <bullet_points size="14" color="#CCCCCC">
+            <point>Geopolitical risks persist</point>
+            <point>U.S. diversifying to LatAm, India</point>
+            <point>Middle East upgrading to Group III</point>
+          </bullet_points>
+        </card>
+      </outlook_cards>
+    </content>
+  </slide>
+
+  <!-- Slide 9: Key Takeaways -->
+  <slide number="9" type="takeaways" template="takeaways_dark_v1">
+    <design>
+      <background_color>#1A1A1A</background_color>
+      <accent_color>#FFB800</accent_color>
+      <layout>centered_list</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="32" weight="bold" color="#FFFFFF">
+        Key Takeaways
+      </title>
+      <takeaway_list x="150" y="170" width="1620" height="750">
+        <takeaway x="150" y="170" width="1620" height="160" background="#2A2A2A" border_left="4" border_color="#FFB800" border_radius="8">
+          <number size="32" weight="bold" color="#FFB800">01</number>
+          <heading size="18" weight="bold" color="#FFFFFF">Structural Oversupply Persists</heading>
+          <text size="14" color="#CCCCCC">2× overcapacity is structural, not cyclical. Margin pressure favors lowest-cost producers.</text>
+        </takeaway>
+        <takeaway x="150" y="350" width="1620" height="160" background="#2A2A2A" border_left="4" border_color="#22C55E" border_radius="8">
+          <number size="32" weight="bold" color="#22C55E">02</number>
+          <heading size="18" weight="bold" color="#FFFFFF">U.S. Export Leadership</heading>
+          <text size="14" color="#CCCCCC">Record exports, diversifying to Latin America and India. Mexico remains anchor market.</text>
+        </takeaway>
+        <takeaway x="150" y="530" width="1620" height="160" background="#2A2A2A" border_left="4" border_color="#EF4444" border_radius="8">
+          <number size="32" weight="bold" color="#EF4444">03</number>
+          <heading size="18" weight="bold" color="#FFFFFF">EV Transition is Irreversible</heading>
+          <text size="14" color="#CCCCCC">1.3 mb/d displaced today growing to 5 mb/d by 2030. Light-duty demand decline permanent.</text>
+        </takeaway>
+        <takeaway x="150" y="710" width="1620" height="160" background="#2A2A2A" border_left="4" border_color="#3B82F6" border_radius="8">
+          <number size="32" weight="bold" color="#3B82F6">04</number>
+          <heading size="18" weight="bold" color="#FFFFFF">Group III is Defensive Strategy</heading>
+          <text size="14" color="#CCCCCC">Middle East investing in Group III upgrades to defend market share as Group I declines.</text>
+        </takeaway>
+      </takeaway_list>
+    </content>
+  </slide>
+
+  <!-- Slide 10: Closing -->
+  <slide number="10" type="closing" template="closing_dark_v1">
+    <design>
+      <background_color>#0A0A0A</background_color>
+      <accent_color>#FFB800</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <accent_bar x="0" y="0" width="1920" height="4" color="#FFB800"/>
+      <title x="80" y="420" width="1760" height="120" size="56" weight="bold" color="#FFFFFF" align="center">
+        Questions?
+      </title>
+      <subtitle x="80" y="580" width="1760" height="60" size="18" color="#888888" align="center">
+        Global Base Oil Market Analysis | 2025-2030 Outlook
+      </subtitle>
+    </content>
+  </slide>
+
+</presentation>
+

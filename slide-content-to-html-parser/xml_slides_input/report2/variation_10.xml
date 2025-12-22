@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<presentation>
+  <metadata>
+    <title>Privacy, Compliance & Risk Management for Hyperpersonalization</title>
+    <total_slides>13</total_slides>
+  </metadata>
+
+  <slide number="1" type="title">
+# Privacy & Compliance
+
+**Risk Management for Enterprise Personalization**
+
+- GDPR, CCPA, Energy Sector Regulations
+- First-Party Data Strategies
+- Risk Mitigation Framework
+  </slide>
+
+  <slide number="2" type="executive_summary">
+## Compliance Overview
+
+**Multi-Layered Regulatory Landscape**
+
+### Key Regulations
+
+- 🇪🇺 **GDPR** — EU data protection, explicit consent required
+- 🇺🇸 **CCPA** — California privacy rights, opt-out required
+- ⚡ **Energy-Specific** — Sector regulations in UK, Australia, US states
+
+### The Challenge
+
+> Personalization requires data activation while respecting privacy
+
+*Source: GDPR, CCPA, Ofgem, Australia CDR, State PUC regulations*
+  </slide>
+
+  <slide number="3" type="key_insight">
+## GDPR Requirements
+
+> EU visitors require **explicit consent** for behavioral tracking
+
+### Key Principles
+
+| Principle | Personalization Impact |
+|-----------|------------------------|
+| **Consent** | Cookie banner required |
+| **Purpose Limitation** | Disclose personalization use |
+| **Data Minimization** | Only collect what's needed |
+| **Right to Erasure** | Enable profile deletion |
+| **Data Portability** | Export user data on request |
+
+> Implement consent management (OneTrust, Cookiebot) before launch
+  </slide>
+
+  <slide number="4" type="key_insight">
+## CCPA Requirements
+
+> California residents can **opt out** of data sale and request deletion
+
+### Key Rights
+
+| Right | Implementation |
+|-------|----------------|
+| 📋 **Know** | Disclose data collected |
+| ❌ **Delete** | Process deletion requests |
+| 🚫 **Opt-Out** | "Do Not Sell" link required |
+| ⚖️ **Non-Discrimination** | Same service for opt-outs |
+
+> Personalization must work even when users opt out of tracking
+  </slide>
+
+  <slide number="5" type="table_data">
+## Energy Sector Regulations
+
+| Region | Regulation | Requirement |
+|--------|------------|-------------|
+| 🇬🇧 **UK** | Ofgem ECO | Explicit opt-in for marketing |
+| 🇦🇺 **Australia** | CDR | Data portability; consent framework |
+| 🇺🇸 **California** | CPUC | Restrictions on utility data use |
+| 🇺🇸 **New York** | PSC | Customer data protection rules |
+
+> ⚠️ Promotional personalization may require additional consent in energy sector
+  </slide>
+
+  <slide number="6" type="comparison">
+## Consent Tiers for Personalization
+
+| Use Case | Consent Level | Risk |
+|----------|---------------|------|
+| **Service Personalization** | Implied/Legitimate Interest | Low |
+| **Bill Explainer** | Implied | Low |
+| **Outage Communication** | Implied | Low |
+| **Content Recommendations** | Explicit | Medium |
+| **Cross-Sell Marketing** | Explicit | High |
+| **Third-Party Data Enrichment** | Explicit + Disclosure | High |
+
+> Start with service use cases; add marketing with explicit consent
+  </slide>
+
+  <slide number="7" type="process_flow">
+## Consent Management Implementation
+
+**4-Step Framework**
+
+1. 🍪 **Cookie Banner** — Collect consent before tracking (OneTrust, Cookiebot)
+
+2. 📋 **Preference Center** — Let users manage data preferences
+
+3. 🔄 **Consent Propagation** — Sync consent to CDP and personalization engine
+
+4. ✅ **Respect Choices** — Disable tracking/personalization for opt-outs
+
+> Consent state must flow through entire data pipeline
+  </slide>
+
+  <slide number="8" type="key_insight">
+## First-Party Data Strategy
+
+> Third-party cookie deprecation (Chrome 2024-2025) forces shift to **first-party data**
+
+### First-Party Data Sources
+
+| Source | Data Type | Collection |
+|--------|-----------|------------|
+| 🏢 **CRM** | Account, purchase, service | System of record |
+| 📧 **Email** | Engagement, preferences | Consented |
+| 🖥️ **Website** | Behavioral, authenticated | Server-side tracking |
+| 📱 **Mobile App** | Usage, device ID | SDK |
+
+> Energy companies advantage: High % authenticated customers
+  </slide>
+
+  <slide number="9" type="comparison">
+## Risk Mitigation Framework
+
+| Risk | Likelihood | Mitigation |
+|------|------------|------------|
+| 🔒 **Privacy Violation** | Medium | Consent management, legal review |
+| 📊 **Data Breach** | Low | Encryption, access controls |
+| 🚫 **Regulatory Fine** | Medium | Compliance audit, documentation |
+| 😬 **Reputational Damage** | Medium | Transparency, user control |
+| ⚠️ **Algorithm Bias** | Low | Fairness audits, diverse data |
+
+> Conduct Privacy Impact Assessment (PIA) before launch
+  </slide>
+
+  <slide number="10" type="key_insight">
+## Algorithmic Fairness for Utilities
+
+> AI personalization must not **discriminate** against vulnerable customers
+
+### Audit Checklist
+
+| Check | Description |
+|-------|-------------|
+| 📊 **Demographic Parity** | Equal treatment across groups |
+| 💰 **Income Fairness** | Don't disadvantage low-income |
+| 🌐 **Language Access** | Support non-English speakers |
+| 👴 **Age Fairness** | Accessible for elderly customers |
+
+> ⚠️ Utilities are regulated—algorithmic bias has legal implications
+  </slide>
+
+  <slide number="11" type="table_data">
+## Compliance Checklist
+
+| Item | Status | Owner |
+|------|--------|-------|
+| Privacy Impact Assessment | ⬜ | Legal |
+| Cookie Consent Banner | ⬜ | MarTech |
+| Preference Center | ⬜ | Engineering |
+| Data Retention Policy | ⬜ | Legal |
+| Opt-Out Mechanism | ⬜ | Engineering |
+| Fairness Audit | ⬜ | Data Science |
+| Documentation | ⬜ | Compliance |
+
+> Complete before pilot launch
+  </slide>
+
+  <slide number="12" type="recommendations">
+## Compliance Recommendations
+
+### Immediate Actions
+
+1. 📋 **Legal Review** — Engage privacy counsel for energy sector specifics
+
+2. 🍪 **Consent Management** — Deploy OneTrust or Cookiebot
+
+3. 🔒 **First-Party Focus** — Prioritize authenticated personalization
+
+### Ongoing Governance
+
+- 📊 Quarterly compliance audits
+- 📝 Document all data processing
+- 🔄 Update consent as regulations evolve
+  </slide>
+
+  <slide number="13" type="closing">
+# Questions?
+
+**Thank You**
+
+Privacy-first personalization builds trust and reduces risk
+  </slide>
+
+</presentation>
+

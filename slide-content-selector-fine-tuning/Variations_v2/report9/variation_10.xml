@@ -1,0 +1,158 @@
+<presentation>
+  <metadata>
+    <title>ChatGPT Competitive Strategy & Market Retention: Strategic Imperatives for 2026-2027</title>
+    <total_slides>10</total_slides>
+  </metadata>
+
+  <slide number="1" type="title">
+# ChatGPT Competitive Strategy
+
+**Executive Briefing: 2026-2027**
+
+- Focus: Market Retention
+- Window: 12-18 Months
+- December 2025
+  </slide>
+
+  <slide number="2" type="executive_summary">
+## Executive Summary
+
+**One Sentence:** ChatGPT has 12-18 months to convert 800M users into defensible moats before distribution advantages make market position irreversible.
+
+### Key Numbers
+
+| Metric | Value | Assessment |
+|--------|-------|------------|
+| **Users** | 800M WAU | Strong but no lock-in |
+| **Revenue** | $10B ARR | Consumer-heavy (75%) |
+| **Moat** | None | Must build now |
+| **Window** | 12-18 months | Closing fast |
+
+*Source: OpenAI, Anthropic, Google, Microsoft, Meta*
+  </slide>
+
+  <slide number="3" type="key_insight">
+## The Strategic Imperative
+
+> **Model company → Platform company**
+
+| Old Paradigm | New Paradigm |
+|--------------|--------------|
+| Best model wins | Best ecosystem wins |
+| Quality = moat | Distribution = moat |
+| Word-of-mouth | OS defaults |
+| Access fee | Freemium + marketplace |
+
+ChatGPT was built for the old paradigm.
+Competitors are built for the new one.
+  </slide>
+
+  <slide number="4" type="comparison">
+## Competitive Landscape
+
+| Player | Moat | ChatGPT Vulnerability |
+|--------|------|----------------------|
+| **Claude** | Enterprise compliance | Fortune 500 losses |
+| **Gemini** | Android/Chrome/Search defaults | Consumer erosion |
+| **Meta AI** | WhatsApp/IG/FB integration | Casual user capture |
+| **Copilot** | Windows/Office bundles | Productivity capture |
+
+> ChatGPT is the **only major player without a structural moat**
+  </slide>
+
+  <slide number="5" type="data_visualization">
+## Revenue Risk Analysis
+
+| Segment | Revenue | At Risk | Threat |
+|---------|---------|---------|--------|
+| **Consumer** | $7.5B | 40-50% | Free alternatives |
+| **Enterprise** | $1.5B | 30-40% | Claude compliance |
+| **API** | $1.0B | 20-30% | Multi-homing |
+
+### Pessimistic Scenario (2027)
+
+- Revenue: $10B → **$6.5B** (-35%)
+- Trigger: Free alternatives capture casual users
+
+*Source: Bloomberg, scenario analysis*
+  </slide>
+
+  <slide number="6" type="recommendations">
+## Three Strategic Priorities
+
+### 1. Network Effects (Critical)
+
+- GPT Store 2.0: 70/30 creator rev-share
+- Paid GPTs: $0.99-$9.99/month
+- Social features: Sharing, profiles, followers
+- **Target:** 10K creators >$1K/mo by end 2026
+
+### 2. Vertical Dominance (High)
+
+- Education: $1.2B (Khan Academy)
+- Creative: $600M (DALL-E + writing)
+- Developer: $900M (IDE plugins)
+
+### 3. Freemium Ladder (Medium)
+
+- $8 Lite tier: 2x messages, faster responses
+- **Target:** 20M subscribers by 2027
+  </slide>
+
+  <slide number="7" type="comparison">
+## What to Build vs Concede
+
+| Build ✅ | Concede ❌ |
+|----------|-----------|
+| Creator marketplace | Enterprise compliance |
+| Education vertical | OS/browser defaults |
+| Creative tools | Multimodal breadth |
+| $8 Lite tier | Fortune 500 RFPs |
+| Developer IDE plugins | "Best at everything" |
+
+> Focus resources where you can win
+  </slide>
+
+  <slide number="8" type="key_insight">
+## The Red Line
+
+> ⚠️ **Ads in core chat = strategic suicide**
+
+| Outcome | Impact |
+|---------|--------|
+| Ad revenue | +$960M |
+| Brand damage | Severe |
+| Subscription loss | -$2-3B |
+| **Net** | **-$1-2B** |
+
+**Alternative:** GPT Store sponsored placements only
+
+*Never compromise the core product*
+  </slide>
+
+  <slide number="9" type="takeaways">
+## Five Things to Remember
+
+1. ⏰ **12-18 months** to build moats before distribution wins
+
+2. 🔗 **800M users = unrealized potential** — must activate network effects
+
+3. 🏢 **Claude owns enterprise** — focus on SMB and verticals instead
+
+4. 💰 **$8 Lite tier** captures untapped middle market
+
+5. 🚫 **Never ads in core** — single most destructive option
+  </slide>
+
+  <slide number="10" type="closing">
+# Questions?
+
+**Thank You**
+
+*Platform company > Model company*
+*Window: 12-18 months*
+*Confidence: 75/100*
+  </slide>
+
+</presentation>
+

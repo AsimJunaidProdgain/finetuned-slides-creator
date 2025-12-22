@@ -1,0 +1,374 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<presentation>
+  <metadata>
+    <title>myRA AI Market Size Analysis: TAM, SAM, SOM</title>
+    <source_document>report10.md</source_document>
+    <variation_id>10</variation_id>
+    <template_style>strategic-blueprint</template_style>
+    <color_scheme>
+      <primary>#0F766E</primary>
+      <secondary>#14B8A6</secondary>
+      <accent>#F43F5E</accent>
+      <background>#F0FDFA</background>
+      <text_primary>#134E4A</text_primary>
+      <text_secondary>#5EEAD4</text_secondary>
+    </color_scheme>
+    <total_slides>13</total_slides>
+  </metadata>
+
+  <slide number="1" type="title">
+    <design>
+      <layout>blueprint-cover</layout>
+      <background_style>gradient-teal</background_style>
+      <gradient_colors>#0F766E,#14B8A6</gradient_colors>
+      <visual_element>market-grid</visual_element>
+    </design>
+    <content>
+      <title>myRA AI Market Blueprint</title>
+      <subtitle>TAM, SAM, SOM for AI-Powered Enterprise Research</subtitle>
+      <metadata_display>
+        <item>2025-2030 Strategic Analysis</item>
+        <item>December 2025</item>
+      </metadata_display>
+    </content>
+  </slide>
+
+  <slide number="2" type="executive-summary">
+    <design>
+      <layout>strategic-overview</layout>
+      <background_style>solid-light</background_style>
+      <section_style>blueprint-cards</section_style>
+    </design>
+    <content>
+      <title>Market Opportunity Blueprint</title>
+      <blueprint_sections>
+        <section label="TAM">
+          <value>$6.22B (2025)</value>
+          <growth>→ $10.44B (2030)</growth>
+          <detail>113,750 organizations | 10.9% CAGR</detail>
+        </section>
+        <section label="SAM">
+          <value>$2.57B (2025)</value>
+          <growth>→ $7.56B (2030)</growth>
+          <detail>47,685 addressable | 24.1% CAGR</detail>
+        </section>
+        <section label="SOM">
+          <value>$85.7M (Year 3)</value>
+          <growth>→ $255M (2030)</growth>
+          <detail>1,590 customers | 3.3% share</detail>
+        </section>
+      </blueprint_sections>
+      <strategic_insight>SAM expanding faster than any single player can capture—white space exists for growth</strategic_insight>
+    </content>
+  </slide>
+
+  <slide number="3" type="market-scope">
+    <design>
+      <layout>scope-definition</layout>
+      <background_style>solid</background_style>
+      <scope_style>layered-boxes</scope_style>
+    </design>
+    <content>
+      <title>Market Scope Definition</title>
+      <scope_layers>
+        <layer name="Products">
+          <content>AI-powered research platforms, traditional MR subscriptions, decision intelligence</content>
+        </layer>
+        <layer name="Customers">
+          <content>Consulting, PE/VC, Corporates, Banks, Government Contractors</content>
+        </layer>
+        <layer name="Geography">
+          <content>North America, Europe, Middle East</content>
+        </layer>
+        <layer name="Size">
+          <content>500+ employees (Mid-market + Enterprise)</content>
+        </layer>
+      </scope_layers>
+    </content>
+  </slide>
+
+  <slide number="4" type="tam-geographic">
+    <design>
+      <layout>geographic-blueprint</layout>
+      <background_style>solid-light</background_style>
+      <region_style>teal-cards</region_style>
+    </design>
+    <content>
+      <title>TAM by Geography: $6.22B</title>
+      <regions>
+        <region highlight="primary">
+          <name>North America</name>
+          <tam>$3.50B (56%)</tam>
+          <orgs>64,700</orgs>
+          <key_driver>Fortune 500 HQs, consulting concentration, 75% AI readiness</key_driver>
+        </region>
+        <region>
+          <name>Europe</name>
+          <tam>$2.52B (41%)</tam>
+          <orgs>45,800</orgs>
+          <key_driver>FEACO consulting market, financial centers, 70% AI readiness</key_driver>
+        </region>
+        <region>
+          <name>Middle East</name>
+          <tam>$203M (3%)</tam>
+          <orgs>3,250</orgs>
+          <key_driver>Banking/energy, Vision 2030, 60% AI readiness</key_driver>
+        </region>
+      </regions>
+    </content>
+  </slide>
+
+  <slide number="5" type="tam-segment">
+    <design>
+      <layout>segment-matrix</layout>
+      <background_style>solid</background_style>
+      <matrix_style>volume-value-quadrant</matrix_style>
+    </design>
+    <content>
+      <title>TAM Segment Analysis</title>
+      <segments>
+        <segment type="volume">
+          <name>Corporates</name>
+          <orgs>98,025 (86%)</orgs>
+          <tam>$4.94B (79%)</tam>
+          <acv>$50,400</acv>
+          <strategy>PLG + inside sales</strategy>
+        </segment>
+        <segment type="moderate">
+          <name>Banks/FI</name>
+          <orgs>9,700 (9%)</orgs>
+          <tam>$802M (13%)</tam>
+          <acv>$82,700</acv>
+          <strategy>M&amp;A, sector research</strategy>
+        </segment>
+        <segment type="premium">
+          <name>Consulting</name>
+          <orgs>1,000 (1%)</orgs>
+          <tam>$243M (4%)</tam>
+          <acv>$242,500</acv>
+          <strategy>Premium field sales</strategy>
+        </segment>
+        <segment type="premium">
+          <name>PE/VC</name>
+          <orgs>225 (0.2%)</orgs>
+          <tam>$49M (1%)</tam>
+          <acv>$219,000</acv>
+          <strategy>Deal-driven value</strategy>
+        </segment>
+      </segments>
+    </content>
+  </slide>
+
+  <slide number="6" type="sam-methodology">
+    <design>
+      <layout>filter-blueprint</layout>
+      <background_style>solid-light</background_style>
+      <filter_style>funnel-cascade</filter_style>
+    </design>
+    <content>
+      <title>SAM Filtering Methodology</title>
+      <headline>$2.57B (41.3% of TAM)</headline>
+      <filters>
+        <filter step="1">
+          <name>Research Function Prevalence</name>
+          <rates>Mid-market 45% | Enterprise 85%</rates>
+          <result>55,365 organizations</result>
+        </filter>
+        <filter step="2">
+          <name>AI Adoption Readiness</name>
+          <rates>NA 75% | EU 70% | ME 60%</rates>
+          <result>47,685 organizations</result>
+        </filter>
+        <filter step="3">
+          <name>Budget Threshold</name>
+          <rates>$40K+ research budget (99% pass)</rates>
+          <result>47,685 final SAM</result>
+        </filter>
+      </filters>
+    </content>
+  </slide>
+
+  <slide number="7" type="som-validation">
+    <design>
+      <layout>triple-validation-blueprint</layout>
+      <background_style>solid</background_style>
+      <validation_style>convergence-visual</validation_style>
+    </design>
+    <content>
+      <title>SOM: Triple Validation Convergence</title>
+      <target>
+        <arr>$85.7M</arr>
+        <customers>1,590</customers>
+        <share>3.3%</share>
+      </target>
+      <validations>
+        <method name="Market Share">
+          <calculation>3.3% × $2.6B SAM</calculation>
+          <result>$85.7M</result>
+        </method>
+        <method name="GTM Capacity">
+          <calculation>20 AEs × $750K × 75%</calculation>
+          <result>$75-95M</result>
+        </method>
+        <method name="Customer Model">
+          <calculation>1,590 × $54K ACV</calculation>
+          <result>$86.3M</result>
+        </method>
+      </validations>
+      <conclusion>High confidence—three independent methods converge</conclusion>
+    </content>
+  </slide>
+
+  <slide number="8" type="competitive-positioning">
+    <design>
+      <layout>competitive-blueprint</layout>
+      <background_style>solid-light</background_style>
+      <positioning_style>comparison-table</positioning_style>
+    </design>
+    <content>
+      <title>Competitive Positioning</title>
+      <comparison>
+        <competitor name="AlphaSense" type="leader">
+          <arr>$500M+</arr>
+          <customers>6,500</customers>
+          <acv>$77K</acv>
+          <penetration>88% S&amp;P 100</penetration>
+        </competitor>
+        <competitor name="myRA AI" type="challenger">
+          <arr>$85.7M (Y3)</arr>
+          <customers>1,590</customers>
+          <acv>$54K</acv>
+          <differentiation>Expert validation</differentiation>
+        </competitor>
+      </comparison>
+      <insight>AlphaSense validates market; myRA targets white space with expert-in-the-loop differentiation</insight>
+    </content>
+  </slide>
+
+  <slide number="9" type="growth-drivers">
+    <design>
+      <layout>driver-blueprint</layout>
+      <background_style>solid</background_style>
+      <driver_style>icon-cards</driver_style>
+    </design>
+    <content>
+      <title>Market Growth Drivers</title>
+      <drivers>
+        <driver icon="chip">
+          <name>Enterprise AI Adoption</name>
+          <trajectory>72% → 90% readiness by 2030</trajectory>
+          <impact>SAM expansion $2.6B → $7.6B</impact>
+        </driver>
+        <driver icon="building">
+          <name>Research Function Proliferation</name>
+          <trajectory>Mid-market: 45% → 63%</trajectory>
+          <impact>New addressable organizations</impact>
+        </driver>
+        <driver icon="arrows">
+          <name>Budget Reallocation</name>
+          <trajectory>Traditional MR → AI platforms</trajectory>
+          <impact>2-5x faster at 50-70% cost</impact>
+        </driver>
+        <driver icon="server">
+          <name>GenAI Infrastructure</name>
+          <trajectory>$644B spend (2025)</trajectory>
+          <impact>Enables application adoption</impact>
+        </driver>
+      </drivers>
+    </content>
+  </slide>
+
+  <slide number="10" type="forecast-visualization">
+    <design>
+      <layout>forecast-blueprint</layout>
+      <background_style>solid-light</background_style>
+      <chart_style>area-chart-teal</chart_style>
+    </design>
+    <content>
+      <title>5-Year Market Forecast</title>
+      <visualization type="area-chart">
+        <series name="TAM" color="#14B8A6" opacity="0.3">
+          <values>6.22, 6.85, 7.58, 8.42, 9.37, 10.44</values>
+          <cagr>10.9%</cagr>
+        </series>
+        <series name="SAM" color="#0F766E" opacity="0.6">
+          <values>2.57, 3.15, 3.92, 4.90, 6.10, 7.56</values>
+          <cagr>24.1%</cagr>
+        </series>
+        <x_axis>2025, 2026, 2027, 2028, 2029, 2030</x_axis>
+        <y_axis label="USD Billions"/>
+      </visualization>
+    </content>
+  </slide>
+
+  <slide number="11" type="scenario-analysis">
+    <design>
+      <layout>scenario-blueprint</layout>
+      <background_style>solid</background_style>
+      <scenario_style>three-columns</scenario_style>
+    </design>
+    <content>
+      <title>Scenario Analysis (2030)</title>
+      <scenarios>
+        <scenario type="conservative">
+          <name>Slower Adoption</name>
+          <som>$149M</som>
+          <assumption>55% AI readiness; 2.0% share</assumption>
+        </scenario>
+        <scenario type="base" highlight="true">
+          <name>Base Case</name>
+          <som>$255M</som>
+          <assumption>90% AI readiness; 3.4% share</assumption>
+        </scenario>
+        <scenario type="aggressive">
+          <name>Rapid Mandate</name>
+          <som>$429M</som>
+          <assumption>95% AI readiness; 5.0% share</assumption>
+        </scenario>
+      </scenarios>
+    </content>
+  </slide>
+
+  <slide number="12" type="confidence-assessment">
+    <design>
+      <layout>confidence-blueprint</layout>
+      <background_style>solid-light</background_style>
+      <score_style>color-coded-bars</score_style>
+    </design>
+    <content>
+      <title>Confidence Assessment</title>
+      <scores>
+        <component name="TAM Org Count" score="65" limitation="Proxy-based estimation"/>
+        <component name="TAM ACV" score="60" limitation="Seat-mix assumptions"/>
+        <component name="AI Adoption" score="70" limitation="Eurostat/McKinsey anchored"/>
+        <component name="GTM Capacity" score="75" limitation="SaaS benchmarks validated"/>
+      </scores>
+      <overall>Overall: 64/100 | Conservative methodology suitable for planning</overall>
+    </content>
+  </slide>
+
+  <slide number="13" type="conclusion">
+    <design>
+      <layout>closing-blueprint</layout>
+      <background_style>gradient-teal</background_style>
+      <gradient_colors>#0F766E,#14B8A6</gradient_colors>
+      <text_color>#FFFFFF</text_color>
+    </design>
+    <content>
+      <title>Market Opportunity Summary</title>
+      <key_takeaways>
+        <takeaway>$6.2B TAM with 10.9% CAGR growth to $10.4B by 2030</takeaway>
+        <takeaway>SAM expanding 24.1%—faster than any single player can capture</takeaway>
+        <takeaway>$85.7M Year 3 SOM validated through triple convergence</takeaway>
+        <takeaway>AlphaSense ($500M, $77K ACV) validates conservative methodology</takeaway>
+      </key_takeaways>
+      <next_steps>
+        <step>Validate segment allocation with commercial databases</step>
+        <step>Refine SOM based on actual GTM performance</step>
+        <step>Track AI adoption trajectory vs projections</step>
+      </next_steps>
+      <confidence>Confidence: 64/100 | Market opportunity validated</confidence>
+    </content>
+  </slide>
+</presentation>
+

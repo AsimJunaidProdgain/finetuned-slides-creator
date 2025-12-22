@@ -1,0 +1,607 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<presentation>
+  <metadata>
+    <title>Saudi Snacking: Competitive Landscape Analysis</title>
+    <report_type>market_analysis</report_type>
+    <total_slides>13</total_slides>
+    <color_scheme>dark_theme</color_scheme>
+    <audience>executive</audience>
+    <slide_dimensions>
+      <width>1920</width>
+      <height>1080</height>
+      <aspect_ratio>16:9</aspect_ratio>
+    </slide_dimensions>
+  </metadata>
+
+  <!-- Slide 1: Title -->
+  <slide number="1" type="title" template="title_minimal_dark_v5">
+    <design>
+      <background_color>#1F2937</background_color>
+      <accent_color>#60A5FA</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title x="80" y="350" width="1760" height="150" size="48" weight="bold" color="#F9FAFB" align="center">
+        Competitive Landscape Analysis
+      </title>
+      <subtitle x="80" y="520" width="1760" height="80" size="24" weight="normal" color="#D1D5DB" align="center">
+        Saudi Arabia Snacking: Multinationals vs Local Champions
+      </subtitle>
+      <metadata_bar x="80" y="920" width="1760" height="60" position="bottom">
+        <item>Market Analysis 2023-2025</item>
+        <item>December 2025</item>
+      </metadata_bar>
+    </content>
+  </slide>
+
+  <!-- Slide 2: Executive Summary -->
+  <slide number="2" type="executive_summary" template="exec_summary_dashboard_v5">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#60A5FA</accent_color>
+      <layout>grid</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="36" weight="bold" color="#1F2937">
+        Competitive Dynamics at a Glance
+      </title>
+      <metrics_grid x="80" y="160" width="1760" height="350" columns="4">
+        <metric x="80" y="160" width="400" height="320">
+          <value size="48" weight="bold" color="#60A5FA">4</value>
+          <label size="16" color="#333333">Multinational Giants</label>
+          <context size="12" color="#666666">PepsiCo, Mars, Mondelēz, Ferrero</context>
+        </metric>
+        <metric x="520" y="160" width="400" height="320">
+          <value size="48" weight="bold" color="#34D399">6+</value>
+          <label size="16" color="#333333">Local/Regional Players</label>
+          <context size="12" color="#666666">Al Batal, Forno, Al Rifai, Patchi</context>
+        </metric>
+        <metric x="960" y="160" width="400" height="320">
+          <value size="48" weight="bold" color="#FBBF24">2×</value>
+          <label size="16" color="#333333">Price Gap (Local vs MNC)</label>
+          <context size="12" color="#666666">Al Batal 3.55 vs Lay's 7.29 SAR/100g</context>
+        </metric>
+        <metric x="1400" y="160" width="400" height="320">
+          <value size="48" weight="bold" color="#F87171">48-52%</value>
+          <label size="16" color="#333333">Promotional Discounts</label>
+          <context size="12" color="#666666">Heavy promotional intensity</context>
+        </metric>
+      </metrics_grid>
+      <callout_box x="80" y="540" width="1760" height="340" style="info" border_color="#60A5FA">
+        <icon>⚔️</icon>
+        <title size="20" weight="bold">Competitive Battlefield</title>
+        <text size="16">Multinationals leverage brand equity, innovation, and promotional budgets. Local brands compete via price-value positioning and cultural authenticity. Premium imports (Lindt, Godiva) carve niche positions.</text>
+      </callout_box>
+    </content>
+  </slide>
+
+  <!-- Slide 3: Multinational Overview -->
+  <slide number="3" type="comparison" template="comparison_four_column_v3">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#60A5FA</accent_color>
+      <layout>multi_column</layout>
+      <columns>4</columns>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="32" weight="bold" color="#1F2937">
+        Multinational Giants: Category Leadership
+      </title>
+      <comparison_grid x="80" y="150" width="1760" height="750" columns="4">
+        <item position="1" x="80" y="150" width="400" height="750">
+          <header color="#E74C3C" size="18" weight="bold">PepsiCo</header>
+          <icon size="40">🥔</icon>
+          <metric>
+            <value size="32" weight="bold" color="#E74C3C">Lay's, Doritos</value>
+            <label size="12">Cheetos, Cracker Jack</label>
+          </metric>
+          <details>
+            <point>Dominant chips shelf space</point>
+            <point>Localized: Labneh &amp; Mint</point>
+            <point>Aggressive promotions</point>
+            <point>Multi-pack formats</point>
+          </details>
+        </item>
+        <item position="2" x="520" y="150" width="400" height="750">
+          <header color="#8B4513" size="18" weight="bold">Mars Inc.</header>
+          <icon size="40">🍫</icon>
+          <metric>
+            <value size="32" weight="bold" color="#8B4513">Galaxy, Snickers</value>
+            <label size="12">Twix, M&amp;M's</label>
+          </metric>
+          <details>
+            <point>Chocolate category leader</point>
+            <point>Innovation: Pistachio Kunafa</point>
+            <point>Premium sub-lines (Fusion)</point>
+            <point>Gifting focus</point>
+          </details>
+        </item>
+        <item position="3" x="960" y="150" width="400" height="750">
+          <header color="#9B59B6" size="18" weight="bold">Mondelēz</header>
+          <icon size="40">🍪</icon>
+          <metric>
+            <value size="32" weight="bold" color="#9B59B6">Cadbury, Oreo</value>
+            <label size="12">Biscuit &amp; Chocolate</label>
+          </metric>
+          <details>
+            <point>Strong biscuit presence</point>
+            <point>Cadbury chocolate range</point>
+            <point>Mainstream positioning</point>
+            <point>Trading-up options</point>
+          </details>
+        </item>
+        <item position="4" x="1400" y="150" width="400" height="750">
+          <header color="#F39C12" size="18" weight="bold">Ferrero</header>
+          <icon size="40">🎁</icon>
+          <metric>
+            <value size="32" weight="bold" color="#F39C12">Kinder, Nutella</value>
+            <label size="12">Ferrero Rocher</label>
+          </metric>
+          <details>
+            <point>Premium positioning</point>
+            <point>Gifting segment strength</point>
+            <point>Ramadan/Eid prominence</point>
+            <point>Brand aspiration</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+  </slide>
+
+  <!-- Slide 4: Local Brand Analysis -->
+  <slide number="4" type="table_data" template="table_clean_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#34D399</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="32" weight="bold" color="#1F2937">
+        Local &amp; Regional Brand Landscape
+      </title>
+      <subtitle x="80" y="130" width="1760" height="40" size="16" color="#666666">
+        Competing through price, cultural relevance, and regional heritage
+      </subtitle>
+      <data_table x="80" y="200" width="1760" height="700" style="striped">
+        <columns>
+          <column width="15%" align="left">Brand</column>
+          <column width="15%" align="center">Origin</column>
+          <column width="15%" align="center">Category</column>
+          <column width="15%" align="center">Price/100g</column>
+          <column width="20%" align="left">Competitive Advantage</column>
+          <column width="20%" align="left">Positioning</column>
+        </columns>
+        <rows>
+          <row highlight="true">
+            <cell>Al Batal</cell>
+            <cell>Saudi</cell>
+            <cell>Chips</cell>
+            <cell>3.55 SAR</cell>
+            <cell>51% cheaper than Lay's</cell>
+            <cell>Value champion, local flavors</cell>
+          </row>
+          <row>
+            <cell>Forno</cell>
+            <cell>Saudi</cell>
+            <cell>Baked Chips</cell>
+            <cell>~4.25 SAR</cell>
+            <cell>Health positioning</cell>
+            <cell>Better-for-you alternative</cell>
+          </row>
+          <row>
+            <cell>Tasali</cell>
+            <cell>Saudi</cell>
+            <cell>Chips</cell>
+            <cell>1.77 SAR (promo)</cell>
+            <cell>Extreme value</cell>
+            <cell>Budget-conscious families</cell>
+          </row>
+          <row>
+            <cell>Al Rifai</cell>
+            <cell>Lebanon</cell>
+            <cell>Nuts</cell>
+            <cell>19.59 SAR</cell>
+            <cell>Heritage brand equity</cell>
+            <cell>Premium, gifting</cell>
+          </row>
+          <row>
+            <cell>Patchi</cell>
+            <cell>Lebanon</cell>
+            <cell>Chocolate</cell>
+            <cell>40.87 SAR</cell>
+            <cell>Artisanal positioning</cell>
+            <cell>Ultra-premium gifting</cell>
+          </row>
+          <row>
+            <cell>Tamrah</cell>
+            <cell>Saudi</cell>
+            <cell>Dates-Choco</cell>
+            <cell>Premium</cell>
+            <cell>Traditional-modern fusion</cell>
+            <cell>Cultural authenticity</cell>
+          </row>
+        </rows>
+      </data_table>
+    </content>
+    <footer x="80" y="980" width="1760" height="60">
+      <source size="12" color="#999999">Source: Retailer SKU Analysis (December 2025)</source>
+    </footer>
+  </slide>
+
+  <!-- Slide 5: Price Competition -->
+  <slide number="5" type="data_visualization" template="data_viz_chart_hero_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#60A5FA</accent_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="32" weight="bold" color="#1F2937">
+        Price Positioning: Local vs Multinational (SAR/100g)
+      </title>
+      <subtitle x="80" y="130" width="1760" height="40" size="16" color="#666666">
+        Local brands leverage 40-75% price advantage in chips category
+      </subtitle>
+      <visualization x="80" y="190" width="1760" height="680" type="bar_chart">
+        <chart_config>
+          <chart_type>bar</chart_type>
+          <x_axis>
+            <label>Brand</label>
+            <type>category</type>
+          </x_axis>
+          <y_axis>
+            <label>Price (SAR/100g)</label>
+            <type>numeric</type>
+            <max>10</max>
+          </y_axis>
+          <colors>
+            <primary>#60A5FA</primary>
+            <secondary>#34D399</secondary>
+          </colors>
+        </chart_config>
+        <data_series>
+          <series name="Price/100g" color="#60A5FA">
+            <point x="Tasali (Promo)" y="1.77" label="Local"/>
+            <point x="Al Batal" y="3.55" label="Local"/>
+            <point x="Lay's Large (Promo)" y="3.06" label="MNC"/>
+            <point x="Forno Baked" y="4.25" label="Local"/>
+            <point x="Lay's Small" y="7.29" label="MNC"/>
+            <point x="Lay's Crispz" y="7.22" label="MNC"/>
+          </series>
+        </data_series>
+        <annotations>
+          <annotation x="Lay's Small" y="7.29" type="peak">2× premium vs Al Batal</annotation>
+        </annotations>
+      </visualization>
+    </content>
+    <footer x="80" y="980" width="1760" height="60">
+      <source size="12" color="#999999">Source: Carrefour KSA Pricing (December 2025)</source>
+    </footer>
+  </slide>
+
+  <!-- Slide 6: Premium Import Segment -->
+  <slide number="6" type="comparison" template="comparison_three_column_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#FBBF24</accent_color>
+      <layout>multi_column</layout>
+      <columns>3</columns>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="32" weight="bold" color="#1F2937">
+        Premium International Entrants
+      </title>
+      <subtitle x="80" y="130" width="1760" height="40" size="16" color="#666666">
+        European brands leveraging aspirational positioning and imported provenance
+      </subtitle>
+      <comparison_grid x="80" y="190" width="1760" height="700" columns="3">
+        <item position="1" x="80" y="190" width="520" height="700">
+          <header color="#DC3545" size="20" weight="bold">Lindt (Switzerland)</header>
+          <icon size="48">🇨🇭</icon>
+          <metric>
+            <value size="48" weight="bold" color="#DC3545">31.95</value>
+            <label size="14">SAR/100g (Excellence)</label>
+          </metric>
+          <details>
+            <point>78% cocoa dark chocolate</point>
+            <point>Premium hypermarket placement</point>
+            <point>Discerning chocolate consumers</point>
+            <point>Quality perception premium</point>
+          </details>
+        </item>
+        <item position="2" x="640" y="190" width="520" height="700">
+          <header color="#DAA520" size="20" weight="bold">Godiva (Belgium)</header>
+          <icon size="48">🇧🇪</icon>
+          <metric>
+            <value size="48" weight="bold" color="#DAA520">19.40</value>
+            <label size="14">SAR/100g (Mini bars)</label>
+          </metric>
+          <details>
+            <point>Premium display sections</point>
+            <point>Promotional participation</point>
+            <point>Gifting occasions</point>
+            <point>Brand aspiration</point>
+          </details>
+        </item>
+        <item position="3" x="1200" y="190" width="520" height="700">
+          <header color="#3498DB" size="20" weight="bold">Protein Brands (Nordic/US)</header>
+          <icon size="48">💪</icon>
+          <metric>
+            <value size="48" weight="bold" color="#3498DB">61.89</value>
+            <label size="14">SAR/100g (Think)</label>
+          </metric>
+          <details>
+            <point>Barebells (Sweden)</point>
+            <point>FULFIL (Ireland)</point>
+            <point>Quick-commerce focused</point>
+            <point>Fitness lifestyle targeting</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+    <footer x="80" y="980" width="1760" height="60">
+      <source size="12" color="#999999">Source: Lulu, Carrefour, Noon (December 2025)</source>
+    </footer>
+  </slide>
+
+  <!-- Slide 7: Strategic Moves -->
+  <slide number="7" type="text_visual" template="takeaways_icon_grid_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#60A5FA</accent_color>
+      <layout>grid</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="32" weight="bold" color="#1F2937">
+        Key Strategic Moves in Market
+      </title>
+      <icon_grid x="80" y="160" width="1760" height="750" columns="2">
+        <item x="80" y="160" width="800" height="350">
+          <icon size="48">🌍</icon>
+          <heading size="20" weight="bold" color="#60A5FA">Localization by MNCs</heading>
+          <text size="16" color="#666666">Lay's Labneh &amp; Mint, Galaxy Pistachio Kunafa demonstrate multinationals investing in Saudi/Middle Eastern flavor variants to deepen cultural resonance and differentiate.</text>
+        </item>
+        <item x="960" y="160" width="800" height="350">
+          <icon size="48">💎</icon>
+          <heading size="20" weight="bold" color="#FBBF24">Premiumization Plays</heading>
+          <text size="16" color="#666666">Galaxy Fusion sub-lines (16 SAR/100g), Lindt expansion, Al Rifai premium positioning—brands emphasizing quality to capture affluent urban consumers.</text>
+        </item>
+        <item x="80" y="530" width="800" height="350">
+          <icon size="48">🏷️</icon>
+          <heading size="20" weight="bold" color="#F87171">Promotional Intensity</heading>
+          <text size="16" color="#666666">48-52% discounts by multinationals defend volume and presence against value-oriented local competitors, creating highly promotional environment compressing margins.</text>
+        </item>
+        <item x="960" y="530" width="800" height="350">
+          <icon size="48">💰</icon>
+          <heading size="20" weight="bold" color="#34D399">Value Positioning by Locals</heading>
+          <text size="16" color="#666666">Al Batal at 51% discount to Lay's, Tasali at promotional 1.77 SAR/100g—local brands leveraging price-value and cultural authenticity.</text>
+        </item>
+      </icon_grid>
+    </content>
+  </slide>
+
+  <!-- Slide 8: Competitive Positioning Map -->
+  <slide number="8" type="key_insight" template="key_insight_centered_v1">
+    <design>
+      <background_color>#F8F9FA</background_color>
+      <accent_color>#60A5FA</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title x="80" y="80" width="1760" height="70" size="36" weight="bold" color="#1F2937" align="center">
+        Competitive Positioning Framework
+      </title>
+      <visualization x="200" y="180" width="1520" height="700" type="positioning_map">
+        <chart_config>
+          <x_axis>
+            <label>Price Premium (Low → High)</label>
+          </x_axis>
+          <y_axis>
+            <label>Cultural Localization (Generic → Authentic)</label>
+          </y_axis>
+        </chart_config>
+        <data_series>
+          <series name="Positioning">
+            <point x="1" y="3" label="Tasali" color="#34D399"/>
+            <point x="2" y="4" label="Al Batal" color="#34D399"/>
+            <point x="3" y="2" label="Lay's Standard" color="#60A5FA"/>
+            <point x="4" y="4" label="Lay's Local Flavors" color="#60A5FA"/>
+            <point x="5" y="3" label="Galaxy Core" color="#FBBF24"/>
+            <point x="6" y="5" label="Galaxy Kunafa" color="#FBBF24"/>
+            <point x="7" y="2" label="Lindt" color="#F87171"/>
+            <point x="8" y="5" label="Patchi" color="#F87171"/>
+            <point x="8" y="5" label="Al Rifai" color="#34D399"/>
+          </series>
+        </data_series>
+        <annotations>
+          <annotation type="quadrant" position="bottom_left">Value Mainstream</annotation>
+          <annotation type="quadrant" position="bottom_right">Premium Generic</annotation>
+          <annotation type="quadrant" position="top_left">Value Authentic</annotation>
+          <annotation type="quadrant" position="top_right">Premium Authentic</annotation>
+        </annotations>
+      </visualization>
+    </content>
+  </slide>
+
+  <!-- Slide 9: Market Share Dynamics -->
+  <slide number="9" type="key_insight" template="key_insight_split_metrics_v4">
+    <design>
+      <background_color>#1F2937</background_color>
+      <accent_color>#60A5FA</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <icon x="860" y="150" size="96">⚖️</icon>
+      <title x="80" y="280" width="1760" height="80" size="40" weight="bold" color="#F9FAFB" align="center">
+        The Promotional Pressure Challenge
+      </title>
+      <main_text x="200" y="400" width="1520" height="120" size="22" color="#D1D5DB" align="center">
+        Heavy discounting (48-52% off) by multinationals defends volume but compresses margins and habituates consumers to wait for deals—undermining brand equity over time.
+      </main_text>
+      <supporting_metrics x="300" y="560" width="1320" height="300">
+        <metric x="300" y="560" width="400" height="200">
+          <label size="16" color="#9CA3AF">Seek Promotions</label>
+          <value size="56" weight="bold" color="#F87171">78%</value>
+        </metric>
+        <metric x="760" y="560" width="400" height="200">
+          <label size="16" color="#9CA3AF">Discount Depth</label>
+          <value size="56" weight="bold" color="#FBBF24">48-52%</value>
+        </metric>
+        <metric x="1220" y="560" width="400" height="200">
+          <label size="16" color="#9CA3AF">Pay for Quality</label>
+          <value size="56" weight="bold" color="#34D399">71%</value>
+        </metric>
+      </supporting_metrics>
+    </content>
+  </slide>
+
+  <!-- Slide 10: Category-Specific Competition -->
+  <slide number="10" type="table_data" template="table_clean_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#60A5FA</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="32" weight="bold" color="#1F2937">
+        Competitive Intensity by Category
+      </title>
+      <data_table x="80" y="150" width="1760" height="750" style="striped">
+        <columns>
+          <column width="18%" align="left">Category</column>
+          <column width="20%" align="left">Leaders</column>
+          <column width="20%" align="left">Challengers</column>
+          <column width="15%" align="center">Price Range</column>
+          <column width="27%" align="left">Competitive Dynamic</column>
+        </columns>
+        <rows>
+          <row>
+            <cell>Savory Chips</cell>
+            <cell>Lay's, Doritos</cell>
+            <cell>Al Batal, Tasali, Forno</cell>
+            <cell>1.77-7.29 SAR</cell>
+            <cell>MNC promo vs local value</cell>
+          </row>
+          <row highlight="true">
+            <cell>Chocolate</cell>
+            <cell>Galaxy, Cadbury</cell>
+            <cell>Patchi, Lindt, Godiva</cell>
+            <cell>10.63-40.87 SAR</cell>
+            <cell>Multi-tier premiumization</cell>
+          </row>
+          <row>
+            <cell>Nuts</cell>
+            <cell>Al Rifai</cell>
+            <cell>Private label, imports</cell>
+            <cell>8-19.59 SAR</cell>
+            <cell>Heritage brand dominance</cell>
+          </row>
+          <row>
+            <cell>Protein Bars</cell>
+            <cell>Barebells, FULFIL</cell>
+            <cell>Think, emerging brands</cell>
+            <cell>50-62 SAR</cell>
+            <cell>Digital-first imports</cell>
+          </row>
+          <row>
+            <cell>Traditional</cell>
+            <cell>Tamrah, local dates</cell>
+            <cell>Galaxy Kunafa, hybrids</cell>
+            <cell>Premium</cell>
+            <cell>MNC localization attempts</cell>
+          </row>
+        </rows>
+      </data_table>
+    </content>
+  </slide>
+
+  <!-- Slide 11: Competitive Threats & Opportunities -->
+  <slide number="11" type="comparison" template="comparison_pros_cons_v8">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#60A5FA</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="60" size="32" weight="bold" color="#1F2937">
+        Competitive Threats &amp; Opportunities
+      </title>
+      <comparison_grid x="80" y="150" width="1760" height="750" columns="2">
+        <item position="1" x="80" y="150" width="800" height="750">
+          <header color="#F87171" size="22" weight="bold">⚠️ Threats</header>
+          <details>
+            <point icon="alert">Local brands gaining value share via price</point>
+            <point icon="alert">Private label expansion by retailers</point>
+            <point icon="alert">Promotional intensity eroding margins</point>
+            <point icon="alert">Quick commerce favoring niche players</point>
+            <point icon="alert">Premium imports capturing affluent segment</point>
+          </details>
+        </item>
+        <item position="2" x="960" y="150" width="800" height="750">
+          <header color="#34D399" size="22" weight="bold">✅ Opportunities</header>
+          <details>
+            <point icon="success">Localization deepening cultural resonance</point>
+            <point icon="success">Health reformulation (62% health-conscious)</point>
+            <point icon="success">Premium sub-lines capturing trade-up</point>
+            <point icon="success">Ramadan/Eid seasonal optimization</point>
+            <point icon="success">Digital-first premium positioning</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+  </slide>
+
+  <!-- Slide 12: Strategic Recommendations -->
+  <slide number="12" type="recommendations" template="recommendations_priority_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#60A5FA</accent_color>
+      <layout>centered_list</layout>
+    </design>
+    <content>
+      <title x="80" y="60" width="1760" height="70" size="36" weight="bold" color="#1F2937">
+        Competitive Strategy Recommendations
+      </title>
+      <recommendation_list x="80" y="160" width="1760" height="750">
+        <recommendation priority="1" badge_color="#F87171" x="80" y="160" width="1760" height="140">
+          <heading size="20" weight="bold">Differentiate Beyond Price</heading>
+          <text size="16">Compete on innovation (localized flavors, health), brand experience, and quality—avoid pure price wars with value-focused local brands.</text>
+        </recommendation>
+        <recommendation priority="2" badge_color="#FBBF24" x="80" y="320" width="1760" height="140">
+          <heading size="20" weight="bold">Accelerate Premium Sub-Lines</heading>
+          <text size="16">Expand Galaxy Fusion model across categories—premium tiers where local brands cannot easily compete and margins are defensible.</text>
+        </recommendation>
+        <recommendation priority="3" badge_color="#34D399" x="80" y="480" width="1760" height="140">
+          <heading size="20" weight="bold">Deepen Cultural Authenticity</heading>
+          <text size="16">Invest in 2-3 localized flavors annually, partner with regional culinary experts, time launches to cultural occasions.</text>
+        </recommendation>
+        <recommendation priority="4" badge_color="#60A5FA" x="80" y="640" width="1760" height="140">
+          <heading size="20" weight="bold">Optimize Promotional Strategy</heading>
+          <text size="16">Shift from blanket discounting to targeted promotions—protect brand equity while maintaining competitive volume.</text>
+        </recommendation>
+        <recommendation priority="5" badge_color="#A78BFA" x="80" y="800" width="1760" height="140">
+          <heading size="20" weight="bold">Monitor Quick Commerce Winners</heading>
+          <text size="16">Track emerging premium/niche brands gaining traction on Nana, Noon—potential acquisition or partnership targets.</text>
+        </recommendation>
+      </recommendation_list>
+    </content>
+  </slide>
+
+  <!-- Slide 13: Closing -->
+  <slide number="13" type="closing" template="closing_simple_v1">
+    <design>
+      <background_color>#1F2937</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title x="80" y="400" width="1760" height="150" size="64" weight="bold" color="#F9FAFB" align="center">
+        Questions?
+      </title>
+      <subtitle x="80" y="580" width="1760" height="80" size="28" color="#D1D5DB" align="center" opacity="0.9">
+        Thank you
+      </subtitle>
+    </content>
+  </slide>
+
+</presentation>
+
