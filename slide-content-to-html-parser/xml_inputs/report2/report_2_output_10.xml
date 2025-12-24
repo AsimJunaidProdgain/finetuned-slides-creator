@@ -1,0 +1,638 @@
+```xml
+<presentation>
+  <metadata>
+    <title>Website Hyperpersonalization: Enterprise Solutions & Implementation Strategies</title>
+    <report_type>solution_guide</report_type>
+    <total_slides>16</total_slides>
+    <color_scheme>vibrant_multi</color_scheme>
+    <audience>executive</audience>
+    
+    <typography>
+      <font_family>Inter</font_family>
+      <title_hero>52</title_hero>
+      <title_slide>30</title_slide>
+      <title_section>42</title_section>
+      <subtitle>16</subtitle>
+      <body>13</body>
+      <body_large>15</body_large>
+      <bullet_text>13</bullet_text>
+      <label>11</label>
+      <caption>11</caption>
+      <footer>11</footer>
+      <metric_hero>72</metric_hero>
+      <metric_large>48</metric_large>
+      <metric_medium>32</metric_medium>
+      <metric_small>22</metric_small>
+      <callout_title>16</callout_title>
+      <callout_text>13</callout_text>
+    </typography>
+  </metadata>
+
+  <slide number="1" type="title" template="title_gradient_background_v4">
+    <design>
+      <background_color>#6C5CE7</background_color>
+      <accent_color>#00CEC9</accent_color>
+      <text_color>#FFFFFF</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title color="#FFFFFF">Website Hyperpersonalization</title>
+      <subtitle color="rgba(255,255,255,0.9)">Enterprise Solutions &amp; Implementation Strategies for Builder.io Integration</subtitle>
+      <metadata_bar position="bottom">
+        <item>Research Period: 2024-2027</item>
+        <item>Report Date: December 18, 2025</item>
+        <item>Focus: CDP/CRM Data Leverage</item>
+      </metadata_bar>
+    </content>
+  </slide>
+
+  <slide number="2" type="executive_summary" template="exec_summary_three_metrics_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#6C5CE7</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <text_secondary_color>#4b5563</text_secondary_color>
+      <layout>split_horizontal</layout>
+    </design>
+    <content>
+      <title>The Business Case for Hyperpersonalization</title>
+      <subtitle>AI-driven, component-level personalization delivers measurable ROI across key metrics</subtitle>
+      
+      <section position="top" width="100%">
+        <metric_row>
+          <metric_highlight>
+            <value color="#6C5CE7">10-30%</value>
+            <label>Revenue Lift</label>
+            <context>From personalized experiences</context>
+          </metric_highlight>
+          <metric_highlight>
+            <value color="#00CEC9">50%</value>
+            <label>More Efficient</label>
+            <context>Marketing spend reduction</context>
+          </metric_highlight>
+          <metric_highlight>
+            <value color="#E17055">5-15%</value>
+            <label>CLV Increase</label>
+            <context>Improved retention &amp; engagement</context>
+          </metric_highlight>
+        </metric_row>
+      </section>
+      
+      <section position="bottom" width="100%">
+        <bullet_points style="icon_bullets">
+          <point icon="insight">Hyperpersonalization modifies components in real-time based on individual user context—no manual page variants needed</point>
+          <point icon="target">Six enterprise platforms evaluated: Adobe Target, Optimizely, Dynamic Yield, Salesforce, Monetate, Sitecore</point>
+          <point icon="check">Sitecore Personalize and Optimizely emerge as top candidates for Builder.io + CDP/CRM integration</point>
+        </bullet_points>
+      </section>
+    </content>
+    <footer>
+      <source>Source: McKinsey &amp; Company analysis of 150+ personalization programs (2023-2024)</source>
+    </footer>
+  </slide>
+
+  <slide number="3" type="section_divider" template="section_divider_geometric_v3">
+    <design>
+      <background_color>#00CEC9</background_color>
+      <text_color>#FFFFFF</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number color="rgba(255,255,255,0.3)">01</section_number>
+      <title color="#FFFFFF">Understanding Hyperpersonalization</title>
+      <subtitle color="rgba(255,255,255,0.85)">Beyond traditional segmentation to 1:1 individualization</subtitle>
+    </content>
+  </slide>
+
+  <slide number="4" type="comparison" template="comparison_versus_v5">
+    <design>
+      <background_color>#F8F9FA</background_color>
+      <accent_color>#6C5CE7</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title>Traditional Personalization vs. Hyperpersonalization</title>
+      <subtitle>A fundamental shift in how digital experiences are delivered</subtitle>
+      
+      <comparison_grid columns="2">
+        <item position="1">
+          <header color="#9CA3AF">Traditional Personalization</header>
+          <details>
+            <point icon="cross">Separate page versions for broad segments</point>
+            <point icon="cross">Manual routing to predefined variants</point>
+            <point icon="cross">Significant content duplication required</point>
+            <point icon="cross">Scales poorly with audience growth</point>
+            <point icon="cross">Segment-based, not individual-level</point>
+          </details>
+        </item>
+        <item position="2" highlight="true">
+          <header color="#6C5CE7">Hyperpersonalization</header>
+          <details>
+            <point icon="check">Component-level dynamic modification</point>
+            <point icon="check">Real-time behavioral data processing</point>
+            <point icon="check">AI/ML-driven recommendations</point>
+            <point icon="check">Scales to millions of unique experiences</point>
+            <point icon="check">True 1:1 individualization</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+    <footer>
+      <source>Source: McKinsey, BCG personalization research</source>
+    </footer>
+  </slide>
+
+  <slide number="5" type="process_flow" template="process_vertical_numbered_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#6C5CE7</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title>Personalization Maturity Model</title>
+      <subtitle>Most enterprises progress through four distinct capability stages</subtitle>
+      
+      <process_steps direction="horizontal" connector="arrow">
+        <step number="1" color="#9CA3AF">
+          <title>Segmentation</title>
+          <description>Static segments (geo, device). Manual rules. First-party cookies only.</description>
+        </step>
+        <step number="2" color="#FDCB6E">
+          <title>Targeting</title>
+          <description>Behavioral triggers (cart abandoners). CDP integration. Lifecycle stages.</description>
+        </step>
+        <step number="3" color="#00CEC9">
+          <title>Optimization</title>
+          <description>A/B/n testing. Automated variant selection. Real-time behavioral data.</description>
+        </step>
+        <step number="4" color="#6C5CE7">
+          <title>Real-Time 1:1</title>
+          <description>AI-driven decisioning. Predictive models. Edge computing. True hyperpersonalization.</description>
+        </step>
+      </process_steps>
+      
+      <callout_box style="info" border_color="#6C5CE7">
+        <icon>💡</icon>
+        <title>Energy Sector Context</title>
+        <text>Most utility companies operate at Stage 1-2. Moving to Stage 3-4 unlocks significant value in customer retention and cross-sell for differentiated products (green energy, EV charging, demand response).</text>
+      </callout_box>
+    </content>
+    <footer>
+      <source>Source: Contentful, Sitecore CDP maturity frameworks</source>
+    </footer>
+  </slide>
+
+  <slide number="6" type="section_divider" template="section_divider_split_v4">
+    <design>
+      <background_color>#E17055</background_color>
+      <text_color>#FFFFFF</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number color="rgba(255,255,255,0.3)">02</section_number>
+      <title color="#FFFFFF">Enterprise Solutions Landscape</title>
+      <subtitle color="rgba(255,255,255,0.85)">Six platforms evaluated for Builder.io + CDP/CRM integration</subtitle>
+    </content>
+  </slide>
+
+  <slide number="7" type="table_data" template="table_comparison_highlight_v3">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#6C5CE7</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title>Platform Comparison Overview</title>
+      <subtitle>Estimated annual costs range from $50K to $500K+ depending on features and traffic</subtitle>
+      
+      <data_table style="striped">
+        <columns>
+          <column width="18%" align="left">Vendor</column>
+          <column width="22%" align="left">Core Strength</column>
+          <column width="15%" align="center">AI/ML</column>
+          <column width="15%" align="center">Builder.io Fit</column>
+          <column width="15%" align="center">Energy Precedent</column>
+          <column width="15%" align="right">Est. Cost</column>
+        </columns>
+        <rows>
+          <row>
+            <cell>Adobe Target</cell>
+            <cell>Enterprise ecosystem, AI Auto-Target</cell>
+            <cell>⭐⭐⭐⭐⭐</cell>
+            <cell>⭐⭐⭐</cell>
+            <cell>✅ E.ON</cell>
+            <cell>$100K-$500K+</cell>
+          </row>
+          <row>
+            <cell>Optimizely</cell>
+            <cell>Experimentation-first, Feature flags</cell>
+            <cell>⭐⭐⭐</cell>
+            <cell>⭐⭐⭐⭐</cell>
+            <cell>—</cell>
+            <cell>$50K-$300K</cell>
+          </row>
+          <row>
+            <cell>Dynamic Yield</cell>
+            <cell>Omnichannel, 15+ recommendation algos</cell>
+            <cell>⭐⭐⭐⭐⭐</cell>
+            <cell>⭐⭐⭐⭐</cell>
+            <cell>—</cell>
+            <cell>$150K-$400K</cell>
+          </row>
+          <row>
+            <cell>Salesforce</cell>
+            <cell>Real-time decisioning, Einstein AI</cell>
+            <cell>⭐⭐⭐⭐</cell>
+            <cell>⭐⭐⭐</cell>
+            <cell>⚠️ CRM common</cell>
+            <cell>$75K-$250K</cell>
+          </row>
+          <row>
+            <cell>Monetate</cell>
+            <cell>E-commerce merchandising, Self-serve</cell>
+            <cell>⭐⭐⭐</cell>
+            <cell>⭐⭐⭐</cell>
+            <cell>—</cell>
+            <cell>$60K-$200K</cell>
+          </row>
+          <row highlight="true">
+            <cell>Sitecore</cell>
+            <cell>Composable architecture, Native CDP</cell>
+            <cell>⭐⭐⭐⭐</cell>
+            <cell>⭐⭐⭐⭐⭐</cell>
+            <cell>✅ SMUD</cell>
+            <cell>$100K-$350K</cell>
+          </row>
+        </rows>
+      </data_table>
+    </content>
+    <footer>
+      <source>Source: Vendor documentation, enterprise contract estimates (±50% variance)</source>
+    </footer>
+  </slide>
+
+  <slide number="8" type="comparison" template="comparison_highlight_one_v7">
+    <design>
+      <background_color>#F8F9FA</background_color>
+      <accent_color>#6C5CE7</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>multi_column</layout>
+      <columns>2</columns>
+    </design>
+    <content>
+      <title>Top Recommendations for Your Context</title>
+      <subtitle>Based on Builder.io CMS, existing CDP/CRM, and energy sector requirements</subtitle>
+      
+      <comparison_grid columns="2">
+        <item position="1" highlight="true">
+          <header color="#6C5CE7">Sitecore Personalize</header>
+          <badge color="#6C5CE7">TOP CHOICE</badge>
+          <metric>
+            <value color="#6C5CE7">⭐⭐⭐⭐⭐</value>
+            <label>Headless-Native Fit</label>
+          </metric>
+          <details>
+            <point icon="check">Composable architecture designed for headless CMS environments like Builder.io</point>
+            <point icon="check">Native CDP eliminates third-party integration complexity</point>
+            <point icon="check">SMUD case study provides direct utility sector precedent</point>
+            <point icon="check">Decision Model Studio enables no-code decisioning logic</point>
+            <point icon="check">Edge decisioning compatible with Vercel, Cloudflare Workers</point>
+          </details>
+        </item>
+        <item position="2">
+          <header color="#00CEC9">Optimizely</header>
+          <badge color="#00CEC9">STRONG ALTERNATIVE</badge>
+          <metric>
+            <value color="#00CEC9">⭐⭐⭐⭐</value>
+            <label>SDK Flexibility</label>
+          </metric>
+          <details>
+            <point icon="check">Best-in-class experimentation and A/B testing rigor</point>
+            <point icon="check">15+ SDK languages for flexible integration</point>
+            <point icon="check">Strong pre-built CDP connectors (Segment, mParticle)</point>
+            <point icon="check">Feature flags enable progressive rollouts</point>
+            <point icon="insight">Lower AI/ML maturity than Sitecore or Adobe</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+    <footer>
+      <source>Source: Sitecore, Optimizely product documentation and case studies</source>
+    </footer>
+  </slide>
+
+  <slide number="9" type="section_divider" template="section_divider_minimal_v5">
+    <design>
+      <background_color>#FDCB6E</background_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number color="rgba(0,0,0,0.2)">03</section_number>
+      <title color="#1a1a2e">Integration Architecture</title>
+      <subtitle color="rgba(0,0,0,0.7)">Builder.io + CDP/CRM data flow patterns</subtitle>
+    </content>
+  </slide>
+
+  <slide number="10" type="data_visualization" template="data_viz_annotated_v8">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#6C5CE7</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title>Integration Architecture: Server-Side Decisioning</title>
+      <subtitle>Recommended pattern for performance and SEO benefits</subtitle>
+      
+      <process_steps direction="horizontal" connector="arrow">
+        <step number="1" color="#6C5CE7">
+          <icon>👤</icon>
+          <title>User Request</title>
+          <description>User requests page (e.g., /energy-plans)</description>
+        </step>
+        <step number="2" color="#00CEC9">
+          <icon>⚡</icon>
+          <title>Edge/Server</title>
+          <description>Next.js server intercepts, calls personalization API with user context</description>
+        </step>
+        <step number="3" color="#FDCB6E">
+          <icon>🎯</icon>
+          <title>Decision</title>
+          <description>Engine returns decision (show variant A, recommend products X,Y,Z)</description>
+        </step>
+        <step number="4" color="#E17055">
+          <icon>📦</icon>
+          <title>Builder.io</title>
+          <description>Decision passed to Builder.io Content API as targeting attributes</description>
+        </step>
+        <step number="5" color="#28A745">
+          <icon>✨</icon>
+          <title>Render</title>
+          <description>Personalized content served to user—no flicker</description>
+        </step>
+      </process_steps>
+      
+      <callout_box style="success" border_color="#28A745">
+        <icon>⚡</icon>
+        <title>Performance Advantage</title>
+        <text>Server-side decisioning eliminates client-side flicker, improves SEO, and achieves sub-250ms latency at edge. Critical for Core Web Vitals compliance.</text>
+      </callout_box>
+    </content>
+    <footer>
+      <source>Source: Builder.io, Vercel Edge Middleware patterns</source>
+    </footer>
+  </slide>
+
+  <slide number="11" type="text_visual" template="text_visual_icon_grid_v4">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#6C5CE7</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title>CDP &amp; CRM Data Activation</title>
+      <subtitle>Unified customer profiles power real-time personalization decisions</subtitle>
+      
+      <section position="left" width="50%">
+        <body>The data flow enables sophisticated personalization by combining CRM attributes with real-time behavioral signals:</body>
+        
+        <bullet_points style="default">
+          <point icon="users">
+            <heading>Profile Unification</heading>
+            <text>CDP aggregates CRM, website behavior, email engagement, and transaction history into unified profiles</text>
+          </point>
+          <point icon="target">
+            <heading>Real-Time Segmentation</heading>
+            <text>CDP creates segments (high-value customers, cart abandoners) and streams to personalization engine</text>
+          </point>
+          <point icon="chart">
+            <heading>Behavioral Enrichment</heading>
+            <text>Personalization engine captures page views, clicks, scroll depth and writes back to CDP</text>
+          </point>
+          <point icon="lightbulb">
+            <heading>Decisioning</heading>
+            <text>Engine combines CDP profile + real-time behavior to determine optimal content variant</text>
+          </point>
+        </bullet_points>
+      </section>
+      
+      <section position="right" width="50%">
+        <callout_box style="info" border_color="#6C5CE7">
+          <icon>🔌</icon>
+          <title>Key CRM Attributes for Energy</title>
+          <text>Account type (residential/commercial), service plan, billing status, service history, lifecycle stage, churn risk score</text>
+        </callout_box>
+        
+        <callout_box style="warning" border_color="#FDCB6E">
+          <icon>⚠️</icon>
+          <title>Integration Effort</title>
+          <text>API-based integration typically requires 4-8 weeks for initial setup, 2-4 weeks per additional data source</text>
+        </callout_box>
+      </section>
+    </content>
+    <footer>
+      <source>Source: Segment, Adobe Real-Time CDP, Sitecore CDP documentation</source>
+    </footer>
+  </slide>
+
+  <slide number="12" type="section_divider" template="section_divider_accent_bar_v2">
+    <design>
+      <background_color>#6C5CE7</background_color>
+      <text_color>#FFFFFF</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number color="rgba(255,255,255,0.3)">04</section_number>
+      <title color="#FFFFFF">Implementation Roadmap</title>
+      <subtitle color="rgba(255,255,255,0.85)">Phased crawl-walk-run approach for de-risked deployment</subtitle>
+    </content>
+  </slide>
+
+  <slide number="13" type="timeline" template="timeline_phases_v3">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#6C5CE7</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>horizontal</layout>
+    </design>
+    <content>
+      <title>12-Month Implementation Roadmap</title>
+      <subtitle>Phased approach minimizes risk and accelerates time-to-value</subtitle>
+      
+      <timeline_items direction="horizontal">
+        <item position="1" status="pending">
+          <date>Phase 1</date>
+          <period>Months 1-3</period>
+          <title color="#00CEC9">Foundation &amp; Pilot</title>
+          <description>Platform selection, technical integration, 2-3 pilot pages with rule-based personalization. Establish baseline metrics. Training &amp; governance.</description>
+          <metric>
+            <label>Investment</label>
+            <value>$100K-$200K</value>
+          </metric>
+        </item>
+        <item position="2" status="pending">
+          <date>Phase 2</date>
+          <period>Months 4-6</period>
+          <title color="#FDCB6E">Expansion &amp; Behavioral</title>
+          <description>Scale to 10+ pages. Behavioral targeting using CDP data. Launch A/B testing program. Build 10-15 component variants.</description>
+          <metric>
+            <label>Target Lift</label>
+            <value>10-20%</value>
+          </metric>
+        </item>
+        <item position="3" status="pending">
+          <date>Phase 3</date>
+          <period>Months 7-12</period>
+          <title color="#6C5CE7">Optimization &amp; Scale</title>
+          <description>AI/ML recommendations at scale. Predictive personalization. Edge decisioning for sub-50ms latency. 20+ experiences. Establish CoE.</description>
+          <metric>
+            <label>Target Lift</label>
+            <value>20-30%</value>
+          </metric>
+        </item>
+      </timeline_items>
+    </content>
+    <footer>
+      <source>Source: Adobe, Optimizely, Sitecore implementation playbooks</source>
+    </footer>
+  </slide>
+
+  <slide number="14" type="takeaways" template="takeaways_cards_v3">
+    <design>
+      <background_color>#F8F9FA</background_color>
+      <accent_color>#6C5CE7</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>grid</layout>
+    </design>
+    <content>
+      <title>Energy Sector Use Cases</title>
+      <subtitle>High-impact personalization opportunities for utilities</subtitle>
+      
+      <icon_grid columns="2">
+        <item>
+          <icon>⚡</icon>
+          <heading color="#6C5CE7">Personalized Plan Recommendations</heading>
+          <text>Use behavioral + CRM data to recommend best-fit energy plans. Eco-conscious personas see green plans; cost-conscious see lowest rates with savings estimates.</text>
+        </item>
+        <item>
+          <icon>🔔</icon>
+          <heading color="#E17055">Proactive Outage Communication</heading>
+          <text>Detect user's service address, show personalized outage banner with restoration time if affected. Can significantly reduce call center volume during outages.</text>
+        </item>
+        <item>
+          <icon>📈</icon>
+          <heading color="#00CEC9">Cross-Sell Value-Added Services</heading>
+          <text>Identify high-propensity customers for solar, EV charging, smart thermostats using predictive models. Personalize homepage and dashboard to promote relevant services.</text>
+        </item>
+        <item>
+          <icon>📊</icon>
+          <heading color="#FDCB6E">Bill Explainer &amp; Usage Insights</heading>
+          <text>Personalized dashboard with contextual bill explainers based on usage anomalies. Compare to similar households. Reduces bill dispute calls.</text>
+        </item>
+      </icon_grid>
+    </content>
+    <footer>
+      <source>Source: E.ON (Adobe), SMUD (Sitecore) case studies</source>
+    </footer>
+  </slide>
+
+  <slide number="15" type="key_insight" template="key_insight_callout_box_v2">
+    <design>
+      <background_color>#1a1a2e</background_color>
+      <accent_color>#00CEC9</accent_color>
+      <text_color>#FFFFFF</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <icon>⚠️</icon>
+      <title color="#FDCB6E">Critical: Regulatory Compliance</title>
+      <main_text color="#FFFFFF">
+        Energy sector personalization must navigate both general privacy laws (GDPR, CCPA) and sector-specific regulations. Promotional personalization using utility customer data may require explicit opt-in consent.
+      </main_text>
+      
+      <supporting_metrics>
+        <metric>
+          <label>UK (Ofgem)</label>
+          <value color="#00CEC9">Explicit opt-in required for marketing</value>
+        </metric>
+        <metric>
+          <label>Australia (CDR)</label>
+          <value color="#00CEC9">Consumer data right consent framework</value>
+        </metric>
+        <metric>
+          <label>US (State PUCs)</label>
+          <value color="#00CEC9">Varies by state—no federal standard</value>
+        </metric>
+      </supporting_metrics>
+      
+      <callout_box style="warning" border_color="#FDCB6E">
+        <text>Consult legal counsel before implementing personalization using customer account data, particularly for cross-sell/marketing use cases.</text>
+      </callout_box>
+    </content>
+    <footer>
+      <source>Source: Ofgem ECO guidance, Australia CDR Rules, FERC</source>
+    </footer>
+  </slide>
+
+  <slide number="16" type="recommendations" template="recommendations_numbered_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#6C5CE7</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>centered_list</layout>
+    </design>
+    <content>
+      <title>Strategic Recommendations</title>
+      <subtitle>For your Builder.io CMS, CDP/CRM, and energy sector context</subtitle>
+      
+      <recommendation_list>
+        <recommendation priority="1" badge_color="#6C5CE7">
+          <heading>Prioritize Sitecore Personalize or Optimizely</heading>
+          <text>Best fit for composable/headless architecture with Builder.io integration. Sitecore offers native CDP + SMUD utility precedent; Optimizely offers experimentation strength + SDK flexibility.</text>
+        </recommendation>
+        <recommendation priority="2" badge_color="#00CEC9">
+          <heading>Implement Server-Side or Edge Decisioning</heading>
+          <text>Avoid client-side JavaScript flicker and Core Web Vitals degradation. Target sub-250ms latency at edge. Critical for performance-sensitive pages.</text>
+        </recommendation>
+        <recommendation priority="3" badge_color="#FDCB6E">
+          <heading>Follow Phased Implementation (Crawl-Walk-Run)</heading>
+          <text>Pilot with 2-3 high-traffic pages using rule-based personalization. Validate before scaling to AI/ML. De-risks investment and accelerates time-to-value.</text>
+        </recommendation>
+        <recommendation priority="4" badge_color="#E17055">
+          <heading>Conduct Regulatory Review Before Launch</heading>
+          <text>Energy sector faces unique data privacy constraints. Consult legal counsel on UK Ofgem, Australia CDR, and US state PUC requirements for promotional personalization.</text>
+        </recommendation>
+        <recommendation priority="5" badge_color="#28A745">
+          <heading>Plan for Emerging Trends (2026-2027)</heading>
+          <text>Edge decisioning becoming standard. First-party data strategies critical as third-party cookies deprecated. Monitor GenAI for content creation at scale.</text>
+        </recommendation>
+      </recommendation_list>
+    </content>
+    <footer>
+      <source>Source: McKinsey, BCG, vendor documentation synthesis</source>
+    </footer>
+  </slide>
+
+  <slide number="17" type="closing" template="closing_contact_v3">
+    <design>
+      <background_color>#6C5CE7</background_color>
+      <accent_color>#00CEC9</accent_color>
+      <text_color>#FFFFFF</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title color="#FFFFFF">Thank You</title>
+      <subtitle color="rgba(255,255,255,0.9)">Questions &amp; Discussion</subtitle>
+      <body color="rgba(255,255,255,0.7)">
+        Confidence Score: 85/100 | Research Period: 2024-2027
+      </body>
+    </content>
+  </slide>
+
+</presentation>
+```

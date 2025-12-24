@@ -1,0 +1,176 @@
+
+
+
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Gasoline vs Diesel: 2024 Snapshot</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        
+        .slide {
+            width: 1280px;
+            height: 720px;
+            background: #ffffff;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .slide-accent {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 8px;
+            background: linear-gradient(90deg, #0066CC 0%, #3399FF 100%);
+        }
+        
+        .slide-content {
+            padding: 40px;
+            height: calc(100% - 50px);
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .slide-header {
+            margin-bottom: 32px;
+        }
+        
+        .slide-title {
+            font-size: 34px;
+            font-weight: 700;
+            color: #1a1a2e;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 8px;
+        }
+        
+        .slide-title::before {
+            content: '';
+            width: 5px;
+            height: 34px;
+            background: linear-gradient(180deg, #0066CC 0%, #3399FF 100%);
+            border-radius: 3px;
+        }
+        
+        .slide-subtitle {
+            font-size: 18px;
+            color: #64748b;
+            margin-left: 19px;
+        }
+        
+        .comparison-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; flex: 1; }
+        
+        .comparison-item { border-radius: 16px; padding: 32px; display: flex; flex-direction: column; transition: all 0.3s ease; }
+        
+        .comparison-item:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08); }
+        
+        .item-header { font-size: 24px; font-weight: 700; margin-bottom: 24px; display: flex; align-items: center; gap: 12px; }
+        
+        .item-header.gasoline { color: #0066CC; }
+        
+        .item-header.diesel { color: #FF6B35; }
+        
+        .metric-block { margin-bottom: 28px; }
+        
+        .metric-value { font-size: 52px; font-weight: 800; line-height: 1; margin-bottom: 8px; }
+        
+        .metric-value.gasoline { color: #0066CC; }
+        
+        .metric-value.diesel { color: #FF6B35; }
+        
+        .metric-label { font-size: 14px; color: #64748b; font-weight: 500; }
+        
+        .details-list { display: flex; flex-direction: column; gap: 12px; }
+        
+        .detail-item { font-size: 14px; color: #374151; display: flex; align-items: flex-start; gap: 10px; line-height: 1.5; }
+        
+        .detail-item::before { content: '•'; color: #94a3b8; font-weight: 700; margin-top: -2px; }
+        
+        .slide-footer {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 50px;
+            padding: 0 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            
+            ;
+        }
+        
+        .footer-source { font-size: 11px; color: #94a3b8; }
+        
+        .footer-page { font-size: 11px; color: #94a3b8; }
+    </style>
+
+
+    <div class="slide">
+        <div class="slide-accent"></div>
+        
+        <div class="slide-content">
+            <div class="slide-header">
+                <h1 class="slide-title">Gasoline vs Diesel: 2024 Snapshot</h1>
+                <p class="slide-subtitle">Diesel leads in value despite near-equal volumes</p>
+            </div>
+            
+            <div class="comparison-grid">
+                <div class="comparison-item">
+                    <div class="item-header gasoline">
+                        <span style="font-size: 28px;">⛽</span>
+                        <span>Gasoline</span>
+                    </div>
+                    
+                    <div class="metric-block">
+                        <div class="metric-value gasoline">$1.76T</div>
+                        <div class="metric-label">Value (46.8% share)</div>
+                    </div>
+                    
+                    <div class="details-list">
+                        <div class="detail-item">1,581 billion liters volume</div>
+                        <div class="detail-item">$1.11/L average retail price</div>
+                        <div class="detail-item">48.5% of total volume</div>
+                        <div class="detail-item">Personal mobility dominant</div>
+                        <div class="detail-item">Higher retail channel share (&gt;95%)</div>
+                    </div>
+                </div>
+                
+                <div class="comparison-item">
+                    <div class="item-header diesel">
+                        <span style="font-size: 28px;">🛢️</span>
+                        <span>Diesel</span>
+                    </div>
+                    
+                    <div class="metric-block">
+                        <div class="metric-value diesel">$2.00T</div>
+                        <div class="metric-label">Value (53.2% share)</div>
+                    </div>
+                    
+                    <div class="details-list">
+                        <div class="detail-item">1,675 billion liters volume</div>
+                        <div class="detail-item">$1.19/L average retail price</div>
+                        <div class="detail-item">51.5% of total volume</div>
+                        <div class="detail-item">Commercial transport dominant</div>
+                        <div class="detail-item">Lower retail share (~85-92%)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="slide-footer">
+            <div class="footer-source">Source: OPEC ASB 2025, IEA End-Use Prices 2024</div>
+            <div class="footer-page">6 / 16</div>
+        </div>
+    </div>
+

@@ -1,0 +1,761 @@
+```xml
+<presentation>
+  <metadata>
+    <title>Global Retail Fuels Value Pool: Motor Gasoline and Diesel (2000-2050)</title>
+    <report_type>market_analysis</report_type>
+    <total_slides>16</total_slides>
+    <color_scheme>professional_blue</color_scheme>
+    <audience>executive</audience>
+    
+    <typography>
+      <font_family>Montserrat</font_family>
+      <title_hero>52</title_hero>
+      <title_slide>34</title_slide>
+      <title_section>44</title_section>
+      <subtitle>18</subtitle>
+      <body>15</body>
+      <body_large>17</body_large>
+      <bullet_text>15</bullet_text>
+      <label>12</label>
+      <caption>11</caption>
+      <footer>11</footer>
+      <metric_hero>72</metric_hero>
+      <metric_large>52</metric_large>
+      <metric_medium>38</metric_medium>
+      <metric_small>26</metric_small>
+      <callout_title>18</callout_title>
+      <callout_text>14</callout_text>
+    </typography>
+  </metadata>
+
+  <slide number="1" type="title" template="title_gradient_background_v4">
+    <design>
+      <background_color>#0A2540</background_color>
+      <accent_color>#00D4AA</accent_color>
+      <text_color>#FFFFFF</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title color="#FFFFFF">Global Retail Fuels Value Pool</title>
+      <subtitle color="rgba(255,255,255,0.85)">Motor Gasoline and Diesel Analysis (2000-2050)</subtitle>
+      <metadata_bar position="bottom">
+        <item>Research Period: 2000-2050</item>
+        <item>Report Date: December 18, 2025</item>
+        <item>Scope: Global Retail Sales</item>
+      </metadata_bar>
+    </content>
+  </slide>
+
+  <slide number="2" type="executive_summary" template="exec_summary_dashboard_v5">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0066CC</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <text_secondary_color>#4b5563</text_secondary_color>
+      <layout>grid</layout>
+    </design>
+    <content>
+      <title>Market at a Glance: The $3.76 Trillion Opportunity</title>
+      <subtitle>Key metrics defining the global retail fuels landscape</subtitle>
+      
+      <metric_grid columns="3">
+        <metric_highlight>
+          <value color="#0066CC">$3.76T</value>
+          <label>2024 Market Size</label>
+          <context>Up from $1.29T in 2000</context>
+        </metric_highlight>
+        <metric_highlight>
+          <value color="#00D4AA">$5.81T</value>
+          <label>2050 Forecast (STEPS)</label>
+          <context>+54% value growth</context>
+        </metric_highlight>
+        <metric_highlight>
+          <value color="#FF6B35">4.55%</value>
+          <label>Historical CAGR</label>
+          <context>2000-2024 period</context>
+        </metric_highlight>
+      </metric_grid>
+      
+      <callout_box style="warning" border_color="#FFC107">
+        <icon>⚠️</icon>
+        <title>Critical Inflection Point</title>
+        <text>Market peaked at $4.65T in 2022. Volumes projected to peak 2028-2030, then decline 18% by 2050 while prices drive continued value growth.</text>
+      </callout_box>
+    </content>
+    <footer>
+      <source>Source: OPEC ASB 2025, IEA World Energy Outlook 2024, US EIA</source>
+    </footer>
+  </slide>
+
+  <slide number="3" type="section_divider" template="section_divider_geometric_v2">
+    <design>
+      <background_color>#0066CC</background_color>
+      <accent_color>#00D4AA</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number color="rgba(255,255,255,0.2)">01</section_number>
+      <title color="#FFFFFF">Historical Performance</title>
+      <subtitle color="rgba(255,255,255,0.8)">24 Years of Market Evolution (2000-2024)</subtitle>
+    </content>
+  </slide>
+
+  <slide number="4" type="data_visualization" template="data_viz_annotated_v8">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0066CC</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title>Value Pool Trajectory: $1.29T to $3.76T</title>
+      <subtitle>Two major disruptions shaped the market's evolution</subtitle>
+      
+      <visualization type="line_chart" height="65%" width="95%">
+        <chart_config>
+          <chart_type>line</chart_type>
+          <x_axis>
+            <label>Year</label>
+            <type>time</type>
+          </x_axis>
+          <y_axis>
+            <label>Value (Trillion USD)</label>
+            <type>currency</type>
+            <format>$0.00T</format>
+          </y_axis>
+          <colors>
+            <primary>#0066CC</primary>
+          </colors>
+          <grid_lines>true</grid_lines>
+        </chart_config>
+        <data_series>
+          <series name="Total Value Pool" color="#0066CC">
+            <point x="2000" y="1.29"/>
+            <point x="2002" y="1.20"/>
+            <point x="2004" y="1.75"/>
+            <point x="2006" y="2.59"/>
+            <point x="2008" y="3.34" highlight="true"/>
+            <point x="2009" y="2.19"/>
+            <point x="2010" y="2.68"/>
+            <point x="2012" y="3.57"/>
+            <point x="2014" y="3.50"/>
+            <point x="2016" y="2.25"/>
+            <point x="2018" y="3.04"/>
+            <point x="2020" y="2.25" highlight="true"/>
+            <point x="2022" y="4.65" highlight="true"/>
+            <point x="2024" y="3.76"/>
+          </series>
+        </data_series>
+        <annotations>
+          <annotation x="2008" y="3.34" type="peak">Oil $147/bbl Peak</annotation>
+          <annotation x="2009" y="2.19" type="drop">Financial Crisis -34%</annotation>
+          <annotation x="2020" y="2.25" type="drop">COVID-19 -24%</annotation>
+          <annotation x="2022" y="4.65" type="peak">Post-Pandemic Spike</annotation>
+        </annotations>
+      </visualization>
+      
+      <key_insight position="bottom_right" style="badge">
+        <text>CAGR 4.55% driven primarily by price, not volume</text>
+      </key_insight>
+    </content>
+    <footer>
+      <source>Source: OPEC Annual Statistical Bulletin 2025, US EIA, IMF Exchange Rates</source>
+    </footer>
+  </slide>
+
+  <slide number="5" type="text_visual" template="text_visual_cards_v4">
+    <design>
+      <background_color>#F8F9FA</background_color>
+      <accent_color>#0066CC</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title>Four Distinct Growth Phases</title>
+      <subtitle>Understanding the market's cyclical nature</subtitle>
+      
+      <section position="left" width="50%">
+        <card_stack>
+          <card color="#0066CC">
+            <badge>2000-2008</badge>
+            <heading>Rapid Expansion</heading>
+            <text>12.6% CAGR fueled by emerging market GDP growth, crude oil rally ($25→$147/bbl), and limited EV competition. China and India vehicle fleets expanded dramatically.</text>
+          </card>
+          <card color="#28A745">
+            <badge>2009-2014</badge>
+            <heading>Recovery &amp; Volatility</heading>
+            <text>Post-financial crisis recovery with crude stabilizing at $90-110/bbl. Volume growth resumed in emerging markets while OECD volumes plateaued.</text>
+          </card>
+        </card_stack>
+      </section>
+      
+      <section position="right" width="50%">
+        <card_stack>
+          <card color="#FFC107">
+            <badge>2015-2019</badge>
+            <heading>Stabilization</heading>
+            <text>Oil price collapse compressed value pool. Volume grew at +1.0% CAGR but price moderation limited expansion. Pre-COVID peak reached $2.94T in 2019.</text>
+          </card>
+          <card color="#DC3545">
+            <badge>2020-2024</badge>
+            <heading>Disruption &amp; Reset</heading>
+            <text>Unprecedented -8.7% volume decline in 2020 followed by 2021-2022 recovery and historic price spike. 2024 represents normalization at new baseline.</text>
+          </card>
+        </card_stack>
+      </section>
+    </content>
+    <footer>
+      <source>Source: Analysis of OPEC ASB, IEA WEO historical data</source>
+    </footer>
+  </slide>
+
+  <slide number="6" type="comparison" template="comparison_versus_v5">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0066CC</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>split_vertical</layout>
+      <columns>2</columns>
+    </design>
+    <content>
+      <title>Gasoline vs Diesel: Product Split (2024)</title>
+      <subtitle>Diesel maintains slight dominance in value contribution</subtitle>
+      
+      <comparison_grid columns="2">
+        <item position="1">
+          <header color="#0066CC">⛽ Gasoline</header>
+          <metric>
+            <value color="#0066CC">$1.76T</value>
+            <label>Market Value</label>
+          </metric>
+          <details>
+            <point icon="chart">1,581 billion liters volume</point>
+            <point icon="trend_up">48.5% of total volume</point>
+            <point icon="money">$1.11/L average price</point>
+            <point icon="users">Personal mobility focus</point>
+            <point icon="insight">Share recovering post-2020 as personal travel rebounds faster than commercial</point>
+          </details>
+        </item>
+        <item position="2">
+          <header color="#FF6B35">🛢️ Diesel</header>
+          <metric>
+            <value color="#FF6B35">$2.00T</value>
+            <label>Market Value</label>
+          </metric>
+          <details>
+            <point icon="chart">1,675 billion liters volume</point>
+            <point icon="trend_up">51.5% of total volume</point>
+            <point icon="money">$1.19/L average price</point>
+            <point icon="users">Commercial transport focus</point>
+            <point icon="insight">Premium pricing reflects inelastic commercial demand and higher energy density</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+    <footer>
+      <source>Source: OPEC ASB 2025, IEA End-Use Prices 2024</source>
+    </footer>
+  </slide>
+
+  <slide number="7" type="data_visualization" template="data_viz_chart_left_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0066CC</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title>Volume vs Value: The Price Story</title>
+      <subtitle>22% volume growth vs 191% value growth (2000-2024)</subtitle>
+      
+      <section position="left" width="60%">
+        <visualization type="combo_chart" height="85%" width="100%">
+          <chart_config>
+            <chart_type>combo</chart_type>
+            <x_axis>
+              <label>Year</label>
+              <type>time</type>
+            </x_axis>
+            <y_axis>
+              <label>Volume (Trillion Liters)</label>
+              <type>numeric</type>
+            </y_axis>
+            <y_axis_secondary>
+              <label>Value (Trillion USD)</label>
+              <type>currency</type>
+            </y_axis_secondary>
+            <colors>
+              <primary>#0066CC</primary>
+              <secondary>#00D4AA</secondary>
+            </colors>
+          </chart_config>
+          <data_series>
+            <series name="Volume" color="#0066CC" type="bar">
+              <point x="2000" y="2.67"/>
+              <point x="2005" y="3.00"/>
+              <point x="2010" y="2.87"/>
+              <point x="2015" y="3.06"/>
+              <point x="2020" y="2.91"/>
+              <point x="2024" y="3.26"/>
+            </series>
+            <series name="Value" color="#00D4AA" type="line" axis="secondary">
+              <point x="2000" y="1.29"/>
+              <point x="2005" y="2.27"/>
+              <point x="2010" y="2.68"/>
+              <point x="2015" y="2.57"/>
+              <point x="2020" y="2.25"/>
+              <point x="2024" y="3.76"/>
+            </series>
+          </data_series>
+        </visualization>
+      </section>
+      
+      <section position="right" width="40%">
+        <callout_box style="info" border_color="#0066CC">
+          <icon>💡</icon>
+          <title>Key Insight</title>
+          <text>Volume CAGR of just 0.8% vs Value CAGR of 4.55% demonstrates price as the dominant value driver over the 24-year period.</text>
+        </callout_box>
+        
+        <bullet_points style="key_facts">
+          <point icon="trend_up">Global fleet doubled: 700M to 1.4B vehicles</point>
+          <point icon="chart">Efficiency gains offset fleet growth in OECD markets</point>
+          <point icon="globe">China, India drove 80%+ of incremental volume</point>
+          <point icon="lightbulb">30M EVs by 2024 displaced 1.3M bpd</point>
+        </bullet_points>
+      </section>
+    </content>
+    <footer>
+      <source>Source: OPEC ASB 2025, IEA Global EV Outlook 2025</source>
+    </footer>
+  </slide>
+
+  <slide number="8" type="section_divider" template="section_divider_minimal_v3">
+    <design>
+      <background_color>#1a1a2e</background_color>
+      <accent_color>#00D4AA</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number color="rgba(255,255,255,0.15)">02</section_number>
+      <title color="#FFFFFF">Forecast Scenarios</title>
+      <subtitle color="rgba(255,255,255,0.7)">Navigating Uncertainty (2025-2050)</subtitle>
+    </content>
+  </slide>
+
+  <slide number="9" type="data_visualization" template="data_viz_chart_hero_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0066CC</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title>Base Case Trajectory: STEPS Scenario</title>
+      <subtitle>Value grows 54% to $5.81T despite 18% volume decline by 2050</subtitle>
+      
+      <visualization type="area_chart" height="65%" width="95%">
+        <chart_config>
+          <chart_type>area</chart_type>
+          <x_axis>
+            <label>Year</label>
+            <type>time</type>
+          </x_axis>
+          <y_axis>
+            <label>Value (Trillion USD)</label>
+            <type>currency</type>
+            <format>$0.00T</format>
+          </y_axis>
+          <colors>
+            <primary>#0066CC</primary>
+          </colors>
+          <grid_lines>true</grid_lines>
+        </chart_config>
+        <data_series>
+          <series name="Value Pool (STEPS)" color="#0066CC">
+            <point x="2024" y="3.76" label="Current"/>
+            <point x="2025" y="3.88"/>
+            <point x="2030" y="4.42" label="+17.6%"/>
+            <point x="2035" y="4.64"/>
+            <point x="2040" y="4.89" label="+30.2%"/>
+            <point x="2045" y="5.33"/>
+            <point x="2050" y="5.81" label="+54.5%"/>
+          </series>
+        </data_series>
+        <annotations>
+          <annotation x="2030" type="milestone">Volume Peak ~3.3T Liters</annotation>
+          <annotation x="2035" type="event">Price becomes sole growth driver</annotation>
+        </annotations>
+      </visualization>
+      
+      <key_insight position="bottom_center" style="callout">
+        <text>Prices rise from $1.11/L to $2.14/L (gasoline) by 2050 — offsetting volume decline</text>
+      </key_insight>
+    </content>
+    <footer>
+      <source>Source: IEA World Energy Outlook 2024 STEPS, Price assumptions: 2% inflation + 0.5% real increase</source>
+    </footer>
+  </slide>
+
+  <slide number="10" type="comparison" template="comparison_four_column_v3">
+    <design>
+      <background_color>#F8F9FA</background_color>
+      <accent_color>#0066CC</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>multi_column</layout>
+      <columns>4</columns>
+    </design>
+    <content>
+      <title>2050 Scenario Spectrum: 21× Value Range</title>
+      <subtitle>From $0.38T (Net Zero) to $7.96T (OPEC) — profound uncertainty ahead</subtitle>
+      
+      <comparison_grid columns="4">
+        <item position="1">
+          <header color="#28A745">OPEC Main Case</header>
+          <metric>
+            <value color="#28A745">$7.96T</value>
+          </metric>
+          <details>
+            <point>3.90T liters volume</point>
+            <point>+104% vs 2024</point>
+            <point>Slow EV adoption assumed</point>
+            <point>Non-OECD demand surges</point>
+            <point>Fleet grows to 2.1B vehicles</point>
+          </details>
+        </item>
+        <item position="2" highlight="true">
+          <header color="#0066CC">IEA STEPS</header>
+          <badge>BASE CASE</badge>
+          <metric>
+            <value color="#0066CC">$5.81T</value>
+          </metric>
+          <details>
+            <point>2.65T liters volume</point>
+            <point>+54% vs 2024</point>
+            <point>Current policies path</point>
+            <point>Moderate EV growth</point>
+            <point>Price inflation sustains value</point>
+          </details>
+        </item>
+        <item position="3">
+          <header color="#FFC107">IEA APS</header>
+          <metric>
+            <value color="#FFC107">$2.80T</value>
+          </metric>
+          <details>
+            <point>1.49T liters volume</point>
+            <point>-25% vs 2024</point>
+            <point>Countries meet NDC pledges</point>
+            <point>70% EV sales by 2040</point>
+            <point>Demand destruction lowers prices</point>
+          </details>
+        </item>
+        <item position="4">
+          <header color="#DC3545">IEA Net Zero</header>
+          <metric>
+            <value color="#DC3545">$0.38T</value>
+          </metric>
+          <details>
+            <point>0.20T liters volume</point>
+            <point>-90% vs 2024</point>
+            <point>1.5°C pathway</point>
+            <point>Near-full electrification</point>
+            <point>Residual niche market only</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+    <footer>
+      <source>Source: IEA WEO 2024, OPEC World Oil Outlook 2025</source>
+    </footer>
+  </slide>
+
+  <slide number="11" type="data_visualization" template="data_viz_dual_chart_v4">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0066CC</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title>Scenario Divergence: Four Possible Futures</title>
+      <subtitle>Policy decisions in 2025-2035 will determine which path materializes</subtitle>
+      
+      <visualization type="line_chart" height="70%" width="95%">
+        <chart_config>
+          <chart_type>line</chart_type>
+          <x_axis>
+            <label>Year</label>
+            <type>time</type>
+          </x_axis>
+          <y_axis>
+            <label>Value Pool (Trillion USD)</label>
+            <type>currency</type>
+            <format>$0.0T</format>
+            <max>9</max>
+          </y_axis>
+          <colors>
+            <primary>#28A745</primary>
+            <secondary>#0066CC</secondary>
+            <tertiary>#FFC107</tertiary>
+            <quaternary>#DC3545</quaternary>
+          </colors>
+          <legend position="right">true</legend>
+          <grid_lines>true</grid_lines>
+        </chart_config>
+        <data_series>
+          <series name="OPEC Main" color="#28A745">
+            <point x="2024" y="3.76"/>
+            <point x="2030" y="5.02"/>
+            <point x="2040" y="6.84"/>
+            <point x="2050" y="7.96"/>
+          </series>
+          <series name="IEA STEPS" color="#0066CC">
+            <point x="2024" y="3.76"/>
+            <point x="2030" y="4.42"/>
+            <point x="2040" y="4.89"/>
+            <point x="2050" y="5.81"/>
+          </series>
+          <series name="IEA APS" color="#FFC107">
+            <point x="2024" y="3.76"/>
+            <point x="2030" y="3.98"/>
+            <point x="2040" y="3.32"/>
+            <point x="2050" y="2.80"/>
+          </series>
+          <series name="IEA NZE" color="#DC3545">
+            <point x="2024" y="3.76"/>
+            <point x="2030" y="3.14"/>
+            <point x="2040" y="1.46"/>
+            <point x="2050" y="0.38"/>
+          </series>
+        </data_series>
+      </visualization>
+    </content>
+    <footer>
+      <source>Source: IEA World Energy Outlook 2024, OPEC World Oil Outlook 2025</source>
+    </footer>
+  </slide>
+
+  <slide number="12" type="key_insight" template="key_insight_stat_prominent_v8">
+    <design>
+      <background_color>#0066CC</background_color>
+      <accent_color>#00D4AA</accent_color>
+      <text_color>#FFFFFF</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <icon>📊</icon>
+      <title color="#FFFFFF">The Volume-Price Decoupling</title>
+      <main_text color="rgba(255,255,255,0.9)">
+        Post-2030, value pool growth will be driven primarily by price increases rather than volume growth — a fundamental shift from the historical pattern that defined the industry for decades.
+      </main_text>
+      
+      <supporting_metrics>
+        <metric>
+          <label color="rgba(255,255,255,0.7)">Volume Change (2024-2050)</label>
+          <value color="#FF6B6B">-18%</value>
+        </metric>
+        <metric>
+          <label color="rgba(255,255,255,0.7)">Value Change (2024-2050)</label>
+          <value color="#00D4AA">+54%</value>
+        </metric>
+        <metric>
+          <label color="rgba(255,255,255,0.7)">Price Growth (Annual)</label>
+          <value color="#FFFFFF">+2.5%</value>
+        </metric>
+      </supporting_metrics>
+    </content>
+    <footer>
+      <source color="rgba(255,255,255,0.6)">Source: IEA STEPS Scenario Analysis</source>
+    </footer>
+  </slide>
+
+  <slide number="13" type="data_visualization" template="data_viz_chart_right_v3">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0066CC</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title>Product Mix Evolution: Gasoline Gains Share</title>
+      <subtitle>Diesel faces greater pressure from commercial electrification</subtitle>
+      
+      <section position="left" width="40%">
+        <bullet_points style="key_facts">
+          <point icon="trend_up">Gasoline share rises from 48.5% (2024) to 52% (2050)</point>
+          <point icon="trend_down">Diesel share falls from 51.5% (2024) to 48% (2050)</point>
+        </bullet_points>
+        
+        <callout_box style="info" border_color="#0066CC">
+          <icon>🔋</icon>
+          <title>Why the Shift?</title>
+          <text>Passenger EVs (primarily replacing gasoline cars) scale faster than commercial trucks. Battery limitations and charging infrastructure keep heavy-duty diesel viable longer, but hydrogen and alternative fuels begin displacing diesel in freight by 2040s.</text>
+        </callout_box>
+      </section>
+      
+      <section position="right" width="60%">
+        <visualization type="stacked_bar" height="85%" width="100%">
+          <chart_config>
+            <chart_type>stacked_bar</chart_type>
+            <x_axis>
+              <label>Year</label>
+              <type>category</type>
+            </x_axis>
+            <y_axis>
+              <label>Volume (Billion Liters)</label>
+              <type>numeric</type>
+            </y_axis>
+            <colors>
+              <primary>#0066CC</primary>
+              <secondary>#FF6B35</secondary>
+            </colors>
+            <legend position="top">true</legend>
+          </chart_config>
+          <data_series>
+            <series name="Gasoline" color="#0066CC">
+              <point x="2000" y="1278"/>
+              <point x="2010" y="1385"/>
+              <point x="2024" y="1581"/>
+              <point x="2030" y="1624"/>
+              <point x="2040" y="1447"/>
+              <point x="2050" y="1380"/>
+            </series>
+            <series name="Diesel" color="#FF6B35">
+              <point x="2000" y="1394"/>
+              <point x="2010" y="1480"/>
+              <point x="2024" y="1675"/>
+              <point x="2030" y="1677"/>
+              <point x="2040" y="1413"/>
+              <point x="2050" y="1274"/>
+            </series>
+          </data_series>
+        </visualization>
+      </section>
+    </content>
+    <footer>
+      <source>Source: IEA WEO 2024 STEPS, OPEC ASB 2025</source>
+    </footer>
+  </slide>
+
+  <slide number="14" type="table_data" template="table_highlight_v3">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0066CC</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title>Sensitivity Analysis: What Moves the Needle?</title>
+      <subtitle>Key variables impacting 2050 value pool (STEPS base: $5.81T)</subtitle>
+      
+      <data_table style="striped">
+        <columns>
+          <column width="30%" align="left">Variable</column>
+          <column width="25%" align="center">Base Assumption</column>
+          <column width="25%" align="center">±10% Impact</column>
+          <column width="20%" align="center">Sensitivity</column>
+        </columns>
+        <rows>
+          <row highlight="true">
+            <cell>Retail Price Growth</cell>
+            <cell>2.5%/year nominal</cell>
+            <cell>$4.9T - $6.8T</cell>
+            <cell>⬆️ HIGH (±17%)</cell>
+          </row>
+          <row>
+            <cell>EV Adoption Rate</cell>
+            <cell>40% sales share 2040</cell>
+            <cell>$5.2T - $6.4T</cell>
+            <cell>⬆️ HIGH (±10%)</cell>
+          </row>
+          <row>
+            <cell>Emerging Market GDP</cell>
+            <cell>4.5%/year growth</cell>
+            <cell>$5.4T - $6.2T</cell>
+            <cell>➡️ MEDIUM (±7%)</cell>
+          </row>
+          <row>
+            <cell>Fuel Efficiency Gains</cell>
+            <cell>1.0%/year improvement</cell>
+            <cell>$5.5T - $6.1T</cell>
+            <cell>➡️ MEDIUM (±5%)</cell>
+          </row>
+        </rows>
+      </data_table>
+      
+      <callout_box style="warning" border_color="#FFC107">
+        <icon>💡</icon>
+        <title>Strategic Implication</title>
+        <text>Price growth assumptions carry the highest sensitivity. Stakeholders should focus scenario planning on carbon pricing policy, taxation changes, and inflation trajectories rather than volume forecasts alone.</text>
+      </callout_box>
+    </content>
+    <footer>
+      <source>Source: Mordor Intelligence sensitivity analysis based on IEA STEPS inputs</source>
+    </footer>
+  </slide>
+
+  <slide number="15" type="takeaways" template="takeaways_cards_v3">
+    <design>
+      <background_color>#F8F9FA</background_color>
+      <accent_color>#0066CC</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>grid</layout>
+    </design>
+    <content>
+      <title>Strategic Implications for Stakeholders</title>
+      <subtitle>Navigating the transition: Four critical considerations</subtitle>
+      
+      <takeaway_list style="card_grid" columns="2">
+        <takeaway number="1">
+          <icon>📊</icon>
+          <heading color="#0066CC">Market Maturity Reached</heading>
+          <text>The retail fuels market has entered mature phase in OECD. Future growth concentrates in emerging markets (Asia-Pacific, Africa) until ~2030, then global decline begins. Strategic positioning must shift from growth capture to margin optimization.</text>
+        </takeaway>
+        <takeaway number="2">
+          <icon>💰</icon>
+          <heading color="#0066CC">Value Over Volume</heading>
+          <text>Post-2030, value pool growth will be driven entirely by price increases, not volume. This fundamental shift means profitability depends on pricing power, operational efficiency, and capturing margin as throughput declines per station.</text>
+        </takeaway>
+        <takeaway number="3">
+          <icon>🔄</icon>
+          <heading color="#0066CC">Product Mix Rebalancing</heading>
+          <text>Gasoline's share rises to 52% by 2050 as diesel faces commercial electrification pressure. Fuel retailers should anticipate changing product demand profiles and plan infrastructure accordingly for the transition period.</text>
+        </takeaway>
+        <takeaway number="4">
+          <icon>🌍</icon>
+          <heading color="#0066CC">Geographic Concentration Shift</heading>
+          <text>Emerging markets gain consumption share while developed markets retain price premiums through taxation. Two-track strategies needed: volume in growth markets, margin extraction in mature markets.</text>
+        </takeaway>
+      </takeaway_list>
+    </content>
+    <footer>
+      <source>Source: Strategic analysis based on IEA, OPEC scenario frameworks</source>
+    </footer>
+  </slide>
+
+  <slide number="16" type="closing" template="closing_contact_v2">
+    <design>
+      <background_color>#0A2540</background_color>
+      <accent_color>#00D4AA</accent_color>
+      <text_color>#FFFFFF</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title color="#FFFFFF">Questions &amp; Discussion</title>
+      <subtitle color="rgba(255,255,255,0.8)">Thank you for your attention</subtitle>
+      
+      <callout_box style="info" border_color="#00D4AA">
+        <text color="rgba(255,255,255,0.9)">Key Question: Not whether decline will occur, but when and how fast — and whether price growth can offset volume contraction.</text>
+      </callout_box>
+      
+      <metadata_bar position="bottom">
+        <item>Confidence: 75/100</item>
+        <item>Data Period: 2000-2050</item>
+        <item>Sources: IEA, OPEC, EIA</item>
+      </metadata_bar>
+    </content>
+  </slide>
+
+</presentation>
+```

@@ -1,0 +1,670 @@
+```xml
+<presentation>
+  <metadata>
+    <title>myRA AI Market Size Analysis: TAM, SAM, SOM</title>
+    <report_type>market_analysis</report_type>
+    <total_slides>16</total_slides>
+    <color_scheme>professional_blue</color_scheme>
+    <audience>executive</audience>
+    
+    <typography>
+      <font_family>Montserrat</font_family>
+      <title_hero>52</title_hero>
+      <title_slide>30</title_slide>
+      <title_section>42</title_section>
+      <subtitle>16</subtitle>
+      <body>13</body>
+      <body_large>15</body_large>
+      <bullet_text>13</bullet_text>
+      <label>11</label>
+      <caption>11</caption>
+      <footer>11</footer>
+      <metric_hero>68</metric_hero>
+      <metric_large>48</metric_large>
+      <metric_medium>32</metric_medium>
+      <metric_small>22</metric_small>
+      <callout_title>16</callout_title>
+      <callout_text>13</callout_text>
+    </typography>
+  </metadata>
+
+  <slide number="1" type="title" template="title_gradient_background_v4">
+    <design>
+      <background_color>#0A2540</background_color>
+      <accent_color>#00D4FF</accent_color>
+      <text_color>#FFFFFF</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title color="#FFFFFF">myRA AI Market Size Analysis</title>
+      <subtitle color="rgba(255,255,255,0.85)">TAM, SAM, SOM for AI-Powered Enterprise Research Platforms</subtitle>
+      <metadata_bar position="bottom">
+        <item>Research Period: 2025-2030</item>
+        <item>Geographic Scope: North America, Europe, Middle East</item>
+        <item>Report Date: December 7, 2025</item>
+      </metadata_bar>
+    </content>
+  </slide>
+
+  <slide number="2" type="executive_summary" template="exec_summary_three_metrics_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0066CC</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <text_secondary_color>#4b5563</text_secondary_color>
+      <layout>split_horizontal</layout>
+    </design>
+    <content>
+      <title>The $6.2B Market Opportunity</title>
+      <subtitle>AI-powered enterprise research platforms represent a rapidly expanding addressable market</subtitle>
+      
+      <section position="top" width="100%">
+        <metric_grid columns="3">
+          <metric_highlight>
+            <value color="#0066CC">$6.22B</value>
+            <label>TAM 2025</label>
+            <context>113,750 organizations (500+ employees)</context>
+          </metric_highlight>
+          <metric_highlight>
+            <value color="#00A86B">$2.57B</value>
+            <label>SAM 2025</label>
+            <context>47,685 addressable organizations</context>
+          </metric_highlight>
+          <metric_highlight>
+            <value color="#FF6B35">$85.7M</value>
+            <label>SOM Year 3</label>
+            <context>1,590 customers at 3.3% market share</context>
+          </metric_highlight>
+        </metric_grid>
+      </section>
+      
+      <section position="bottom" width="100%">
+        <bullet_points style="key_facts">
+          <point icon="trend_up">TAM growing at 10.9% CAGR to reach $10.44B by 2030</point>
+          <point icon="chart">SAM expanding at 24.1% CAGR as AI adoption accelerates across enterprises</point>
+          <point icon="target">SOM scalable to $255M by 2030 with expanded go-to-market capacity</point>
+        </bullet_points>
+      </section>
+    </content>
+    <footer>
+      <source>Source: OPEC ASB, IMF WEO, Eurostat, Statistics Canada, AlphaSense disclosures</source>
+    </footer>
+  </slide>
+
+  <slide number="3" type="section_divider" template="section_divider_accent_v1">
+    <design>
+      <background_color>#0066CC</background_color>
+      <text_color>#FFFFFF</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number color="rgba(255,255,255,0.3)">01</section_number>
+      <title color="#FFFFFF">Market Structure</title>
+      <subtitle color="rgba(255,255,255,0.8)">Understanding the $6B+ enterprise research platform ecosystem</subtitle>
+    </content>
+  </slide>
+
+  <slide number="4" type="text_visual" template="text_visual_split_accent_v3">
+    <design>
+      <background_color>#F8FAFC</background_color>
+      <accent_color>#0066CC</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title>Two-Category Market Structure</title>
+      
+      <section position="left" width="50%">
+        <callout_box style="info" border_color="#0066CC">
+          <icon>🤖</icon>
+          <title>AI-Native Research Platforms</title>
+          <text>$500M-1B visible market led by AlphaSense ($500M+ ARR, 6,500 customers). Multi-agent AI, expert networks, and NLP deliver faster, broader research capabilities than traditional methods.</text>
+        </callout_box>
+        
+        <bullet_points style="default">
+          <point icon="star">AlphaSense: 88% S&P 100 penetration</point>
+          <point icon="users">Average ACV: ~$77K implied</point>
+          <point icon="trend_up">Rapidly displacing traditional research spend</point>
+        </bullet_points>
+      </section>
+      
+      <section position="right" width="50%">
+        <callout_box style="warning" border_color="#FF6B35">
+          <icon>📊</icon>
+          <title>Traditional Market Research</title>
+          <text>$5-6B market dominated by Gartner Research ($5.1B), Forrester ($433M), and IDC. Analyst-curated insights and sector reports via subscription models.</text>
+        </callout_box>
+        
+        <bullet_points style="default">
+          <point icon="money">Gartner: $5.1B revenue (FY2024)</point>
+          <point icon="clock">Slower delivery vs AI platforms</point>
+          <point icon="insight">Budget reallocation opportunity for myRA</point>
+        </bullet_points>
+      </section>
+    </content>
+    <footer>
+      <source>Source: AlphaSense press release Oct 2025; Gartner 10-K FY2024; Forrester FY2024 results</source>
+    </footer>
+  </slide>
+
+  <slide number="5" type="data_visualization" template="data_viz_chart_left_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0066CC</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title>TAM Geographic Distribution</title>
+      <subtitle>North America leads with 56% of the $6.22B total addressable market</subtitle>
+      
+      <section position="left" width="60%">
+        <visualization type="bar_chart" height="85%" width="100%">
+          <chart_config>
+            <chart_type>bar</chart_type>
+            <x_axis>
+              <label>Region</label>
+              <type>category</type>
+            </x_axis>
+            <y_axis>
+              <label>TAM (USD Billions)</label>
+              <type>numeric</type>
+              <format>$0.00B</format>
+            </y_axis>
+            <colors>
+              <primary>#0066CC</primary>
+              <secondary>#00A86B</secondary>
+              <tertiary>#FF6B35</tertiary>
+            </colors>
+            <legend position="none">false</legend>
+          </chart_config>
+          <data_series>
+            <series name="TAM" color="#0066CC">
+              <point x="North America" y="3.50" label="$3.50B"/>
+              <point x="Europe" y="2.52" label="$2.52B"/>
+              <point x="Middle East" y="0.20" label="$0.20B"/>
+            </series>
+          </data_series>
+        </visualization>
+      </section>
+      
+      <section position="right" width="40%">
+        <bullet_points style="icon_bullets">
+          <point icon="globe">
+            <heading>North America (56%)</heading>
+            <text>64,700 organizations; highest Fortune 500 concentration and PE/VC hub density</text>
+          </point>
+          <point icon="globe">
+            <heading>Europe (41%)</heading>
+            <text>45,800 organizations; strong consulting presence across UK, Germany, France</text>
+          </point>
+          <point icon="globe">
+            <heading>Middle East (3%)</heading>
+            <text>3,250 organizations; emerging market with rapid digital transformation</text>
+          </point>
+        </bullet_points>
+      </section>
+    </content>
+    <footer>
+      <source>Source: Statistics Canada, UK ONS, IMF WEO, GDP-based scaling estimates</source>
+    </footer>
+  </slide>
+
+  <slide number="6" type="data_visualization" template="data_viz_chart_hero_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0066CC</accent_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title>TAM by Customer Segment</title>
+      <subtitle>Corporates dominate volume (86%) while consulting/PE command premium ACVs</subtitle>
+      
+      <visualization type="pie_chart" height="70%" width="85%" position="center">
+        <chart_config>
+          <chart_type>donut</chart_type>
+          <colors>
+            <primary>#0066CC</primary>
+            <secondary>#00A86B</secondary>
+            <tertiary>#FF6B35</tertiary>
+            <quaternary>#FFC107</quaternary>
+          </colors>
+          <legend position="right">true</legend>
+        </chart_config>
+        <data_series>
+          <series name="TAM Value Share">
+            <point x="Corporates" y="4940" label="$4.94B (79%)"/>
+            <point x="Banks/Financial Services" y="802" label="$802M (13%)"/>
+            <point x="Consulting Firms" y="243" label="$243M (4%)"/>
+            <point x="Other/Govt Contractors" y="190" label="$190M (3%)"/>
+            <point x="PE/VC Firms" y="49" label="$49M (1%)"/>
+          </series>
+        </data_series>
+      </visualization>
+      
+      <key_insight position="bottom_center" style="badge">
+        <text>Premium segments (Consulting, PE/VC) represent &lt;2% of volume but command $185K-425K ACVs</text>
+      </key_insight>
+    </content>
+    <footer>
+      <source>Source: FEACO, Invest Europe, FDIC, ECB, industry registries</source>
+    </footer>
+  </slide>
+
+  <slide number="7" type="comparison" template="comparison_card_grid_v4">
+    <design>
+      <background_color>#F8FAFC</background_color>
+      <accent_color>#0066CC</accent_color>
+      <layout>grid</layout>
+      <columns>2</columns>
+    </design>
+    <content>
+      <title>Segment ACV Analysis</title>
+      <subtitle>Significant heterogeneity in pricing power across customer segments</subtitle>
+      
+      <comparison_grid columns="2">
+        <item position="1">
+          <header color="#6366F1">Premium Segments</header>
+          <icon_grid columns="1">
+            <item>
+              <icon>💼</icon>
+              <heading>Consulting Firms</heading>
+              <text>$185K mid-market / $425K enterprise ACV. Research platforms are revenue-enabling tools for client deliverables and thought leadership. 25-60 seats typical.</text>
+            </item>
+            <item>
+              <icon>💰</icon>
+              <heading>PE/VC Firms</heading>
+              <text>$165K mid-market / $380K enterprise ACV. Deal-driven usage for due diligence and portfolio monitoring. 22-55 seats among investment professionals.</text>
+            </item>
+          </icon_grid>
+        </item>
+        <item position="2">
+          <header color="#10B981">Volume Segments</header>
+          <icon_grid columns="1">
+            <item>
+              <icon>🏢</icon>
+              <heading>Corporates</heading>
+              <text>$42K mid-market / $135K enterprise ACV. Function-specific deployment in strategy, corp dev, product management. 6-20 seats. Budget-conscious buyers.</text>
+            </item>
+            <item>
+              <icon>🏦</icon>
+              <heading>Banks/Financial Services</heading>
+              <text>$68K mid-market / $195K enterprise ACV. Front-office deployment for IB, equity research, credit analysis. 15-45 seats with compliance requirements.</text>
+            </item>
+          </icon_grid>
+        </item>
+      </comparison_grid>
+    </content>
+    <footer>
+      <source>Source: myRA pricing tiers extrapolated with SaaS volume discounting curves</source>
+    </footer>
+  </slide>
+
+  <slide number="8" type="section_divider" template="section_divider_minimal_v2">
+    <design>
+      <background_color>#1F2937</background_color>
+      <text_color>#F9FAFB</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number color="rgba(255,255,255,0.2)">02</section_number>
+      <title color="#FFFFFF">SAM & SOM Analysis</title>
+      <subtitle color="rgba(255,255,255,0.7)">From total market to serviceable and obtainable opportunity</subtitle>
+    </content>
+  </slide>
+
+  <slide number="9" type="process_flow" template="process_horizontal_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0066CC</accent_color>
+      <layout>horizontal</layout>
+    </design>
+    <content>
+      <title>SAM Filtering Methodology</title>
+      <subtitle>Three critical filters reduce TAM to serviceable addressable market</subtitle>
+      
+      <process_steps direction="horizontal" connector="arrow">
+        <step number="1" color="#0066CC">
+          <icon>🔍</icon>
+          <title>Research Function</title>
+          <description>Mid-market: 45% prevalence | Enterprise: 85% prevalence</description>
+          <metric>55,365 orgs pass</metric>
+        </step>
+        <step number="2" color="#00A86B">
+          <icon>🤖</icon>
+          <title>AI Readiness</title>
+          <description>NA: 75% | EU: 70% | ME: 60% adoption readiness</description>
+          <metric>~40,000 orgs pass</metric>
+        </step>
+        <step number="3" color="#FF6B35">
+          <icon>💵</icon>
+          <title>Budget Threshold</title>
+          <description>$40K+ research budget for minimum viable deployment</description>
+          <metric>47,685 final SAM</metric>
+        </step>
+      </process_steps>
+      
+      <callout_box style="info" border_color="#0066CC">
+        <text>SAM represents 41.3% of TAM universe: organizations with research functions, AI readiness, and sufficient budget</text>
+      </callout_box>
+    </content>
+    <footer>
+      <source>Source: Eurostat AI survey, McKinsey State of AI 2024, US Census BTOS</source>
+    </footer>
+  </slide>
+
+  <slide number="10" type="data_visualization" template="data_viz_dual_chart_v4">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0066CC</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title>TAM to SAM Conversion by Segment</title>
+      <subtitle>Consulting/PE show highest addressability (85-90%); Corporates lowest (30%)</subtitle>
+      
+      <visualization type="bar_chart" height="80%" width="100%">
+        <chart_config>
+          <chart_type>bar</chart_type>
+          <x_axis>
+            <label>Segment</label>
+            <type>category</type>
+          </x_axis>
+          <y_axis>
+            <label>Value (USD Millions)</label>
+            <type>numeric</type>
+            <format>$0M</format>
+          </y_axis>
+          <colors>
+            <primary>#0066CC</primary>
+            <secondary>#00A86B</secondary>
+          </colors>
+          <legend position="top">true</legend>
+        </chart_config>
+        <data_series>
+          <series name="TAM" color="#0066CC">
+            <point x="Consulting" y="243"/>
+            <point x="PE/VC" y="49"/>
+            <point x="Corporates" y="4940"/>
+            <point x="Banks/FI" y="802"/>
+            <point x="Other" y="190"/>
+          </series>
+          <series name="SAM" color="#00A86B">
+            <point x="Consulting" y="218"/>
+            <point x="PE/VC" y="44"/>
+            <point x="Corporates" y="2051"/>
+            <point x="Banks/FI" y="422"/>
+            <point x="Other" y="32"/>
+          </series>
+        </data_series>
+      </visualization>
+    </content>
+    <footer>
+      <source>Source: Segment filtering analysis based on research function prevalence and AI readiness by segment</source>
+    </footer>
+  </slide>
+
+  <slide number="11" type="table_data" template="table_clean_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0066CC</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title>SOM Calculation: Dual Validation</title>
+      <subtitle>Three independent methods converge on $75-95M range for Year 3 target</subtitle>
+      
+      <data_table style="striped">
+        <columns>
+          <column width="35%" align="left">Validation Method</column>
+          <column width="20%" align="center">SOM Value</column>
+          <column width="45%" align="left">Approach</column>
+        </columns>
+        <rows>
+          <row>
+            <cell>Market Share (3.3% of SAM)</cell>
+            <cell>$85.7M</cell>
+            <cell>Top-down competitive positioning vs AlphaSense 19.5%</cell>
+          </row>
+          <row>
+            <cell>GTM Capacity Model</cell>
+            <cell>$75-95M</cell>
+            <cell>20 AEs × $750K quota × 75% attainment + expansion</cell>
+          </row>
+          <row highlight="true">
+            <cell>Customer Count Model</cell>
+            <cell>$86.3M</cell>
+            <cell>1,590 customers × $54K avg ACV (pipeline-based)</cell>
+          </row>
+          <row>
+            <cell><strong>SOM Consensus</strong></cell>
+            <cell><strong>$85.7M</strong></cell>
+            <cell>Validated across all three methods</cell>
+          </row>
+        </rows>
+      </data_table>
+      
+      <callout_box style="success" border_color="#00A86B">
+        <text>Strong convergence across methods provides high confidence in Year 3 target achievability with 20 fully ramped AEs and 75% quota attainment</text>
+      </callout_box>
+    </content>
+    <footer>
+      <source>Source: KBCM &amp; Sapphire 2024 SaaS Survey; Salesforce Ventures 2024 Enterprise GTM Report</source>
+    </footer>
+  </slide>
+
+  <slide number="12" type="data_visualization" template="data_viz_annotated_v8">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0066CC</accent_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title>5-Year Market Evolution (2025-2030)</title>
+      <subtitle>SAM expands 3x faster than TAM as AI adoption accelerates</subtitle>
+      
+      <visualization type="line_chart" height="75%" width="95%">
+        <chart_config>
+          <chart_type>line</chart_type>
+          <x_axis>
+            <label>Year</label>
+            <type>time</type>
+          </x_axis>
+          <y_axis>
+            <label>Market Size (USD Billions)</label>
+            <type>numeric</type>
+            <format>$0.0B</format>
+          </y_axis>
+          <colors>
+            <primary>#0066CC</primary>
+            <secondary>#00A86B</secondary>
+            <tertiary>#FF6B35</tertiary>
+          </colors>
+          <legend position="top">true</legend>
+          <grid_lines>true</grid_lines>
+        </chart_config>
+        <data_series>
+          <series name="TAM" color="#0066CC" type="line">
+            <point x="2025" y="6.22"/>
+            <point x="2026" y="6.85"/>
+            <point x="2027" y="7.58"/>
+            <point x="2028" y="8.42"/>
+            <point x="2029" y="9.37"/>
+            <point x="2030" y="10.44" label="$10.44B"/>
+          </series>
+          <series name="SAM" color="#00A86B" type="line">
+            <point x="2025" y="2.57"/>
+            <point x="2026" y="3.15"/>
+            <point x="2027" y="3.92"/>
+            <point x="2028" y="4.90"/>
+            <point x="2029" y="6.10"/>
+            <point x="2030" y="7.56" label="$7.56B"/>
+          </series>
+          <series name="SOM" color="#FF6B35" type="line">
+            <point x="2025" y="0.026"/>
+            <point x="2026" y="0.048"/>
+            <point x="2027" y="0.086"/>
+            <point x="2028" y="0.122"/>
+            <point x="2029" y="0.180"/>
+            <point x="2030" y="0.255" label="$255M"/>
+          </series>
+        </data_series>
+        <annotations>
+          <annotation x="2027" y="3.92" type="milestone">Year 3 Target: $86M SOM</annotation>
+          <annotation x="2030" type="vertical_line" color="#00A86B">SAM reaches 72% of TAM</annotation>
+        </annotations>
+      </visualization>
+    </content>
+    <footer>
+      <source>Source: IMF GDP forecasts, Eurostat/McKinsey AI adoption trajectories, SaaS pricing benchmarks</source>
+    </footer>
+  </slide>
+
+  <slide number="13" type="key_insight" template="key_insight_split_metrics_v4">
+    <design>
+      <background_color>#EFF6FF</background_color>
+      <accent_color>#0066CC</accent_color>
+      <text_color>#1E3A5F</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <icon>📈</icon>
+      <title color="#0066CC">SAM Expansion: The Key Growth Driver</title>
+      <main_text>
+        SAM is expanding faster (24.1% CAGR) than any single player can capture, creating substantial white space for new entrants like myRA to scale without fully displacing incumbents. AI adoption readiness grows from 72% to 90% by 2030.
+      </main_text>
+      <supporting_metrics>
+        <metric>
+          <label>TAM CAGR (2025-2030)</label>
+          <value color="#0066CC">10.9%</value>
+        </metric>
+        <metric>
+          <label>SAM CAGR (2025-2030)</label>
+          <value color="#00A86B">24.1%</value>
+        </metric>
+        <metric>
+          <label>SOM CAGR (2025-2030)</label>
+          <value color="#FF6B35">58.3%</value>
+        </metric>
+      </supporting_metrics>
+    </content>
+  </slide>
+
+  <slide number="14" type="comparison" template="comparison_four_column_v3">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0066CC</accent_color>
+      <layout>multi_column</layout>
+      <columns>4</columns>
+    </design>
+    <content>
+      <title>Primary Growth Drivers</title>
+      <subtitle>Four forces accelerating market expansion through 2030</subtitle>
+      
+      <comparison_grid columns="4">
+        <item position="1">
+          <icon>🤖</icon>
+          <header color="#0066CC">AI Adoption</header>
+          <details>
+            <point>Eurostat: 41.2% large EU enterprises using AI (2024)</point>
+            <point>20-30pp increase expected by 2030</point>
+            <point>Expands SAM from $2.6B to $7.6B</point>
+          </details>
+        </item>
+        <item position="2">
+          <icon>🔄</icon>
+          <header color="#00A86B">Budget Reallocation</header>
+          <details>
+            <point>AI platforms offer 2-5x faster research at 50-70% cost</point>
+            <point>Gartner/Forrester subs ($50-150K) shifting to AI</point>
+            <point>Generational shift favors AI tools</point>
+          </details>
+        </item>
+        <item position="3">
+          <icon>📊</icon>
+          <header color="#FF6B35">Research Proliferation</header>
+          <details>
+            <point>Mid-market establishing dedicated research functions</point>
+            <point>Prevalence grows 45% to 63% by 2030</point>
+            <point>Data-driven decision mandate accelerating</point>
+          </details>
+        </item>
+        <item position="4">
+          <icon>⚡</icon>
+          <header color="#8B5CF6">GenAI Infrastructure</header>
+          <details>
+            <point>$643.9B GenAI spend in 2025 (+76.4% YoY)</point>
+            <point>Projected to exceed $1T by 2027</point>
+            <point>Infrastructure enables app layer adoption</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+    <footer>
+      <source>Source: Eurostat, Gartner GenAI forecast March 2025, IDC AI infrastructure report</source>
+    </footer>
+  </slide>
+
+  <slide number="15" type="recommendations" template="recommendations_priority_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0066CC</accent_color>
+      <layout>centered_list</layout>
+    </design>
+    <content>
+      <title>Strategic Implications for myRA</title>
+      <subtitle>Key actions to capture the $85.7M Year 3 opportunity</subtitle>
+      
+      <recommendation_list>
+        <recommendation priority="1" badge_color="#DC3545">
+          <heading>Prioritize Premium Segments First</heading>
+          <text>Target consulting and PE/VC firms for high ACVs ($185K-425K) and faster sales cycles. These segments show 85-90% TAM-to-SAM conversion with near-universal research functions.</text>
+        </recommendation>
+        <recommendation priority="2" badge_color="#FF6B35">
+          <heading>Scale GTM to 20 AEs by Year 3</heading>
+          <text>SOM of $85.7M requires 20 fully ramped Account Executives at $750K quota with 75% attainment. Build pipeline coverage for 6-month enterprise sales cycles.</text>
+        </recommendation>
+        <recommendation priority="3" badge_color="#FFC107">
+          <heading>Differentiate on Expert Validation</heading>
+          <text>AlphaSense has 10+ year head start with 88% S&P 100 penetration. myRA must demonstrate superior expert-in-the-loop validation and speed-to-insight advantage.</text>
+        </recommendation>
+        <recommendation priority="4" badge_color="#00A86B">
+          <heading>Develop PLG Motion for Mid-Market</heading>
+          <text>Corporates represent 79% of TAM value but require different GTM. Product-led growth with self-serve activation can efficiently capture 86% of organization volume.</text>
+        </recommendation>
+      </recommendation_list>
+    </content>
+    <footer>
+      <source>Source: Competitive analysis and GTM capacity modeling</source>
+    </footer>
+  </slide>
+
+  <slide number="16" type="closing" template="closing_contact_v2">
+    <design>
+      <background_color>#0A2540</background_color>
+      <accent_color>#00D4FF</accent_color>
+      <text_color>#FFFFFF</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title color="#FFFFFF">Market Opportunity Summary</title>
+      <metric_grid columns="3">
+        <metric_highlight>
+          <value color="#00D4FF">$6.2B</value>
+          <label color="rgba(255,255,255,0.8)">TAM 2025</label>
+        </metric_highlight>
+        <metric_highlight>
+          <value color="#00D4FF">$10.4B</value>
+          <label color="rgba(255,255,255,0.8)">TAM 2030</label>
+        </metric_highlight>
+        <metric_highlight>
+          <value color="#00D4FF">$255M</value>
+          <label color="rgba(255,255,255,0.8)">SOM 2030</label>
+        </metric_highlight>
+      </metric_grid>
+      <subtitle color="rgba(255,255,255,0.85)">AI-powered enterprise research platforms represent a compelling growth opportunity with 24.1% SAM CAGR</subtitle>
+      <body color="rgba(255,255,255,0.7)">Confidence Score: 64/100 | Suitable for strategic planning and investment evaluation</body>
+    </content>
+  </slide>
+
+</presentation>
+```

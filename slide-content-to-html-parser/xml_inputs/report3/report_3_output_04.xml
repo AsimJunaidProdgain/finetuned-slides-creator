@@ -1,0 +1,743 @@
+```xml
+<presentation>
+  <metadata>
+    <title>Global Base Oil Market Analysis: Trade Flows, Competition & Industry Outlook</title>
+    <report_type>market_analysis</report_type>
+    <total_slides>16</total_slides>
+    <color_scheme>professional_blue</color_scheme>
+    <audience>executive</audience>
+    
+    <typography>
+      <font_family>Montserrat</font_family>
+      <title_hero>52</title_hero>
+      <title_slide>30</title_slide>
+      <title_section>38</title_section>
+      <subtitle>16</subtitle>
+      <body>13</body>
+      <body_large>15</body_large>
+      <bullet_text>13</bullet_text>
+      <label>11</label>
+      <caption>11</caption>
+      <footer>11</footer>
+      <metric_hero>60</metric_hero>
+      <metric_large>44</metric_large>
+      <metric_medium>32</metric_medium>
+      <metric_small>22</metric_small>
+      <callout_title>16</callout_title>
+      <callout_text>13</callout_text>
+    </typography>
+  </metadata>
+
+  <slide number="1" type="title" template="title_gradient_background_v4">
+    <design>
+      <background_color>#1a365d</background_color>
+      <accent_color>#60A5FA</accent_color>
+      <text_color>#FFFFFF</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title color="#FFFFFF">Global Base Oil Market Analysis</title>
+      <subtitle color="rgba(255,255,255,0.85)">Trade Flows, Competition & Industry Outlook</subtitle>
+      <metadata_bar position="bottom">
+        <item>Research Period: 2020–2025 YTD | Forecast 2025–2030</item>
+        <item>Report Date: December 17, 2025</item>
+      </metadata_bar>
+    </content>
+  </slide>
+
+  <slide number="2" type="executive_summary" template="exec_summary_dashboard_v5">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E40AF</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <text_secondary_color>#4b5563</text_secondary_color>
+      <layout>grid</layout>
+    </design>
+    <content>
+      <title>Executive Summary</title>
+      <subtitle>Structural transformation amid oversupply and demand headwinds</subtitle>
+      
+      <metric_grid columns="3">
+        <metric_card>
+          <value color="#1E40AF">~30 MMTPA</value>
+          <label>Global Demand (2024)</label>
+          <context>Plateauing through 2030</context>
+        </metric_card>
+        <metric_card>
+          <value color="#DC2626">~60 MMTPA</value>
+          <label>Global Capacity</label>
+          <context>2× demand = persistent oversupply</context>
+        </metric_card>
+        <metric_card>
+          <value color="#059669">12.1M bbl</value>
+          <label>U.S. Q1 2024 Exports</label>
+          <context>+32% vs Q1 2022</context>
+        </metric_card>
+      </metric_grid>
+      
+      <bullet_points style="key_facts">
+        <point icon="trend_up">U.S.→Mexico is #1 corridor: 1.9M barrels in March 2024 alone</point>
+        <point icon="alert">EV displacement: 1.3 mb/d in 2024 (+30% YoY), projected 5+ mb/d by 2030</point>
+        <point icon="insight">20 MMTPA Group II/III added since 2011 vs only 5 MMTPA Group I closures</point>
+        <point icon="warning">Red Sea disruptions adding 10-15 days to voyage times</point>
+      </bullet_points>
+    </content>
+    <footer>
+      <source>Source: IEA, Lubes'n'Greases, ICIS, Argus</source>
+    </footer>
+  </slide>
+
+  <slide number="3" type="section_divider" template="section_divider_accent_v1">
+    <design>
+      <background_color>#1E40AF</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number color="#FFFFFF" opacity="0.25">01</section_number>
+      <title color="#FFFFFF">Global Market Overview</title>
+      <subtitle color="rgba(255,255,255,0.75)">Market size, segmentation & regional dynamics</subtitle>
+    </content>
+  </slide>
+
+  <slide number="4" type="data_visualization" template="data_viz_chart_callout_v5">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E40AF</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title>Market Structure: Demand vs. Capacity Imbalance</title>
+      <subtitle>Persistent oversupply with ~50% capacity utilization globally</subtitle>
+      
+      <visualization type="bar_chart" height="65%" width="85%">
+        <chart_config>
+          <chart_type>bar</chart_type>
+          <x_axis>
+            <label>Category</label>
+            <type>category</type>
+          </x_axis>
+          <y_axis>
+            <label>MMTPA</label>
+            <type>numeric</type>
+            <format>0</format>
+          </y_axis>
+          <colors>
+            <primary>#1E40AF</primary>
+            <secondary>#DC2626</secondary>
+          </colors>
+          <legend position="top">true</legend>
+        </chart_config>
+        <data_series>
+          <series name="Volume (MMTPA)" color="#1E40AF">
+            <point x="Global Demand" y="30"/>
+            <point x="Global Capacity" y="60"/>
+            <point x="Group II/III Added (since 2011)" y="20"/>
+            <point x="Group I Closed (since 2011)" y="5"/>
+          </series>
+        </data_series>
+        <annotations>
+          <annotation x="Global Capacity" type="milestone">2× Demand = Oversupply</annotation>
+        </annotations>
+      </visualization>
+      
+      <key_insight position="bottom_right" style="callout">
+        <text>Net +15 MMTPA capacity surplus created since 2011</text>
+      </key_insight>
+    </content>
+    <footer>
+      <source>Source: Argus analyst commentary, Lubes'n'Greases EMEA</source>
+    </footer>
+  </slide>
+
+  <slide number="5" type="comparison" template="comparison_feature_matrix_v9">
+    <design>
+      <background_color>#F8FAFC</background_color>
+      <accent_color>#1E40AF</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>multi_column</layout>
+      <columns>4</columns>
+    </design>
+    <content>
+      <title>API Group Segmentation</title>
+      <subtitle>Performance characteristics driving Group II/III migration</subtitle>
+      
+      <comparison_grid columns="4">
+        <item position="1">
+          <header color="#6B7280">Group I</header>
+          <badge color="#EF4444">Declining</badge>
+          <details>
+            <point>Solvent-refined</point>
+            <point>Saturates &lt;90%</point>
+            <point>Sulfur &gt;0.03%</point>
+            <point>VI 80-120</point>
+            <point>Industrial apps, emerging markets</point>
+            <point>Limited spot supply in 2024</point>
+          </details>
+        </item>
+        <item position="2">
+          <header color="#1E40AF">Group II</header>
+          <badge color="#F59E0B">Mainstream</badge>
+          <details>
+            <point>Hydroprocessed</point>
+            <point>Saturates &gt;90%</point>
+            <point>Sulfur &lt;0.03%</point>
+            <point>VI 80-120</point>
+            <point>Largest capacity segment</point>
+            <point>Margin pressure from oversupply</point>
+          </details>
+        </item>
+        <item position="3" highlight="true">
+          <header color="#059669">Group III</header>
+          <badge color="#10B981">Growing</badge>
+          <details>
+            <point>Severely hydroprocessed</point>
+            <point>Saturates &gt;90%</point>
+            <point>Sulfur &lt;0.03%</point>
+            <point>VI ≥120</point>
+            <point>High-performance applications</point>
+            <point>U.S. prices fell below Asia in 2024</point>
+          </details>
+        </item>
+        <item position="4">
+          <header color="#7C3AED">Group IV (PAO)</header>
+          <badge color="#8B5CF6">Niche</badge>
+          <details>
+            <point>Synthetic (chemical synthesis)</point>
+            <point>Extreme-temp applications</point>
+            <point>High-performance lubricants</point>
+            <point>Limited trade data</point>
+            <point>Often classified as chemicals</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+    <footer>
+      <source>Source: API classification standards, ICIS, ACEA 2023 sequences</source>
+    </footer>
+  </slide>
+
+  <slide number="6" type="text_visual" template="text_visual_icon_grid_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E40AF</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title>Regional Demand Dynamics</title>
+      <subtitle>Asia-Pacific dominates consumption; U.S. pivots to exports</subtitle>
+      
+      <section position="left" width="55%">
+        <icon_grid columns="2">
+          <item>
+            <icon>🌏</icon>
+            <heading>Asia-Pacific</heading>
+            <text>Largest consuming region. China demand plateauing; India a growth market but facing margin compression as rupee weakens and Asian export prices rise.</text>
+          </item>
+          <item>
+            <icon>🇺🇸</icon>
+            <heading>North America</heading>
+            <text>U.S. domestic demand down 5% YoY (Q3 2023), offset by record exports. Mexico receives 40-50% of U.S. base oil exports.</text>
+          </item>
+          <item>
+            <icon>🇪🇺</icon>
+            <heading>Europe</heading>
+            <text>Net importer post-Russia sanctions. Re-refined base oil (RRBO) growing: ~0.68 MMTPA produced in 2019 (~8% of virgin output).</text>
+          </item>
+          <item>
+            <icon>🏜️</icon>
+            <heading>Middle East</heading>
+            <text>Major exporter leveraging low-cost feedstock. Saudi Aramco network (~6 MMTPA) positions region as global leader.</text>
+          </item>
+        </icon_grid>
+      </section>
+      
+      <section position="right" width="45%">
+        <callout_box style="info" border_color="#1E40AF">
+          <icon>📊</icon>
+          <title>India Import Challenge</title>
+          <text>Import costs escalated in 2024 as Asian export prices increased and the rupee weakened, compressing blender margins significantly.</text>
+        </callout_box>
+        <callout_box style="warning" border_color="#F59E0B">
+          <icon>⚠️</icon>
+          <title>European Supply Shift</title>
+          <text>Russian sanctions curtailed traditional supply. Increased dependence on Middle East and U.S. Gulf Coast at higher freight costs.</text>
+        </callout_box>
+      </section>
+    </content>
+    <footer>
+      <source>Source: ICIS, Lubes'n'Greases, EU Commission COM(2023) 670</source>
+    </footer>
+  </slide>
+
+  <slide number="7" type="section_divider" template="section_divider_diagonal_v3">
+    <design>
+      <background_color>#0F172A</background_color>
+      <accent_color>#60A5FA</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number color="#60A5FA" opacity="0.4">02</section_number>
+      <title color="#FFFFFF">Trade Flow Analysis</title>
+      <subtitle color="rgba(255,255,255,0.7)">Top corridors, volumes & net positions</subtitle>
+    </content>
+  </slide>
+
+  <slide number="8" type="table_data" template="table_highlight_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E40AF</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title>Top 10 Bilateral Trade Corridors (2024)</title>
+      <subtitle>U.S. dominates export rankings; Mexico is largest single importer</subtitle>
+      
+      <data_table style="striped">
+        <columns>
+          <column width="8%" align="center">Rank</column>
+          <column width="35%" align="left">Corridor</column>
+          <column width="22%" align="right">Volume (M bbl/yr)</column>
+          <column width="22%" align="right">Value ($M/yr)</column>
+          <column width="13%" align="center">Confidence</column>
+        </columns>
+        <rows>
+          <row highlight="true">
+            <cell>1</cell>
+            <cell>United States → Mexico</cell>
+            <cell>20-23</cell>
+            <cell>2,600-3,000</cell>
+            <cell>Medium</cell>
+          </row>
+          <row>
+            <cell>2</cell>
+            <cell>Saudi Arabia/UAE → India</cell>
+            <cell>8-12</cell>
+            <cell>1,100-1,400</cell>
+            <cell>Low-Med</cell>
+          </row>
+          <row>
+            <cell>3</cell>
+            <cell>United States → Brazil</cell>
+            <cell>4-5</cell>
+            <cell>550-650</cell>
+            <cell>Medium</cell>
+          </row>
+          <row>
+            <cell>4</cell>
+            <cell>South Korea → Asia-Pacific</cell>
+            <cell>3-4</cell>
+            <cell>450-550</cell>
+            <cell>Medium</cell>
+          </row>
+          <row>
+            <cell>5</cell>
+            <cell>Singapore → Asia</cell>
+            <cell>2-3</cell>
+            <cell>350-400</cell>
+            <cell>Low-Med</cell>
+          </row>
+          <row>
+            <cell>6</cell>
+            <cell>United States → Canada</cell>
+            <cell>~3</cell>
+            <cell>400-450</cell>
+            <cell>Medium</cell>
+          </row>
+          <row>
+            <cell>7</cell>
+            <cell>Saudi/UAE → ARA Hub (EU)</cell>
+            <cell>2-3</cell>
+            <cell>325-375</cell>
+            <cell>Low-Med</cell>
+          </row>
+          <row>
+            <cell>8</cell>
+            <cell>United States → India</cell>
+            <cell>~2</cell>
+            <cell>275-325</cell>
+            <cell>Medium</cell>
+          </row>
+          <row>
+            <cell>9</cell>
+            <cell>United States → UAE</cell>
+            <cell>~1.5</cell>
+            <cell>200-225</cell>
+            <cell>Medium</cell>
+          </row>
+          <row>
+            <cell>10</cell>
+            <cell>United States → Israel/Colombia</cell>
+            <cell>1.5-2</cell>
+            <cell>225-275</cell>
+            <cell>Medium</cell>
+          </row>
+        </rows>
+      </data_table>
+    </content>
+    <footer>
+      <source>Source: U.S. EIA export data, Lubes'n'Greases, industry synthesis. Note: UN Comtrade HS sub-code data unavailable.</source>
+    </footer>
+  </slide>
+
+  <slide number="9" type="data_visualization" template="data_viz_dual_chart_v4">
+    <design>
+      <background_color>#F8FAFC</background_color>
+      <accent_color>#059669</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title>Net Import/Export Positions (2024 Estimates)</title>
+      <subtitle>U.S. and Middle East are dominant exporters; Mexico and India largest importers</subtitle>
+      
+      <section position="left" width="50%">
+        <visualization type="bar_chart" height="80%" width="100%">
+          <chart_config>
+            <chart_type>bar</chart_type>
+            <x_axis>
+              <label>Net Exporters</label>
+              <type>category</type>
+            </x_axis>
+            <y_axis>
+              <label>Million Barrels (Annual)</label>
+              <type>numeric</type>
+            </y_axis>
+            <colors>
+              <primary>#059669</primary>
+            </colors>
+          </chart_config>
+          <data_series>
+            <series name="Net Exports" color="#059669">
+              <point x="United States" y="45" label="+40-50M"/>
+              <point x="Middle East" y="25" label="+20-30M"/>
+              <point x="South Korea" y="10" label="+8-12M"/>
+            </series>
+          </data_series>
+        </visualization>
+      </section>
+      
+      <section position="right" width="50%">
+        <visualization type="bar_chart" height="80%" width="100%">
+          <chart_config>
+            <chart_type>bar</chart_type>
+            <x_axis>
+              <label>Net Importers</label>
+              <type>category</type>
+            </x_axis>
+            <y_axis>
+              <label>Million Barrels (Annual)</label>
+              <type>numeric</type>
+            </y_axis>
+            <colors>
+              <primary>#DC2626</primary>
+            </colors>
+          </chart_config>
+          <data_series>
+            <series name="Net Imports" color="#DC2626">
+              <point x="Mexico" y="22.5" label="-20-25M"/>
+              <point x="India" y="17.5" label="-15-20M"/>
+              <point x="Europe (EU-27)" y="12.5" label="-10-15M"/>
+              <point x="Brazil" y="6" label="-5-7M"/>
+            </series>
+          </data_series>
+        </visualization>
+      </section>
+    </content>
+    <footer>
+      <source>Source: U.S. EIA, regional capacity analysis, industry estimates</source>
+    </footer>
+  </slide>
+
+  <slide number="10" type="section_divider" template="section_divider_minimal_v2">
+    <design>
+      <background_color>#059669</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number color="#FFFFFF" opacity="0.3">03</section_number>
+      <title color="#FFFFFF">Competitive Landscape</title>
+      <subtitle color="rgba(255,255,255,0.8)">Top 10 global producers & market positioning</subtitle>
+    </content>
+  </slide>
+
+  <slide number="11" type="table_data" template="table_clean_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E40AF</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title>Top 10 Global Base Oil Producers (2024-2025)</title>
+      <subtitle>Market shares estimated via capacity-utilization proxy (sales volumes not disclosed)</subtitle>
+      
+      <data_table style="bordered">
+        <columns>
+          <column width="6%" align="center">Rank</column>
+          <column width="28%" align="left">Company</column>
+          <column width="18%" align="center">Capacity (MMTPA)</column>
+          <column width="18%" align="center">Est. Share</column>
+          <column width="30%" align="left">Key Facilities</column>
+        </columns>
+        <rows>
+          <row highlight="true">
+            <cell>1</cell>
+            <cell>Saudi Aramco Network</cell>
+            <cell>~6.0</cell>
+            <cell>10-12%</cell>
+            <cell>Yanbu, Jeddah, Port Arthur, Ulsan</cell>
+          </row>
+          <row>
+            <cell>2</cell>
+            <cell>ExxonMobil</cell>
+            <cell>~4.5</cell>
+            <cell>8-10%</cell>
+            <cell>Singapore, Rotterdam, Baytown</cell>
+          </row>
+          <row>
+            <cell>3</cell>
+            <cell>SK Enmove</cell>
+            <cell>~3.5 (est.)</cell>
+            <cell>6-8%</cell>
+            <cell>Ulsan, China, Indonesia, Spain</cell>
+          </row>
+          <row>
+            <cell>4</cell>
+            <cell>Chevron</cell>
+            <cell>~2.5</cell>
+            <cell>5-6%</cell>
+            <cell>Pascagoula, Porvoo (Finland)</cell>
+          </row>
+          <row>
+            <cell>5</cell>
+            <cell>GS Caltex</cell>
+            <cell>~1.8 (est.)</cell>
+            <cell>3-4%</cell>
+            <cell>South Korea</cell>
+          </row>
+          <row>
+            <cell>6</cell>
+            <cell>ADNOC (ADbase)</cell>
+            <cell>0.6</cell>
+            <cell>2-3%</cell>
+            <cell>Ruwais (UAE)</cell>
+          </row>
+          <row>
+            <cell>7-10</cell>
+            <cell>Regional Players*</cell>
+            <cell>~5-7 combined</cell>
+            <cell>10-15%</cell>
+            <cell>Europe, China, Qatar</cell>
+          </row>
+        </rows>
+      </data_table>
+      
+      <callout_box style="info" border_color="#6B7280">
+        <text>*Regional players include: Neste/Bapco, QatarEnergy/Shell GTL, Repsol, MOL, PKN Orlen, PetroChina, Sinopec. Top 10 represent ~55-70% of global market.</text>
+      </callout_box>
+    </content>
+    <footer>
+      <source>Source: Company disclosures, investor presentations, industry analysis. Confidence: Medium for capacity, Low-Medium for shares.</source>
+    </footer>
+  </slide>
+
+  <slide number="12" type="section_divider" template="section_divider_boxed_v4">
+    <design>
+      <background_color>#DC2626</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number color="#FFFFFF" opacity="0.25">04</section_number>
+      <title color="#FFFFFF">Industry Threats</title>
+      <subtitle color="rgba(255,255,255,0.85)">Six critical challenges to market profitability</subtitle>
+    </content>
+  </slide>
+
+  <slide number="13" type="text_visual" template="text_visual_cards_v3">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#DC2626</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>grid</layout>
+    </design>
+    <content>
+      <title>Six Critical Industry Threats</title>
+      <subtitle>Structural challenges threatening profitability and market stability</subtitle>
+      
+      <icon_grid columns="3">
+        <item>
+          <icon>⚡</icon>
+          <heading color="#DC2626">1. EV Demand Erosion</heading>
+          <text>EVs displaced 1.3 mb/d of oil in 2024 (+30% YoY). Projected 5+ mb/d by 2030. Light-duty vehicles drive 80% of displacement, directly eroding lubricant requirements.</text>
+        </item>
+        <item>
+          <icon>📉</icon>
+          <heading color="#DC2626">2. Structural Oversupply</heading>
+          <text>~60 MMTPA capacity vs ~30 MMTPA demand. Group III U.S. prices collapsed 50-65¢/gal in 2024, falling below Asian benchmarks for first time.</text>
+        </item>
+        <item>
+          <icon>🌍</icon>
+          <heading color="#DC2626">3. Geopolitical Disruptions</heading>
+          <text>Red Sea Houthi attacks force Cape of Good Hope routing, adding 10-15 days and inflating freight. Druzhba pipeline bombed 5 times. Russia sanctions permanent.</text>
+        </item>
+        <item>
+          <icon>🚢</icon>
+          <heading color="#DC2626">4. Logistics Fragility</heading>
+          <text>Panama Canal drought reduced slots to 20/day. VLGC rates spiked to $250/MT (Sept 2023). Rhine low-water incidents disrupt European barge transport.</text>
+        </item>
+        <item>
+          <icon>♻️</icon>
+          <heading color="#DC2626">5. Regulatory Pressure</heading>
+          <text>EU mandates prioritize re-refined base oils. Targets: 80-95% waste oil collection, 70-85% regeneration by 2030. RRBO share growing from 8% (2019) baseline.</text>
+        </item>
+        <item>
+          <icon>📋</icon>
+          <heading color="#DC2626">6. Specification Tightening</heading>
+          <text>ACEA 2023, API SP, ATIEL Code push Group II/III adoption. Low NOACK, high VI requirements disadvantage Group I. Structural migration accelerating.</text>
+        </item>
+      </icon_grid>
+    </content>
+    <footer>
+      <source>Source: IEA Global EV Outlook 2025, ICIS, EU Waste Framework Directive, EIA, ACEA</source>
+    </footer>
+  </slide>
+
+  <slide number="14" type="key_insight" template="key_insight_stat_prominent_v8">
+    <design>
+      <background_color>#FEF3C7</background_color>
+      <accent_color>#D97706</accent_color>
+      <text_color>#78350F</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <icon>⚠️</icon>
+      <title color="#92400E">Critical Pricing Signal</title>
+      <main_text color="#78350F">
+        In 2024, U.S. Group III 4 cSt prices fell below Asian benchmarks for the first time in history—an unprecedented reversal signaling severe oversupply and margin compression across the industry.
+      </main_text>
+      <supporting_metrics>
+        <metric>
+          <label>U.S. Group III Price Cuts (2024 YTD)</label>
+          <value color="#DC2626">50-65¢/gal</value>
+        </metric>
+        <metric>
+          <label>Spot Price Decline</label>
+          <value color="#DC2626">~15%</value>
+        </metric>
+        <metric>
+          <label>Oversupply Likely to Persist</label>
+          <value color="#D97706">Into 3rd Year (2025)</value>
+        </metric>
+      </supporting_metrics>
+    </content>
+    <footer>
+      <source>Source: ICIS Americas Outlook 2025</source>
+    </footer>
+  </slide>
+
+  <slide number="15" type="comparison" template="comparison_table_style_v6">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E40AF</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>multi_column</layout>
+      <columns>3</columns>
+    </design>
+    <content>
+      <title>2025-2030 Outlook: Three Scenarios</title>
+      <subtitle>Profound uncertainty in demand trajectory and trade flow evolution</subtitle>
+      
+      <comparison_grid columns="3">
+        <item position="1">
+          <header color="#DC2626">Conservative</header>
+          <metric>
+            <value color="#DC2626">27-29 MMTPA</value>
+            <label>2030 Demand</label>
+          </metric>
+          <details>
+            <point>CAGR: -0.5% to -1.0%</point>
+            <point>Faster EV adoption (NZE scenario)</point>
+            <point>U.S. exports plateau 2027-2030</point>
+            <point>India imports: 18-22M bbl</point>
+            <point>EU RRBO share: 15-18%</point>
+            <point>Freight volatility persists</point>
+          </details>
+        </item>
+        <item position="2" highlight="true">
+          <header color="#1E40AF">Base Case</header>
+          <badge color="#1E40AF">MOST LIKELY</badge>
+          <metric>
+            <value color="#1E40AF">30-32 MMTPA</value>
+            <label>2030 Demand</label>
+          </metric>
+          <details>
+            <point>CAGR: 0% to +1.0%</point>
+            <point>STEPS scenario EV penetration</point>
+            <point>U.S. exports: 48-55M bbl</point>
+            <point>India imports: 22-28M bbl</point>
+            <point>EU RRBO share: 12-15%</point>
+            <point>Luberef Group III by 2028</point>
+          </details>
+        </item>
+        <item position="3">
+          <header color="#059669">Aggressive</header>
+          <metric>
+            <value color="#059669">32-34 MMTPA</value>
+            <label>2030 Demand</label>
+          </metric>
+          <details>
+            <point>CAGR: +1.0% to +1.5%</point>
+            <point>Slower EV adoption in EM</point>
+            <point>U.S. exports: 55-65M bbl</point>
+            <point>India imports: 30-35M bbl</point>
+            <point>EU RRBO share: 10-12%</point>
+            <point>Africa growth +10-15% CAGR</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+    <footer>
+      <source>Source: IEA scenarios, IMF/WB macro projections, industry capacity analysis</source>
+    </footer>
+  </slide>
+
+  <slide number="16" type="takeaways" template="takeaways_priority_v9">
+    <design>
+      <background_color>#F8FAFC</background_color>
+      <accent_color>#1E40AF</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>centered_list</layout>
+    </design>
+    <content>
+      <title>Strategic Implications & Key Takeaways</title>
+      <subtitle>Critical considerations for market participants</subtitle>
+      
+      <takeaway_list style="numbered_highlights">
+        <takeaway number="1" icon="📊">
+          <heading color="#1E40AF">Demand Plateau is Real</heading>
+          <text>Global base oil demand has structurally plateaued at ~30 MMTPA. EV displacement is accelerating, not a future concern—1.3 mb/d displaced in 2024 alone. Light-duty automotive base oil demand will decline 10-15% by 2030.</text>
+        </takeaway>
+        <takeaway number="2" icon="🇺🇸">
+          <heading color="#1E40AF">U.S. Export Dominance Continues</heading>
+          <text>U.S.→Mexico remains the #1 global corridor. Expect continued U.S. leadership with diversification toward Latin America (Brazil, Colombia) and India as these markets grow import dependence.</text>
+        </takeaway>
+        <takeaway number="3" icon="🏭">
+          <heading color="#1E40AF">Middle East Upgrading to Compete</heading>
+          <text>Luberef Yanbu Group III targeting 2028 positions Saudi Aramco to compete directly with U.S. and Asian Group III suppliers. ExxonMobil Singapore expansion (Aug 2025) adds pressure.</text>
+        </takeaway>
+        <takeaway number="4" icon="⚠️">
+          <heading color="#1E40AF">Margin Compression is Structural</heading>
+          <text>2× capacity vs demand is permanent. Expect continued pricing pressure, especially in Group III. Winners will be lowest-cost producers with integrated feedstock advantage and diversified export markets.</text>
+        </takeaway>
+      </takeaway_list>
+    </content>
+    <footer>
+      <source>Source: Synthesis of IEA, ICIS, Argus, company disclosures | Research Confidence: 72/100</source>
+    </footer>
+  </slide>
+
+</presentation>
+```

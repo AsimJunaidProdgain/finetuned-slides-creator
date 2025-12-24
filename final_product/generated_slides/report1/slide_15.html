@@ -1,0 +1,159 @@
+
+
+
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Strategic Implications</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .slide {
+            width: 1280px;
+            height: 720px;
+            background: #ffffff;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .slide-accent {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 8px;
+            background: linear-gradient(90deg, #0066CC 0%, #3399FF 100%);
+        }
+
+        .slide-content {
+            padding: 40px 53px 25px 53px;
+            height: calc(100% - 50px);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .slide-header {
+            margin-bottom: 32px;
+            text-align: center;
+        }
+
+        .slide-title {
+            font-size: 34px;
+            font-weight: 700;
+            color: #1a1a2e;
+            margin-bottom: 8px;
+        }
+
+        .slide-subtitle {
+            font-size: 18px;
+            color: #64748b;
+            font-weight: 400;
+        }
+
+        .takeaway-list { display: flex; flex-direction: column; gap: 20px; max-width: 1100px; margin: 0 auto; width: 100%; }
+
+        .takeaway-item { display: flex; align-items: flex-start; gap: 20px; padding: 24px 28px; border-radius: 12px; transition: all 0.2s ease; }
+
+        .takeaway-item:hover { border-color: #0066CC; box-shadow: 0 4px 12px rgba(0, 102, 204, 0.08); }
+
+        .takeaway-number { width: 48px; height: 48px; border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; position: relative; }
+
+        .takeaway-number::after { content: ''; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 36px; height: 36px; border-radius: 8px; }
+
+        .takeaway-number span { position: relative; font-size: 20px; font-weight: 700; color: #0066CC; z-index: 1; }
+
+        .takeaway-icon { width: 48px; height: 48px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 24px; flex-shrink: 0; }
+
+        .takeaway-content { flex: 1; }
+
+        .takeaway-heading { font-size: 18px; font-weight: 700; color: #0066CC; margin-bottom: 6px; }
+
+        .takeaway-text { font-size: 14px; line-height: 1.6; color: #4b5563; }
+
+        .slide-footer {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 50px;
+            padding: 0 53px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            
+            ;
+            font-size: 11px;
+            color: #94a3b8;
+        }
+    </style>
+
+
+    <div class="slide">
+        <div class="slide-accent"></div>
+        
+        <div class="slide-content">
+            <div class="slide-header">
+                <h1 class="slide-title">Strategic Implications</h1>
+                <p class="slide-subtitle">Key considerations for stakeholders across the fuels value chain</p>
+            </div>
+            
+            <div class="takeaway-list">
+                <div class="takeaway-item">
+                    <div class="takeaway-number">
+                        <span>1</span>
+                    </div>
+                    <div class="takeaway-icon">🏭</div>
+                    <div class="takeaway-content">
+                        <h3 class="takeaway-heading">Market Maturity in OECD</h3>
+                        <p class="takeaway-text">Developed economies have entered mature phase with flat-to-declining volumes. Future growth concentrated in emerging markets (Asia-Pacific, Africa) until ~2030, after which global decline begins.</p>
+                    </div>
+                </div>
+                
+                <div class="takeaway-item">
+                    <div class="takeaway-number">
+                        <span>2</span>
+                    </div>
+                    <div class="takeaway-icon">💰</div>
+                    <div class="takeaway-content">
+                        <h3 class="takeaway-heading">Volume-Price Decoupling</h3>
+                        <p class="takeaway-text">Post-2030, value growth will be price-driven. Retailers must optimize margins as throughput declines. Governments face fuel tax revenue challenges as volumes fall but prices rise.</p>
+                    </div>
+                </div>
+                
+                <div class="takeaway-item">
+                    <div class="takeaway-number">
+                        <span>3</span>
+                    </div>
+                    <div class="takeaway-icon">⚡</div>
+                    <div class="takeaway-content">
+                        <h3 class="takeaway-heading">Product Mix Shift</h3>
+                        <p class="takeaway-text">Gasoline share rises from 48.5% to 52% by 2050 as diesel faces greater pressure from commercial EVs and alternative fuels (hydrogen, LNG) in road freight applications.</p>
+                    </div>
+                </div>
+                
+                <div class="takeaway-item">
+                    <div class="takeaway-number">
+                        <span>4</span>
+                    </div>
+                    <div class="takeaway-icon">🌍</div>
+                    <div class="takeaway-content">
+                        <h3 class="takeaway-heading">Geographic Rebalancing</h3>
+                        <p class="takeaway-text">Emerging markets gain consumption share while developed markets maintain higher per-liter pricing due to taxation and carbon pricing. Asia-Pacific remains growth engine through late 2020s.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="slide-footer">
+            <div class="footer-source">Source: Analysis based on IEA, OPEC data</div>
+        </div>
+    </div>
+

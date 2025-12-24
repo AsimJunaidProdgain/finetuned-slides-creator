@@ -1,0 +1,148 @@
+
+
+
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Key Volume Drivers</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .slide {
+            width: 1280px;
+            height: 720px;
+            ;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .slide-accent {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 8px;
+            background: linear-gradient(90deg, #0066CC 0%, #3399FF 100%);
+        }
+
+        .slide-content {
+            padding: 40px;
+            height: calc(100% - 50px);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .slide-header {
+            margin-bottom: 32px;
+        }
+
+        .slide-title {
+            font-size: 34px;
+            font-weight: 700;
+            color: #1a1a2e;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 8px;
+        }
+
+        .slide-title::before {
+            content: '';
+            width: 5px;
+            height: 34px;
+            background: linear-gradient(180deg, #0066CC 0%, #3399FF 100%);
+            border-radius: 3px;
+        }
+
+        .slide-subtitle {
+            font-size: 18px;
+            color: #64748b;
+            margin-left: 19px;
+        }
+
+        .icon-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; flex: 1; }
+
+        .grid-item { border-radius: 12px; padding: 28px; transition: all 0.3s ease; position: relative; overflow: hidden; }
+
+        .grid-item::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; opacity: 0; transition: opacity 0.3s ease; }
+
+        .grid-item:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+
+        .grid-item:hover::before { opacity: 1; }
+
+        .item-icon { font-size: 48px; margin-bottom: 16px; display: block; }
+
+        .item-heading { font-size: 18px; font-weight: 700; color: #1a1a2e; margin-bottom: 10px; }
+
+        .item-text { font-size: 14px; line-height: 1.6; color: #4b5563; }
+
+        .slide-footer {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 50px;
+            padding: 0 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            
+            background: #ffffff;
+        }
+
+        .footer-source { font-size: 11px; color: #94a3b8; }
+
+        .footer-page { font-size: 11px; color: #94a3b8; }
+    </style>
+
+
+    <div class="slide">
+        <div class="slide-accent"></div>
+        
+        <div class="slide-content">
+            <div class="slide-header">
+                <h1 class="slide-title">Key Volume Drivers (2000-2024)</h1>
+                <p class="slide-subtitle">What fueled 22% cumulative volume growth?</p>
+            </div>
+            
+            <div class="icon-grid">
+                <div class="grid-item">
+                    <span class="item-icon">🚗</span>
+                    <h3 class="item-heading">Fleet Expansion</h3>
+                    <p class="item-text">Global passenger vehicles doubled from ~700M to ~1.4B. Commercial vehicles grew from 200M to 380M. China alone added 314M vehicles; India added 190M.</p>
+                </div>
+                
+                <div class="grid-item">
+                    <span class="item-icon">📈</span>
+                    <h3 class="item-heading">Economic Growth</h3>
+                    <p class="item-text">Strong GDP-fuel demand correlation (elasticity 0.6-0.8). Emerging markets drove incremental demand while OECD volumes plateaued after 2007.</p>
+                </div>
+                
+                <div class="grid-item">
+                    <span class="item-icon">⚡</span>
+                    <h3 class="item-heading">Efficiency Gains</h3>
+                    <p class="item-text">OECD vehicle efficiency improved ~25%, partially offsetting fleet growth. China implemented aggressive CAFC standards post-2012. EU CO₂ standards tightened.</p>
+                </div>
+                
+                <div class="grid-item">
+                    <span class="item-icon">🔋</span>
+                    <h3 class="item-heading">EV Adoption (post-2015)</h3>
+                    <p class="item-text">Global EV fleet reached ~30M by 2024, displacing ~1.3M bpd gasoline equivalent. Impact concentrated in China (60%), Europe (25%), USA (10%).</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="slide-footer">
+            <div class="footer-source">Source: IEA Global EV Outlook 2025, IEA WEO</div>
+            <div class="footer-page">8 / 16</div>
+        </div>
+    </div>
+

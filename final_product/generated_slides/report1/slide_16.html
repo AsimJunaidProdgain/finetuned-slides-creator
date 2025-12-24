@@ -1,0 +1,147 @@
+
+
+
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Questions?</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .slide {
+            width: 1280px;
+            height: 720px;
+            ;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .slide-content {
+            padding: 40px;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .main-title {
+            font-size: 52px;
+            font-weight: 700;
+            color: #FFFFFF;
+            margin-bottom: 16px;
+            letter-spacing: -0.5px;
+        }
+
+        .subtitle {
+            font-size: 18px;
+            font-weight: 400;
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 60px;
+        }
+
+        .callout-box { border-radius: 16px; padding: 32px 48px; max-width: 800px; width: 100%; margin-bottom: 80px; backdrop-filter: blur(10px); }
+
+        .callout-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: #FFFFFF;
+            margin-bottom: 12px;
+        }
+
+        .callout-text {
+            font-size: 14px;
+            line-height: 1.6;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .metadata-bar {
+            position: absolute;
+            bottom: 40px;
+            left: 40px;
+            right: 40px;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+        }
+
+        .metadata-item {
+            font-size: 11px;
+            color: rgba(255, 255, 255, 0.6);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .metadata-item::before {
+            content: '';
+            width: 4px;
+            height: 4px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.4);
+            display: inline-block;
+        }
+
+        .decorative-gradient {
+            position: absolute;
+            top: -200px;
+            right: -200px;
+            width: 600px;
+            height: 600px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(79, 138, 217, 0.15) 0%, transparent 70%);
+        }
+
+        .decorative-gradient-2 {
+            position: absolute;
+            bottom: -150px;
+            left: -150px;
+            width: 400px;
+            height: 400px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(79, 138, 217, 0.1) 0%, transparent 70%);
+        }
+
+        .accent-line {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, #4F8AD9 0%, #6BA4F2 50%, #4F8AD9 100%);
+        }
+    </style>
+
+
+    <div class="slide">
+        <div class="accent-line"></div>
+        <div class="decorative-gradient"></div>
+        <div class="decorative-gradient-2"></div>
+        
+        <div class="slide-content">
+            <h1 class="main-title">Questions?</h1>
+            <p class="subtitle">Thank you for your attention</p>
+            
+            <div class="callout-box">
+                <div class="callout-title">Research Quality</div>
+                <div class="callout-text">
+                    Overall Confidence: 75/100 | Historical Data (2011-2024): 85-90/100 | Forecasts (2025-2050): 60-70/100
+                </div>
+            </div>
+        </div>
+        
+        <div class="metadata-bar">
+            <div class="metadata-item">Data Sources: OPEC ASB 2025 | IEA WEO 2024 | US EIA</div>
+            <div class="metadata-item">Analysis Period: 2000-2050</div>
+        </div>
+    </div>
+

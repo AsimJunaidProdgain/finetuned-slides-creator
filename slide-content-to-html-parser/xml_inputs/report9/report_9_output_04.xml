@@ -1,0 +1,801 @@
+```xml
+<presentation>
+  <metadata>
+    <title>ChatGPT Competitive Strategy & Market Retention</title>
+    <report_type>strategy_brief</report_type>
+    <total_slides>16</total_slides>
+    <color_scheme>professional_blue</color_scheme>
+    <audience>executive</audience>
+    
+    <typography>
+      <font_family>Montserrat</font_family>
+      <title_hero>52</title_hero>
+      <title_slide>34</title_slide>
+      <title_section>44</title_section>
+      <subtitle>18</subtitle>
+      <body>14</body>
+      <body_large>16</body_large>
+      <bullet_text>14</bullet_text>
+      <label>12</label>
+      <caption>11</caption>
+      <footer>11</footer>
+      <metric_hero>72</metric_hero>
+      <metric_large>52</metric_large>
+      <metric_medium>38</metric_medium>
+      <metric_small>26</metric_small>
+      <callout_title>18</callout_title>
+      <callout_text>14</callout_text>
+    </typography>
+  </metadata>
+
+  <slide number="1" type="title" template="title_gradient_background_v4">
+    <design>
+      <background_color>#1a1a2e</background_color>
+      <accent_color>#4FC3F7</accent_color>
+      <text_color>#FFFFFF</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title color="#FFFFFF">ChatGPT Competitive Strategy &amp; Market Retention</title>
+      <subtitle color="rgba(255,255,255,0.85)">Strategic Imperatives for 2026-2027</subtitle>
+      <metadata_bar position="bottom">
+        <item>Research Period: Q4 2024 - Q4 2027</item>
+        <item>Report Date: December 7, 2025</item>
+      </metadata_bar>
+    </content>
+  </slide>
+
+  <slide number="2" type="executive_summary" template="exec_summary_dashboard_v5">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0066CC</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>grid</layout>
+    </design>
+    <content>
+      <title>The Existential Crossroads</title>
+      <subtitle>ChatGPT faces commoditization threat—12-18 month window to build defensible moats</subtitle>
+      
+      <section position="top" width="100%">
+        <metric_highlight>
+          <value color="#0066CC">800M</value>
+          <label>Weekly Active Users (Oct 2025)</label>
+          <context>Up from 200M WAU in August 2024—4× growth</context>
+        </metric_highlight>
+      </section>
+      
+      <section position="left" width="50%">
+        <callout_box style="warning" border_color="#FF6B35">
+          <icon>⚠️</icon>
+          <title>Core Threats</title>
+          <text>Model capability convergence eroding quality advantage. Distribution disadvantage vs Google/Microsoft. Weak ecosystem lock-in compared to Claude's enterprise dominance.</text>
+        </callout_box>
+      </section>
+      
+      <section position="right" width="50%">
+        <callout_box style="success" border_color="#28A745">
+          <icon>🎯</icon>
+          <title>Strategic Window</title>
+          <text>12-18 months to convert 800M users into defensible moat through network effects, vertical specialization, and freemium innovation.</text>
+        </callout_box>
+      </section>
+    </content>
+    <footer>
+      <source>Source: TechCrunch, Reuters, OpenAI disclosures, industry analysis</source>
+    </footer>
+  </slide>
+
+  <slide number="3" type="key_insight" template="key_insight_stat_prominent_v8">
+    <design>
+      <background_color>#F0F4F8</background_color>
+      <accent_color>#DC3545</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <icon>🚨</icon>
+      <title color="#DC3545">The Netscape Warning</title>
+      <main_text>
+        If ChatGPT does nothing, user share erodes to 30-40% within 12-24 months as Google and Microsoft bundle AI into defaults. ChatGPT becomes "Netscape to Google's IE"—first mover advantage lost to distribution power.
+      </main_text>
+      <supporting_metrics>
+        <metric>
+          <label>Current Market Share</label>
+          <value color="#0066CC">40-65%</value>
+        </metric>
+        <metric>
+          <label>Risk Scenario Share</label>
+          <value color="#DC3545">30-40%</value>
+        </metric>
+      </supporting_metrics>
+    </content>
+  </slide>
+
+  <slide number="4" type="section_divider" template="section_divider_accent_v1">
+    <design>
+      <background_color>#0066CC</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number color="#FFFFFF" opacity="0.3">01</section_number>
+      <title color="#FFFFFF">Market Dynamics &amp; Competitive Landscape</title>
+      <subtitle color="rgba(255,255,255,0.8)">Understanding the commoditization threat</subtitle>
+    </content>
+  </slide>
+
+  <slide number="5" type="data_visualization" template="data_viz_annotated_v8">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0066CC</accent_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title>ChatGPT Revenue Trajectory: $10B ARR Milestone</title>
+      <subtitle>Strong growth but 75% consumer-dependent creates vulnerability</subtitle>
+      <visualization type="combo_chart" height="65%" width="85%">
+        <chart_config>
+          <chart_type>combo</chart_type>
+          <x_axis>
+            <label>Period</label>
+            <type>category</type>
+          </x_axis>
+          <y_axis>
+            <label>Revenue (USD Billions)</label>
+            <type>currency</type>
+            <format>$0.0B</format>
+          </y_axis>
+          <colors>
+            <primary>#0066CC</primary>
+            <secondary>#28A745</secondary>
+          </colors>
+          <legend position="top">true</legend>
+        </chart_config>
+        <data_series>
+          <series name="Annualized Revenue" color="#0066CC" type="bar">
+            <point x="Dec 2024" y="5.5"/>
+            <point x="Jun 2025" y="10.0" highlight="true"/>
+          </series>
+        </data_series>
+        <annotations>
+          <annotation x="Jun 2025" y="10.0" type="milestone">82% growth in 6 months</annotation>
+        </annotations>
+      </visualization>
+      <callout_box style="info" border_color="#0066CC">
+        <title>Revenue Mix Concern</title>
+        <text>~75% from consumers, ~25% from enterprise/API. High consumer concentration creates churn risk if free alternatives proliferate.</text>
+      </callout_box>
+    </content>
+    <footer>
+      <source>Source: Reuters, Bloomberg (OpenAI CFO statements)</source>
+    </footer>
+  </slide>
+
+  <slide number="6" type="comparison" template="comparison_feature_matrix_v9">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0066CC</accent_color>
+      <layout>multi_column</layout>
+      <columns>3</columns>
+    </design>
+    <content>
+      <title>The Distribution Wars: Three Competitive Strategies</title>
+      <subtitle>ChatGPT lacks both default integration AND enterprise channel dominance</subtitle>
+      <comparison_grid columns="3">
+        <item position="1">
+          <header color="#28A745">Default Integration</header>
+          <badge>GOOGLE / MICROSOFT / META</badge>
+          <details>
+            <point icon="check">Android: 200+ countries, 45 languages—power button activation</point>
+            <point icon="check">Chrome: Gemini in Omnibox, page summarization</point>
+            <point icon="check">Workspace: Gmail, Docs, Sheets, Slides, Meet embedded</point>
+            <point icon="check">Meta AI: 700M MAU across WhatsApp, Instagram, Facebook</point>
+            <point icon="check">M365 Copilot: 430M+ commercial seats base</point>
+          </details>
+          <metric>
+            <value color="#28A745">Zero Friction</value>
+            <label>User Acquisition Cost</label>
+          </metric>
+        </item>
+        <item position="2">
+          <header color="#FF6B35">Enterprise Channel</header>
+          <badge>CLAUDE / ANTHROPIC</badge>
+          <details>
+            <point icon="check">AWS Bedrock: Marketplace procurement, provisioned throughput</point>
+            <point icon="check">Google Vertex AI: FedRAMP High boundary</point>
+            <point icon="check">Salesforce Agentforce: Preferred LLM partner</point>
+            <point icon="check">SOC 2 Type II, ISO 27001, ISO 42001 certified</point>
+            <point icon="check">Projects, Workspaces, 1M-token context beta</point>
+          </details>
+          <metric>
+            <value color="#FF6B35">Procurement-Ready</value>
+            <label>Enterprise IT Approval</label>
+          </metric>
+        </item>
+        <item position="3">
+          <header color="#DC3545">Direct Brand Only</header>
+          <badge>CHATGPT / OPENAI</badge>
+          <details>
+            <point icon="cross">No OS/browser defaults</point>
+            <point icon="cross">No social app integration</point>
+            <point icon="cross">No productivity suite embedding</point>
+            <point icon="alert">GPT Store: 3M+ GPTs but weak engagement</point>
+            <point icon="check">Strong brand awareness (81% dev usage)</point>
+          </details>
+          <metric>
+            <value color="#DC3545">Requires Intent</value>
+            <label>User Must Navigate</label>
+          </metric>
+        </item>
+      </comparison_grid>
+    </content>
+    <footer>
+      <source>Source: Google, Microsoft, Anthropic official documentation; Stack Overflow 2025</source>
+    </footer>
+  </slide>
+
+  <slide number="7" type="data_visualization" template="data_viz_dual_chart_v4">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#6C5CE7</accent_color>
+      <layout>split_horizontal</layout>
+    </design>
+    <content>
+      <title>Developer Ecosystem: High Usage, Low Trust</title>
+      <subtitle>Opportunity for differentiation on reliability and explainability</subtitle>
+      
+      <section position="left" width="55%">
+        <visualization type="bar_chart" height="80%" width="100%">
+          <chart_config>
+            <chart_type>bar</chart_type>
+            <x_axis>
+              <label>AI Tool</label>
+              <type>category</type>
+            </x_axis>
+            <y_axis>
+              <label>Developer Usage %</label>
+              <type>percentage</type>
+            </y_axis>
+            <colors>
+              <primary>#0066CC</primary>
+              <secondary>#FF6B35</secondary>
+              <tertiary>#28A745</tertiary>
+            </colors>
+          </chart_config>
+          <data_series>
+            <series name="Usage Rate" color="#0066CC">
+              <point x="OpenAI GPT" y="81.4" highlight="true"/>
+              <point x="Claude Sonnet" y="42.8"/>
+              <point x="Gemini Flash" y="35.3"/>
+            </series>
+          </data_series>
+        </visualization>
+      </section>
+      
+      <section position="right" width="45%">
+        <callout_box style="warning" border_color="#FFC107">
+          <icon>⚠️</icon>
+          <title>Trust Crisis</title>
+          <text>46% of developers do not trust AI accuracy. 75.3% report not trusting AI answers. High usage + low trust = opportunity for quality differentiation.</text>
+        </callout_box>
+        <bullet_points style="key_facts">
+          <point icon="trend_up">84% of developers use or plan to use AI tools</point>
+          <point icon="insight">51% use AI tools daily</point>
+          <point icon="star">Claude Sonnet: 67.5% admiration score (highest)</point>
+        </bullet_points>
+      </section>
+    </content>
+    <footer>
+      <source>Source: Stack Overflow 2025 Developer Survey</source>
+    </footer>
+  </slide>
+
+  <slide number="8" type="section_divider" template="section_divider_accent_v1">
+    <design>
+      <background_color>#FF6B35</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number color="#FFFFFF" opacity="0.3">02</section_number>
+      <title color="#FFFFFF">Primary Competitive Threats</title>
+      <subtitle color="rgba(255,255,255,0.8)">Claude's enterprise lock-in &amp; Gemini's distribution power</subtitle>
+    </content>
+  </slide>
+
+  <slide number="9" type="text_visual" template="text_visual_split_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#FF6B35</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title>Claude: The Enterprise Lock-In Machine</title>
+      <subtitle>Anthropic has built the compliance-first AI that CISOs love</subtitle>
+      
+      <section position="left" width="55%">
+        <bullet_points style="icon_bullets">
+          <point icon="check">SSO, SCIM, RBAC, audit logs, compliance APIs (Sep 2024)</point>
+          <point icon="check">SOC 2 Type II, ISO 27001, ISO 42001, HIPAA-ready</point>
+          <point icon="check">FedRAMP High via Google Vertex AI</point>
+          <point icon="check">500K token context standard; 1M token beta</point>
+          <point icon="check">Agent capabilities: code execution, Files API, MCP</point>
+        </bullet_points>
+        
+        <callout_box style="info" border_color="#0066CC">
+          <title>Distribution Channels</title>
+          <text>AWS Bedrock (marketplace procurement) + Google Vertex AI (FedRAMP) + Salesforce Agentforce (preferred LLM) + Slack integration (GA 2026)</text>
+        </callout_box>
+      </section>
+      
+      <section position="right" width="45%">
+        <body>Enterprise Customer Evidence with Quantified Outcomes:</body>
+        <icon_grid columns="1">
+          <item>
+            <icon>🔌</icon>
+            <heading>Zapier</heading>
+            <text>89% employee adoption, 800+ custom agents built</text>
+          </item>
+          <item>
+            <icon>📊</icon>
+            <heading>Quantium</heading>
+            <text>90% reduction in proposal/bid work time</text>
+          </item>
+          <item>
+            <icon>💰</icon>
+            <heading>NBIM</heading>
+            <text>20% weekly time saved (Norges Bank Investment)</text>
+          </item>
+          <item>
+            <icon>💻</icon>
+            <heading>Palo Alto Networks</heading>
+            <text>20-30% code velocity improvement</text>
+          </item>
+        </icon_grid>
+      </section>
+    </content>
+    <footer>
+      <source>Source: Anthropic Enterprise page, Trust Center, Vertex AI blog</source>
+    </footer>
+  </slide>
+
+  <slide number="10" type="text_visual" template="text_visual_icon_left_v3">
+    <design>
+      <background_color>#F8F9FA</background_color>
+      <accent_color>#28A745</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title>Gemini: The Distribution Juggernaut</title>
+      <subtitle>Google doesn't need to win on quality—it just needs to be default</subtitle>
+      
+      <section position="left" width="45%">
+        <icon_grid columns="1">
+          <item>
+            <icon>📱</icon>
+            <heading>Android Integration</heading>
+            <text>Power button activation, 45 languages, 200+ countries. Billions of devices with zero download friction.</text>
+          </item>
+          <item>
+            <icon>🌐</icon>
+            <heading>Chrome Desktop</heading>
+            <text>Gemini in Omnibox rolling out. Page and multi-tab summarization for all users.</text>
+          </item>
+          <item>
+            <icon>🔍</icon>
+            <heading>Search AI Overviews</heading>
+            <text>200+ countries, 40+ languages. 10%+ usage increase for AI-enhanced queries.</text>
+          </item>
+          <item>
+            <icon>💼</icon>
+            <heading>Workspace Embedding</heading>
+            <text>Gmail, Docs, Sheets, Slides, Meet. Included in Business Standard/Plus/Enterprise.</text>
+          </item>
+        </icon_grid>
+      </section>
+      
+      <section position="right" width="55%">
+        <callout_box style="error" border_color="#DC3545">
+          <icon>🎯</icon>
+          <title>The Real Threat</title>
+          <text>Google can make Gemini the default for billions of users with no download required. "Good enough" + default = ChatGPT usage erosion.</text>
+        </callout_box>
+        
+        <bullet_points style="key_facts">
+          <point icon="money">Google AI Pro: $19.99/mo (2TB storage)</point>
+          <point icon="money">Google AI Ultra: $249.99/mo (30TB, 50% promo)</point>
+          <point icon="chart">Gemini 3 Pro: 1M-token context, Deep Think mode</point>
+          <point icon="insight">Estimated 150-200M MAU via distribution reach</point>
+        </bullet_points>
+      </section>
+    </content>
+    <footer>
+      <source>Source: Google Android, Chrome, Search, Workspace official blogs</source>
+    </footer>
+  </slide>
+
+  <slide number="11" type="data_visualization" template="data_viz_chart_hero_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#6C5CE7</accent_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title>Secondary Competitors: The Wrapper Displacement Effect</title>
+      <subtitle>800M+ cumulative MAU fragmenting ChatGPT's usage across contexts</subtitle>
+      <visualization type="bar_chart" height="60%" width="85%">
+        <chart_config>
+          <chart_type>bar</chart_type>
+          <x_axis>
+            <label>Competitor</label>
+            <type>category</type>
+          </x_axis>
+          <y_axis>
+            <label>Monthly Active Users (Millions)</label>
+            <type>numeric</type>
+          </y_axis>
+          <colors>
+            <primary>#0066CC</primary>
+            <secondary>#28A745</secondary>
+            <tertiary>#FFC107</tertiary>
+          </colors>
+          <legend position="none">false</legend>
+        </chart_config>
+        <data_series>
+          <series name="MAU" color="#6C5CE7">
+            <point x="Meta AI" y="700" label="WhatsApp/Instagram/FB"/>
+            <point x="Microsoft Copilot" y="100" label="M365 ecosystem"/>
+            <point x="Perplexity" y="22" label="Search-focused AI"/>
+          </series>
+        </data_series>
+      </visualization>
+      <bullet_points style="key_facts">
+        <point icon="users">Meta AI: 700M MAU integrated into core social apps—casual queries captured</point>
+        <point icon="users">Copilot: 430M+ M365 seats base; Office productivity use cases diverted</point>
+        <point icon="users">Perplexity: 22M MAU with differentiated search UX—research queries</point>
+        <point icon="alert">Users "multi-home" by context—ChatGPT usage frequency declining</point>
+      </bullet_points>
+    </content>
+    <footer>
+      <source>Source: Meta, Microsoft Earnings, DemandSage estimates</source>
+    </footer>
+  </slide>
+
+  <slide number="12" type="section_divider" template="section_divider_accent_v1">
+    <design>
+      <background_color>#28A745</background_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number color="#FFFFFF" opacity="0.3">03</section_number>
+      <title color="#FFFFFF">Strategic Recommendations</title>
+      <subtitle color="rgba(255,255,255,0.8)">Three moats ChatGPT can build in 12-18 months</subtitle>
+    </content>
+  </slide>
+
+  <slide number="13" type="process_flow" template="process_horizontal_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0066CC</accent_color>
+      <layout>horizontal</layout>
+    </design>
+    <content>
+      <title>Strategic Priority 1: Activate Network Effects via GPT Store 2.0</title>
+      <subtitle>Transform 800M users into a defensible moat through creator economy</subtitle>
+      <process_steps direction="horizontal" connector="arrow">
+        <step number="1" color="#0066CC">
+          <icon>💰</icon>
+          <title>Monetization</title>
+          <description>70/30 creator rev-share. Paid GPTs $0.99-$9.99/mo. Target: 10K creators earning &gt;$1K/mo by 2026</description>
+        </step>
+        <step number="2" color="#28A745">
+          <icon>🔍</icon>
+          <title>Discovery</title>
+          <description>Editorial curation, ratings/reviews, algorithmic recommendations, creator profiles with follower counts</description>
+        </step>
+        <step number="3" color="#FFC107">
+          <icon>🚀</icon>
+          <title>Virality</title>
+          <description>Public GPT sharing, referral incentives, creator identity building. Drive sign-ups via content.</description>
+        </step>
+        <step number="4" color="#6C5CE7">
+          <icon>🤝</icon>
+          <title>Collaboration</title>
+          <description>Shared team workspaces (free tier), real-time conversation threading, comments/annotations</description>
+        </step>
+      </process_steps>
+      <callout_box style="success" border_color="#28A745">
+        <title>Investment Required: $500M</title>
+        <text>Creator minimums, platform engineering, marketing. Success metric: Lock-in via "I built my audience/workflow here—can't leave."</text>
+      </callout_box>
+    </content>
+    <footer>
+      <source>Source: Apple App Store model, Spotify creator economics, platform economics theory</source>
+    </footer>
+  </slide>
+
+  <slide number="14" type="comparison" template="comparison_three_column_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#FF6B35</accent_color>
+      <layout>multi_column</layout>
+      <columns>3</columns>
+    </design>
+    <content>
+      <title>Strategic Priority 2: Verticalize to Own High-Value Niches</title>
+      <subtitle>Don't compete on "best at everything"—own specific segments where ChatGPT is irreplaceable</subtitle>
+      <comparison_grid columns="3">
+        <item position="1" highlight="true">
+          <header color="#0066CC">Education</header>
+          <metric>
+            <value color="#0066CC">$1.2B</value>
+            <label>Revenue Potential by 2027</label>
+          </metric>
+          <details>
+            <point icon="target">Deep partnership with Khan Academy</point>
+            <point icon="users">$10/mo "ChatGPT Tutor" plan</point>
+            <point icon="globe">Free for students in underserved markets</point>
+            <point icon="chart">Target: 10M paying education users</point>
+          </details>
+          <badge color="#28A745">HIGH WILLINGNESS TO PAY</badge>
+        </item>
+        <item position="2">
+          <header color="#FF6B35">Creative Writing</header>
+          <metric>
+            <value color="#FF6B35">$600M</value>
+            <label>Revenue Potential by 2027</label>
+          </metric>
+          <details>
+            <point icon="target">"ChatGPT Creator" bundle at $25/mo</point>
+            <point icon="insight">Seamless writing + DALL-E integration</point>
+            <point icon="users">Partner with Wattpad, Medium, Substack</point>
+            <point icon="chart">Target: 2M paying creator users</point>
+          </details>
+          <badge color="#FFC107">UNIQUE DALL-E DIFFERENTIATOR</badge>
+        </item>
+        <item position="3">
+          <header color="#6C5CE7">Developer Tools</header>
+          <metric>
+            <value color="#6C5CE7">$900M</value>
+            <label>Revenue Potential by 2027</label>
+          </metric>
+          <details>
+            <point icon="target">"ChatGPT Code" IDE plugin at $15/mo</point>
+            <point icon="insight">Deep VSCode, JetBrains integration</point>
+            <point icon="chart">Multi-file context + reasoning edge</point>
+            <point icon="users">Target: 5M paying developer users</point>
+          </details>
+          <badge color="#6C5CE7">HIGH LTV SEGMENT</badge>
+        </item>
+      </comparison_grid>
+      <key_insight position="bottom_center" style="badge">
+        <text>Total Vertical Revenue Potential: $2.7B/year by 2027 (27% of base revenue)</text>
+      </key_insight>
+    </content>
+    <footer>
+      <source>Source: Stack Overflow 2025, freemium SaaS benchmarks, analogous vertical markets</source>
+    </footer>
+  </slide>
+
+  <slide number="15" type="table_data" template="table_clean_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#28A745</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title>Strategic Priority 3: Freemium Optimization—$8 Lite Tier</title>
+      <subtitle>Monetize the middle market—users who would pay something but not $20</subtitle>
+      <data_table style="striped">
+        <columns>
+          <column width="18%" align="left">Tier</column>
+          <column width="12%" align="center">Price</column>
+          <column width="45%" align="left">Key Features</column>
+          <column width="25%" align="left">Target Audience</column>
+        </columns>
+        <rows>
+          <row>
+            <cell>Free</cell>
+            <cell>$0</cell>
+            <cell>~20 messages/day, slower responses, GPT-4o-mini</cell>
+            <cell>Casual users, trial</cell>
+          </row>
+          <row highlight="true">
+            <cell>Lite (NEW)</cell>
+            <cell>$8/mo</cell>
+            <cell>~50 messages/day, faster responses, basic memory, priority support</cell>
+            <cell>Students, international, casual+</cell>
+          </row>
+          <row>
+            <cell>Plus</cell>
+            <cell>$20/mo</cell>
+            <cell>Unlimited, GPT-4 access, DALL-E, voice mode, advanced memory</cell>
+            <cell>Power users, professionals</cell>
+          </row>
+          <row>
+            <cell>Pro</cell>
+            <cell>$200/mo</cell>
+            <cell>Plus + o-series models, priority compute, enterprise features</cell>
+            <cell>Researchers, advanced users</cell>
+          </row>
+        </rows>
+      </data_table>
+      <callout_box style="success" border_color="#28A745">
+        <title>Revenue Impact Model</title>
+        <text>5% of free users (est. 400M MAU) convert to Lite = 20M × $8 × 12 = $1.92B/year incremental revenue. Net of 10% Plus cannibalization ($250M) = +$1.67B/year.</text>
+      </callout_box>
+    </content>
+    <footer>
+      <source>Source: Spotify, Dropbox, Duolingo freemium conversion benchmarks</source>
+    </footer>
+  </slide>
+
+  <slide number="16" type="key_insight" template="key_insight_callout_box_v2">
+    <design>
+      <background_color>#DC3545</background_color>
+      <accent_color>#FFFFFF</accent_color>
+      <text_color>#FFFFFF</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <icon>🚫</icon>
+      <title color="#FFFFFF">What ChatGPT Must AVOID: Ads in Core Chat</title>
+      <main_text color="#FFFFFF">
+        Introducing ads in core ChatGPT experience would be the single most value-destructive decision OpenAI could make. Short-term revenue gain (~$960M) vastly outweighed by brand destruction, user revolt, and competitive disadvantage.
+      </main_text>
+      <bullet_points style="key_facts">
+        <point icon="cross">Brand Destruction: Commodifies "premium AI" positioning—confirms "AI is free"</point>
+        <point icon="cross">User Revolt: Developers/power users churn to ad-free Claude</point>
+        <point icon="cross">Competitor Gift: Claude markets "No ads, ever—built for professionals"</point>
+        <point icon="check">If ads must happen: GPT Store sponsored placements ONLY with creator rev-share</point>
+      </bullet_points>
+    </content>
+    <footer>
+      <source color="rgba(255,255,255,0.7)">Source: Analogous market analysis (Spotify, YouTube, Duolingo ad strategies)</source>
+    </footer>
+  </slide>
+
+  <slide number="17" type="data_visualization" template="data_viz_chart_left_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0066CC</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title>Revenue Scenario Analysis: 2025-2027</title>
+      <subtitle>Strategic execution determines $6.5B vs $19B outcome</subtitle>
+      
+      <section position="left" width="60%">
+        <visualization type="line_chart" height="85%" width="100%">
+          <chart_config>
+            <chart_type>line</chart_type>
+            <x_axis>
+              <label>Year</label>
+              <type>time</type>
+            </x_axis>
+            <y_axis>
+              <label>Revenue (USD Billions)</label>
+              <type>currency</type>
+              <format>$0.0B</format>
+            </y_axis>
+            <colors>
+              <primary>#DC3545</primary>
+              <secondary>#FFC107</secondary>
+              <tertiary>#28A745</tertiary>
+            </colors>
+            <legend position="bottom">true</legend>
+          </chart_config>
+          <data_series>
+            <series name="Pessimistic" color="#DC3545">
+              <point x="2025" y="10"/>
+              <point x="2026" y="7.5"/>
+              <point x="2027" y="6.5"/>
+            </series>
+            <series name="Base Case" color="#FFC107">
+              <point x="2025" y="10"/>
+              <point x="2026" y="11"/>
+              <point x="2027" y="13"/>
+            </series>
+            <series name="Optimistic" color="#28A745">
+              <point x="2025" y="10"/>
+              <point x="2026" y="14"/>
+              <point x="2027" y="19"/>
+            </series>
+          </data_series>
+        </visualization>
+      </section>
+      
+      <section position="right" width="40%">
+        <callout_box style="error" border_color="#DC3545">
+          <title>Pessimistic: $6.5B</title>
+          <text>60-70% casual users churn to free Gemini/Meta AI. Consumer base erodes to 8-10M paid.</text>
+        </callout_box>
+        <callout_box style="warning" border_color="#FFC107">
+          <title>Base Case: $13B</title>
+          <text>Consumer stabilizes at 12-15M. Enterprise grows to 35-40% of revenue.</text>
+        </callout_box>
+        <callout_box style="success" border_color="#28A745">
+          <title>Optimistic: $19B</title>
+          <text>Network effects activated. GPT Store 15-20% of revenue. 20-25M subscribers.</text>
+        </callout_box>
+      </section>
+    </content>
+    <footer>
+      <source>Source: Strategic scenario modeling based on freemium benchmarks</source>
+    </footer>
+  </slide>
+
+  <slide number="18" type="recommendations" template="recommendations_priority_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0066CC</accent_color>
+      <layout>centered_list</layout>
+    </design>
+    <content>
+      <title>Top 3 Strategic Imperatives (Ranked by Impact)</title>
+      <recommendation_list>
+        <recommendation priority="1" badge_color="#DC3545">
+          <heading>Build Network Effects NOW (GPT Store 2.0)</heading>
+          <text>Creator rev-share, discovery, virality mechanisms, collaboration features. Investment: $500M. Success: 10K creators earning &gt;$1K/mo by 2026. Critical urgency—must launch Q1-Q2 2026.</text>
+        </recommendation>
+        <recommendation priority="2" badge_color="#FF6B35">
+          <heading>Verticalize Aggressively (Education, Creative, Developer)</heading>
+          <text>Own 2-3 high-value niches where ChatGPT is irreplaceable. Investment: $300M. Success: 15M paid vertical users by 2027 ($2.7B revenue). Launch verticals in 2026.</text>
+        </recommendation>
+        <recommendation priority="3" badge_color="#FFC107">
+          <heading>Introduce $5-10 Lite Tier</heading>
+          <text>Capture middle market with 2-3× message limits at $8/mo. Investment: $50M. Success: 20M Lite subscribers by 2027 ($1.9B revenue). Launch H2 2026.</text>
+        </recommendation>
+      </recommendation_list>
+      <callout_box style="info" border_color="#0066CC">
+        <title>Strategic Concessions</title>
+        <text>Concede enterprise commodity to Claude. Concede distribution war to Google/Microsoft. Concede multimodal commodity to Google. Focus on brand, verticals, and network effects.</text>
+      </callout_box>
+    </content>
+  </slide>
+
+  <slide number="19" type="takeaways" template="takeaways_highlight_box_v6">
+    <design>
+      <background_color>#F0F4F8</background_color>
+      <accent_color>#0066CC</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title>What Success Looks Like by 2027</title>
+      <takeaway_list style="numbered_highlights">
+        <takeaway number="1" icon="👥">
+          <heading color="#0066CC">User Base: Quality Over Quantity</heading>
+          <text>600-700M MAU (down from 800M WAU but more engaged). 45M paid subscribers: 20M Lite, 20M Plus, 5M Pro/Vertical.</text>
+        </takeaway>
+        <takeaway number="2" icon="💰">
+          <heading color="#0066CC">Revenue: $18-20B Annual</heading>
+          <text>Revenue mix shifts: 50% consumer subscriptions, 30% enterprise/API, 20% ecosystem (GPT Store, vertical bundles).</text>
+        </takeaway>
+        <takeaway number="3" icon="🏆">
+          <heading color="#0066CC">Competitive Position: Vertical Leader</heading>
+          <text>#1 in education AI tutoring, creative writing assistance, developer tools. #2-3 in general conversational AI. Defensible moat via creator economy.</text>
+        </takeaway>
+        <takeaway number="4" icon="🔑">
+          <heading color="#0066CC">Platform vs Model Company</heading>
+          <text>ChatGPT's fate hinges on becoming a "platform company" (network effects, ecosystem) not a "model company" (GPT-5 vs Gemini 3 competition).</text>
+        </takeaway>
+      </takeaway_list>
+    </content>
+  </slide>
+
+  <slide number="20" type="closing" template="closing_simple_v1">
+    <design>
+      <background_color>#1a1a2e</background_color>
+      <accent_color>#4FC3F7</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title color="#FFFFFF">The Window is Closing</title>
+      <subtitle color="rgba(255,255,255,0.85)">12-18 months to build defensible moats before distribution advantages become insurmountable</subtitle>
+      <body color="rgba(255,255,255,0.7)">Strategic Questions &amp; Discussion</body>
+    </content>
+    <footer>
+      <source color="rgba(255,255,255,0.5)">Confidence Score: 75/100 | Research Period: Q4 2024 - Q4 2027</source>
+    </footer>
+  </slide>
+
+</presentation>
+```

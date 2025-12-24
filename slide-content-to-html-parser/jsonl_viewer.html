@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSONL Slide Viewer</title>
+    
+    <!-- Chart.js for data visualizations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: #0f0f14;
+            min-height: 100vh;
+            color: #e4e4e7;
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, #18181b 0%, #1f1f26 100%);
+            border-bottom: 1px solid #27272a;
+            padding: 20px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+        }
+
+        .header h1 {
+            font-size: 24px;
+            font-weight: 600;
+            background: linear-gradient(135deg, #a78bfa 0%, #818cf8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .file-input-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .file-input-wrapper label {
+            padding: 12px 24px;
+            background: linear-gradient(135deg, #7c3aed 0%, #6366f1 100%);
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: all 0.2s ease;
+            box-shadow: 0 4px 12px rgba(124, 58, 237, 0.3);
+        }
+
+        .file-input-wrapper label:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(124, 58, 237, 0.4);
+        }
+
+        .file-input-wrapper input[type="file"] {
+            display: none;
+        }
+
+        .file-name {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 14px;
+            color: #a1a1aa;
+            max-width: 300px;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        /* Main Container */
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 30px 20px;
+            gap: 24px;
+        }
+
+        /* Stats Bar */
+        .stats-bar {
+            background: #18181b;
+            border: 1px solid #27272a;
+            border-radius: 12px;
+            padding: 16px 32px;
+            display: flex;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat-value {
+            font-size: 28px;
+            font-weight: 700;
+            color: #a78bfa;
+            font-family: 'JetBrains Mono', monospace;
+        }
+
+        .stat-label {
+            font-size: 12px;
+            color: #71717a;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 4px;
+        }
+
+        /* Viewport Container */
+        .viewport-container {
+            background: #18181b;
+            border: 1px solid #27272a;
+            border-radius: 16px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        /* 16:9 Viewport */
+        .slide-viewport {
+            width: 1280px;
+            height: 720px;
+            border: none;
+            overflow: hidden;
+            background: white;
+            position: relative;
+        }
+
+        .slide-content {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+
+        /* Empty State */
+        .empty-state {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+            color: #71717a;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .empty-state svg {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 20px;
+            opacity: 0.5;
+        }
+
+        .empty-state h3 {
+            font-size: 20px;
+            margin-bottom: 8px;
+            color: #a1a1aa;
+        }
+
+        .empty-state p {
+            font-size: 14px;
+            max-width: 300px;
+        }
+
+        /* Navigation Controls */
+        .nav-controls {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+        }
+
+        .nav-btn {
+            padding: 12px 24px;
+            font-size: 14px;
+            font-weight: 600;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        .nav-btn:disabled {
+            opacity: 0.3;
+            cursor: not-allowed;
+            transform: none !important;
+        }
+
+        .nav-btn.primary {
+            background: linear-gradient(135deg, #7c3aed 0%, #6366f1 100%);
+            color: white;
+            box-shadow: 0 4px 12px rgba(124, 58, 237, 0.3);
+        }
+
+        .nav-btn.primary:hover:not(:disabled) {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(124, 58, 237, 0.4);
+        }
+
+        .nav-btn.secondary {
+            background: #27272a;
+            color: #e4e4e7;
+            border: 1px solid #3f3f46;
+        }
+
+        .nav-btn.secondary:hover:not(:disabled) {
+            background: #3f3f46;
+            transform: translateY(-1px);
+        }
+
+        /* Slide Counter */
+        .slide-counter {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 16px;
+            color: #a1a1aa;
+            min-width: 120px;
+            text-align: center;
+        }
+
+        .slide-counter .current {
+            color: #a78bfa;
+            font-weight: 600;
+        }
+
+        /* Slide Info Panel */
+        .slide-info {
+            background: #1f1f26;
+            border: 1px solid #27272a;
+            border-radius: 8px;
+            padding: 16px 24px;
+            display: flex;
+            gap: 24px;
+            font-size: 13px;
+            flex-wrap: wrap;
+        }
+
+        .slide-info-item {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+        }
+
+        .slide-info-item .label {
+            color: #71717a;
+        }
+
+        .slide-info-item .value {
+            font-family: 'JetBrains Mono', monospace;
+            color: #818cf8;
+            background: #27272a;
+            padding: 4px 10px;
+            border-radius: 4px;
+        }
+
+        /* Jump to Slide */
+        .jump-control {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .jump-control input {
+            width: 80px;
+            padding: 10px 12px;
+            font-size: 14px;
+            font-family: 'JetBrains Mono', monospace;
+            background: #27272a;
+            border: 1px solid #3f3f46;
+            border-radius: 6px;
+            color: #e4e4e7;
+            text-align: center;
+        }
+
+        .jump-control input:focus {
+            outline: none;
+            border-color: #7c3aed;
+        }
+
+        /* Keyboard Hints */
+        .keyboard-hints {
+            display: flex;
+            gap: 16px;
+            font-size: 12px;
+            color: #52525b;
+        }
+
+        .keyboard-hints kbd {
+            background: #27272a;
+            border: 1px solid #3f3f46;
+            border-radius: 4px;
+            padding: 2px 8px;
+            font-family: 'JetBrains Mono', monospace;
+            color: #a1a1aa;
+        }
+
+        /* Responsive */
+        @media (max-width: 1400px) {
+            .slide-viewport {
+                transform: scale(0.75);
+                transform-origin: top center;
+            }
+            
+            .viewport-container {
+                padding-bottom: 80px;
+            }
+        }
+
+        @media (max-width: 1100px) {
+            .slide-viewport {
+                transform: scale(0.55);
+            }
+            
+            .header {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+        /* Loading Animation */
+        .loading {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+            color: #71717a;
+        }
+
+        .loading-spinner {
+            width: 40px;
+            height: 40px;
+            border: 3px solid #27272a;
+            border-top-color: #7c3aed;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <h1>📊 JSONL Slide Viewer</h1>
+        <div class="file-input-wrapper">
+            <label for="fileInput">Choose JSONL File</label>
+            <input type="file" id="fileInput" accept=".jsonl,.json">
+            <span class="file-name" id="fileName">No file selected</span>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Stats Bar -->
+        <div class="stats-bar">
+            <div class="stat">
+                <div class="stat-value" id="totalSlides">0</div>
+                <div class="stat-label">Total Slides</div>
+            </div>
+            <div class="stat">
+                <div class="stat-value" id="currentSlide">-</div>
+                <div class="stat-label">Current</div>
+            </div>
+        </div>
+
+        <!-- Viewport Container -->
+        <div class="viewport-container">
+            <!-- 16:9 Slide Viewport -->
+            <div class="slide-viewport">
+                <div class="slide-content" id="slideContent">
+                    <div class="empty-state">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                        </svg>
+                        <h3>No slides loaded</h3>
+                        <p>Select a JSONL file to view the HTML slides it contains</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide Info -->
+            <div class="slide-info" id="slideInfo" style="display: none;">
+                <div class="slide-info-item">
+                    <span class="label">Index:</span>
+                    <span class="value" id="infoIndex">-</span>
+                </div>
+                <div class="slide-info-item">
+                    <span class="label">HTML Size:</span>
+                    <span class="value" id="infoSize">-</span>
+                </div>
+            </div>
+
+            <!-- Navigation Controls -->
+            <div class="nav-controls">
+                <button class="nav-btn secondary" id="btnFirst" onclick="viewer.goToFirst()" disabled>
+                    ⏮ First
+                </button>
+                <button class="nav-btn primary" id="btnPrev" onclick="viewer.goToPrev()" disabled>
+                    ← Previous
+                </button>
+                
+                <div class="slide-counter">
+                    <span class="current" id="counterCurrent">0</span> / <span id="counterTotal">0</span>
+                </div>
+                
+                <button class="nav-btn primary" id="btnNext" onclick="viewer.goToNext()" disabled>
+                    Next →
+                </button>
+                <button class="nav-btn secondary" id="btnLast" onclick="viewer.goToLast()" disabled>
+                    Last ⏭
+                </button>
+            </div>
+
+            <!-- Jump to Slide -->
+            <div class="jump-control">
+                <span style="color: #71717a; font-size: 13px;">Jump to:</span>
+                <input type="number" id="jumpInput" min="1" placeholder="1" onkeydown="if(event.key==='Enter') viewer.jumpTo(this.value)">
+                <button class="nav-btn secondary" onclick="viewer.jumpTo(document.getElementById('jumpInput').value)">Go</button>
+            </div>
+
+            <!-- Keyboard Hints -->
+            <div class="keyboard-hints">
+                <span><kbd>←</kbd> Previous</span>
+                <span><kbd>→</kbd> Next</span>
+                <span><kbd>Home</kbd> First</span>
+                <span><kbd>End</kbd> Last</span>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const viewer = {
+            slides: [],
+            currentIndex: 0,
+
+            // Load JSONL file
+            async loadFile(file) {
+                const slideContent = document.getElementById('slideContent');
+                slideContent.innerHTML = `
+                    <div class="loading">
+                        <div class="loading-spinner"></div>
+                        <p style="margin-top: 16px;">Loading slides...</p>
+                    </div>
+                `;
+
+                try {
+                    const text = await file.text();
+                    const lines = text.trim().split('\n').filter(line => line.trim());
+                    
+                    this.slides = [];
+                    
+                    for (let i = 0; i < lines.length; i++) {
+                        try {
+                            const entry = JSON.parse(lines[i]);
+                            
+                            // Extract HTML content from assistant message
+                            let htmlContent = null;
+                            
+                            if (entry.messages && Array.isArray(entry.messages)) {
+                                // Standard fine-tuning format
+                                const assistantMsg = entry.messages.find(m => m.role === 'assistant');
+                                if (assistantMsg) {
+                                    htmlContent = assistantMsg.content;
+                                }
+                            } else if (entry.html) {
+                                // Direct html field
+                                htmlContent = entry.html;
+                            } else if (entry.output) {
+                                // Output field
+                                htmlContent = entry.output;
+                            } else if (entry.content) {
+                                // Content field
+                                htmlContent = entry.content;
+                            }
+                            
+                            if (htmlContent) {
+                                this.slides.push({
+                                    index: i + 1,
+                                    html: htmlContent,
+                                    size: htmlContent.length
+                                });
+                            }
+                        } catch (parseError) {
+                            console.warn(`Failed to parse line ${i + 1}:`, parseError);
+                        }
+                    }
+                    
+                    console.log(`Loaded ${this.slides.length} slides from ${file.name}`);
+                    
+                    // Update UI
+                    document.getElementById('fileName').textContent = file.name;
+                    document.getElementById('totalSlides').textContent = this.slides.length;
+                    document.getElementById('counterTotal').textContent = this.slides.length;
+                    document.getElementById('jumpInput').max = this.slides.length;
+                    
+                    if (this.slides.length > 0) {
+                        this.currentIndex = 0;
+                        this.showSlide(0);
+                        this.updateControls();
+                        document.getElementById('slideInfo').style.display = 'flex';
+                    } else {
+                        slideContent.innerHTML = `
+                            <div class="empty-state">
+                                <h3>No slides found</h3>
+                                <p>The JSONL file doesn't contain any valid HTML content</p>
+                            </div>
+                        `;
+                    }
+                    
+                } catch (error) {
+                    console.error('Error loading file:', error);
+                    slideContent.innerHTML = `
+                        <div class="empty-state">
+                            <h3>Error loading file</h3>
+                            <p>${error.message}</p>
+                        </div>
+                    `;
+                }
+            },
+
+            // Show slide at index
+            showSlide(index) {
+                if (index < 0 || index >= this.slides.length) return;
+                
+                this.currentIndex = index;
+                const slide = this.slides[index];
+                
+                // Render HTML
+                this.renderHTML(slide.html);
+                
+                // Update UI
+                document.getElementById('currentSlide').textContent = index + 1;
+                document.getElementById('counterCurrent').textContent = index + 1;
+                document.getElementById('infoIndex').textContent = slide.index;
+                document.getElementById('infoSize').textContent = this.formatSize(slide.size);
+                document.getElementById('jumpInput').value = index + 1;
+                
+                this.updateControls();
+            },
+
+            // Render HTML in viewport
+            renderHTML(htmlContent) {
+                const slideContent = document.getElementById('slideContent');
+                
+                // Clean the HTML content
+                let cleanHTML = htmlContent.trim();
+                
+                // Remove markdown code blocks if present
+                if (cleanHTML.startsWith('```html')) {
+                    cleanHTML = cleanHTML.replace(/^```html\n?/, '').replace(/\n?```$/, '');
+                } else if (cleanHTML.startsWith('```')) {
+                    cleanHTML = cleanHTML.replace(/^```\n?/, '').replace(/\n?```$/, '');
+                }
+                
+                // Inject HTML
+                slideContent.innerHTML = cleanHTML;
+                
+                // Execute scripts after DOM ready
+                setTimeout(() => {
+                    const scripts = slideContent.querySelectorAll('script');
+                    scripts.forEach(oldScript => {
+                        const newScript = document.createElement('script');
+                        
+                        Array.from(oldScript.attributes).forEach(attr => {
+                            newScript.setAttribute(attr.name, attr.value);
+                        });
+                        
+                        newScript.textContent = `
+                            try {
+                                ${oldScript.textContent}
+                            } catch (e) {
+                                console.error('Script execution error:', e);
+                            }
+                        `;
+                        
+                        document.body.appendChild(newScript);
+                        document.body.removeChild(newScript);
+                    });
+                }, 100);
+            },
+
+            // Update navigation controls
+            updateControls() {
+                const hasSlides = this.slides.length > 0;
+                const isFirst = this.currentIndex === 0;
+                const isLast = this.currentIndex === this.slides.length - 1;
+                
+                document.getElementById('btnFirst').disabled = !hasSlides || isFirst;
+                document.getElementById('btnPrev').disabled = !hasSlides || isFirst;
+                document.getElementById('btnNext').disabled = !hasSlides || isLast;
+                document.getElementById('btnLast').disabled = !hasSlides || isLast;
+            },
+
+            // Navigation methods
+            goToFirst() {
+                this.showSlide(0);
+            },
+
+            goToPrev() {
+                if (this.currentIndex > 0) {
+                    this.showSlide(this.currentIndex - 1);
+                }
+            },
+
+            goToNext() {
+                if (this.currentIndex < this.slides.length - 1) {
+                    this.showSlide(this.currentIndex + 1);
+                }
+            },
+
+            goToLast() {
+                this.showSlide(this.slides.length - 1);
+            },
+
+            jumpTo(value) {
+                const index = parseInt(value) - 1;
+                if (!isNaN(index) && index >= 0 && index < this.slides.length) {
+                    this.showSlide(index);
+                }
+            },
+
+            // Format file size
+            formatSize(bytes) {
+                if (bytes < 1024) return bytes + ' B';
+                if (bytes < 1024 * 1024) return (bytes / 1024).toFixed(1) + ' KB';
+                return (bytes / (1024 * 1024)).toFixed(1) + ' MB';
+            }
+        };
+
+        // File input handler
+        document.getElementById('fileInput').addEventListener('change', (e) => {
+            const file = e.target.files[0];
+            if (file) {
+                viewer.loadFile(file);
+            }
+        });
+
+        // Keyboard navigation
+        document.addEventListener('keydown', (e) => {
+            if (e.target.tagName === 'INPUT') return;
+            
+            switch (e.key) {
+                case 'ArrowLeft':
+                    viewer.goToPrev();
+                    break;
+                case 'ArrowRight':
+                    viewer.goToNext();
+                    break;
+                case 'Home':
+                    viewer.goToFirst();
+                    break;
+                case 'End':
+                    viewer.goToLast();
+                    break;
+            }
+        });
+    </script>
+</body>
+</html>
+

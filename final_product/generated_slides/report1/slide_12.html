@@ -1,0 +1,238 @@
+
+
+
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Product Mix Evolution</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        
+        .slide {
+            width: 1280px;
+            height: 720px;
+            background: #ffffff;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .slide-accent {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 8px;
+            background: linear-gradient(90deg, #0066CC 0%, #3399FF 100%);
+        }
+        
+        .slide-content {
+            padding: 48px 50px 25px 50px;
+            height: calc(100% - 50px);
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .slide-header {
+            margin-bottom: 20px;
+        }
+        
+        .slide-title {
+            font-size: 34px;
+            font-weight: 700;
+            color: #1a1a2e;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 6px;
+        }
+        
+        .slide-title::before {
+            content: '';
+            width: 5px;
+            height: 34px;
+            background: linear-gradient(180deg, #0066CC 0%, #3399FF 100%);
+            border-radius: 3px;
+        }
+        
+        .slide-subtitle {
+            font-size: 18px;
+            color: #64748b;
+            margin-left: 19px;
+        }
+        
+        .chart-container { height: 432px; width: 100%; border-radius: 12px; padding: 24px; margin-bottom: 20px; }
+        
+        .chart-wrapper { height: 100%; position: relative; }
+        
+        .bullet-list { display: flex; flex-direction: column; gap: 12px; margin-top: auto; }
+        
+        .bullet-item { display: flex; align-items: flex-start; gap: 12px; }
+        
+        .bullet-icon { width: 32px; height: 32px; border-radius: 8px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 13px; }
+        
+        .bullet-icon.trend-up { color: #0066CC; }
+        
+        .bullet-icon.trend-down { color: #FF6B35; }
+        
+        .bullet-icon.insight { color: #16a34a; }
+        
+        .bullet-text { font-size: 14px; line-height: 1.5; color: #374151; padding-top: 6px; }
+        
+        .slide-footer {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 50px;
+            padding: 0 50px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            
+            ;
+        }
+        
+        .footer-source { font-size: 11px; color: #94a3b8; }
+        
+        .footer-page { font-size: 11px; color: #94a3b8; }
+    </style>
+
+
+    <div class="slide">
+        <div class="slide-accent"></div>
+        
+        <div class="slide-content">
+            <div class="slide-header">
+                <h1 class="slide-title">Product Mix Evolution: Gasoline Gains Share</h1>
+                <p class="slide-subtitle">Diesel faces greater pressure from commercial electrification</p>
+            </div>
+            
+            <div class="chart-container">
+                <div class="chart-wrapper">
+                    <canvas id="mainChart"></canvas>
+                </div>
+            </div>
+            
+            <div class="bullet-list">
+                <div class="bullet-item">
+                    <div class="bullet-icon trend-up">
+                        <i class="fas fa-arrow-trend-up"></i>
+                    </div>
+                    <div class="bullet-text">Gasoline share: 48.5% (2024) → 52.0% (2050)</div>
+                </div>
+                <div class="bullet-item">
+                    <div class="bullet-icon trend-down">
+                        <i class="fas fa-arrow-trend-down"></i>
+                    </div>
+                    <div class="bullet-text">Diesel share: 51.5% (2024) → 48.0% (2050)</div>
+                </div>
+                <div class="bullet-item">
+                    <div class="bullet-icon insight">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <div class="bullet-text">Passenger EVs electrify faster than commercial trucks</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="slide-footer">
+            <div class="footer-source">Source: IEA WEO 2024 STEPS Scenario</div>
+            <div class="footer-page">12 / 16</div>
+        </div>
+    </div>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const ctx = document.getElementById('mainChart').getContext('2d');
+            
+            new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: ['2000', '2010', '2020', '2024', '2030', '2040', '2050'],
+                    datasets: [{
+                        label: 'Gasoline',
+                        data: [1278, 1385, 1377, 1581, 1624, 1447, 1380],
+                        backgroundColor: '#0066CC',
+                        borderColor: '#0066CC',
+                        borderWidth: 0
+                    }, {
+                        label: 'Diesel',
+                        data: [1394, 1480, 1533, 1675, 1677, 1413, 1274],
+                        backgroundColor: '#FF6B35',
+                        borderColor: '#FF6B35',
+                        borderWidth: 0
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        x: {
+                            stacked: true,
+                            grid: { display: false },
+                            ticks: {
+                                font: { family: 'Montserrat', size: 12, weight: 500 },
+                                color: '#374151'
+                            }
+                        },
+                        y: {
+                            stacked: true,
+                            beginAtZero: true,
+                            max: 3500,
+                            grid: { color: '#e5e7eb' },
+                            ticks: {
+                                stepSize: 500,
+                                callback: function(value) {
+                                    return value.toLocaleString();
+                                },
+                                font: { family: 'Montserrat', size: 11 },
+                                color: '#64748b'
+                            },
+                            title: {
+                                display: true,
+                                text: 'Volume (Billion Liters)',
+                                font: { family: 'Montserrat', size: 12, weight: 500 },
+                                color: '#374151'
+                            }
+                        }
+                    },
+                    plugins: {
+                        legend: {
+                            display: true,
+                            position: 'top',
+                            align: 'end',
+                            labels: {
+                                font: { family: 'Montserrat', size: 12, weight: 500 },
+                                color: '#374151',
+                                padding: 20,
+                                usePointStyle: true,
+                                pointStyle: 'rect'
+                            }
+                        },
+                        tooltip: {
+                            backgroundColor: '#1a1a2e',
+                            titleFont: { family: 'Montserrat', size: 12 },
+                            bodyFont: { family: 'Montserrat', size: 11 },
+                            padding: 12,
+                            cornerRadius: 8,
+                            callbacks: {
+                                label: function(context) {
+                                    return context.dataset.label + ': ' + context.parsed.y.toLocaleString() + 'B liters';
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+        });
+    </script>
+

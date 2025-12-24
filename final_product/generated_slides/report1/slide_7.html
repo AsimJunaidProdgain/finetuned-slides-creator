@@ -1,0 +1,267 @@
+
+
+
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Volume vs Price: The Value Equation</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        
+        .slide {
+            width: 1280px;
+            height: 720px;
+            background: #ffffff;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .slide-accent {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 8px;
+            background: linear-gradient(90deg, #0066CC 0%, #3399FF 100%);
+        }
+        
+        .slide-content {
+            padding: 48px 50px 25px 50px;
+            height: calc(100% - 50px);
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .slide-header {
+            margin-bottom: 24px;
+        }
+        
+        .slide-title {
+            font-size: 34px;
+            font-weight: 700;
+            color: #1a1a2e;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 6px;
+        }
+        
+        .slide-title::before {
+            content: '';
+            width: 5px;
+            height: 34px;
+            background: linear-gradient(180deg, #0066CC 0%, #3399FF 100%);
+            border-radius: 3px;
+        }
+        
+        .slide-subtitle {
+            font-size: 18px;
+            color: #64748b;
+            margin-left: 19px;
+        }
+        
+        .main-content { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; flex: 1; }
+        
+        .chart-section { display: flex; flex-direction: column; }
+        
+        .chart-container { flex: 1; border-radius: 12px; padding: 20px; position: relative; }
+        
+        .chart-wrapper { height: 100%; position: relative; }
+        
+        .chart-caption { font-size: 11px; color: #64748b; text-align: center; margin-top: 12px; font-weight: 500; }
+        
+        .slide-footer {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 50px;
+            padding: 0 50px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            
+            ;
+        }
+        
+        .footer-source { font-size: 11px; color: #94a3b8; }
+        
+        .footer-page { font-size: 11px; color: #94a3b8; }
+    </style>
+
+
+    <div class="slide">
+        <div class="slide-accent"></div>
+        
+        <div class="slide-content">
+            <div class="slide-header">
+                <h1 class="slide-title">Volume vs Price: The Value Equation</h1>
+                <p class="slide-subtitle">Price growth far outpaced volume growth over 24 years</p>
+            </div>
+            
+            <div class="main-content">
+                <div class="chart-section">
+                    <div class="chart-container">
+                        <div class="chart-wrapper">
+                            <canvas id="volumeChart"></canvas>
+                        </div>
+                    </div>
+                    <p class="chart-caption">Volume: 0.8% CAGR (22% growth)</p>
+                </div>
+                
+                <div class="chart-section">
+                    <div class="chart-container">
+                        <div class="chart-wrapper">
+                            <canvas id="priceChart"></canvas>
+                        </div>
+                    </div>
+                    <p class="chart-caption">Price: 3.7% CAGR (122% growth)</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="slide-footer">
+            <div class="footer-source">Source: OPEC ASB, US EIA Retail Prices (adjusted to global average)</div>
+            <div class="footer-page">7 / 16</div>
+        </div>
+    </div>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Volume Chart
+            const volumeCtx = document.getElementById('volumeChart').getContext('2d');
+            new Chart(volumeCtx, {
+                type: 'line',
+                data: {
+                    labels: ['2000', '2005', '2010', '2015', '2020', '2024'],
+                    datasets: [{
+                        label: 'Total Volume',
+                        data: [2.67, 3.00, 2.87, 3.06, 2.91, 3.26],
+                        borderColor: '#28A745',
+                        backgroundColor: 'rgba(40, 167, 69, 0.1)',
+                        borderWidth: 3,
+                        fill: true,
+                        tension: 0.3,
+                        pointRadius: 6,
+                        pointBackgroundColor: '#28A745',
+                        pointBorderColor: '#ffffff',
+                        pointBorderWidth: 2,
+                        pointHoverRadius: 8
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            max: 3.5,
+                            grid: { color: '#e5e7eb' },
+                            ticks: {
+                                callback: function(value) {
+                                    return value.toFixed(2) + 'T';
+                                },
+                                font: { family: 'Montserrat', size: 11 },
+                                color: '#64748b'
+                            }
+                        },
+                        x: {
+                            grid: { display: false },
+                            ticks: {
+                                font: { family: 'Montserrat', size: 11, weight: 500 },
+                                color: '#374151'
+                            }
+                        }
+                    },
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: {
+                            backgroundColor: '#1a1a2e',
+                            titleFont: { family: 'Montserrat', size: 12 },
+                            bodyFont: { family: 'Montserrat', size: 11 },
+                            padding: 12,
+                            cornerRadius: 8,
+                            callbacks: {
+                                label: function(context) {
+                                    return 'Volume: ' + context.parsed.y.toFixed(2) + 'T liters';
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+            
+            // Price Chart
+            const priceCtx = document.getElementById('priceChart').getContext('2d');
+            new Chart(priceCtx, {
+                type: 'line',
+                data: {
+                    labels: ['2000', '2005', '2008', '2010', '2015', '2020', '2022', '2024'],
+                    datasets: [{
+                        label: 'Gasoline Price',
+                        data: [0.50, 0.75, 1.07, 0.92, 0.82, 0.73, 1.32, 1.11],
+                        borderColor: '#0066CC',
+                        backgroundColor: 'rgba(0, 102, 204, 0.1)',
+                        borderWidth: 3,
+                        fill: true,
+                        tension: 0.3,
+                        pointRadius: 6,
+                        pointBackgroundColor: '#0066CC',
+                        pointBorderColor: '#ffffff',
+                        pointBorderWidth: 2,
+                        pointHoverRadius: 8
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            max: 1.5,
+                            grid: { color: '#e5e7eb' },
+                            ticks: {
+                                callback: function(value) {
+                                    return '$' + value.toFixed(2);
+                                },
+                                font: { family: 'Montserrat', size: 11 },
+                                color: '#64748b'
+                            }
+                        },
+                        x: {
+                            grid: { display: false },
+                            ticks: {
+                                font: { family: 'Montserrat', size: 11, weight: 500 },
+                                color: '#374151'
+                            }
+                        }
+                    },
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: {
+                            backgroundColor: '#1a1a2e',
+                            titleFont: { family: 'Montserrat', size: 12 },
+                            bodyFont: { family: 'Montserrat', size: 11 },
+                            padding: 12,
+                            cornerRadius: 8,
+                            callbacks: {
+                                label: function(context) {
+                                    return 'Price: $' + context.parsed.y.toFixed(2) + '/liter';
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+        });
+    </script>
+

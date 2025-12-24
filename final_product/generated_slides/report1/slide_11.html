@@ -1,0 +1,191 @@
+
+
+
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>2050 Scenario Comparison</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .slide {
+            width: 1280px;
+            height: 720px;
+            background: #F8F9FA;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .slide-accent {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 8px;
+            background: linear-gradient(90deg, #0066CC 0%, #3399FF 100%);
+        }
+
+        .slide-content {
+            padding: 40px 53px 25px 53px;
+            height: calc(100% - 50px);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .slide-header {
+            margin-bottom: 32px;
+        }
+
+        .slide-title {
+            font-size: 34px;
+            font-weight: 700;
+            color: #1a1a2e;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 8px;
+        }
+
+        .slide-title::before {
+            content: '';
+            width: 5px;
+            height: 34px;
+            background: linear-gradient(180deg, #0066CC 0%, #3399FF 100%);
+            border-radius: 3px;
+        }
+
+        .slide-subtitle {
+            font-size: 18px;
+            color: #64748b;
+            margin-left: 19px;
+        }
+
+        .comparison-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; flex: 1; }
+
+        .comparison-item { border-radius: 12px; padding: 24px; position: relative; display: flex; flex-direction: column; transition: all 0.3s ease; }
+
+        .comparison-item.highlight { border-color: #0066CC; box-shadow: 0 4px 12px rgba(0, 102, 204, 0.15); }
+
+        .item-header { font-size: 16px; font-weight: 600; margin-bottom: 16px; text-transform: uppercase; letter-spacing: 0.5px; }
+
+        .item-header.green { color: #28A745; }
+        .item-header.blue { color: #0066CC; }
+        .item-header.yellow { color: #FFC107; }
+        .item-header.red { color: #DC3545; }
+
+        .item-metric { margin-bottom: 20px; }
+
+        .metric-value { font-size: 38px; font-weight: 800; line-height: 1; }
+
+        .metric-value.green { color: #28A745; }
+        .metric-value.blue { color: #0066CC; }
+        .metric-value.yellow { color: #FFC107; }
+        .metric-value.red { color: #DC3545; }
+
+        .item-details { flex: 1; display: flex; flex-direction: column; gap: 10px; }
+
+        .detail-point { font-size: 14px; color: #4b5563; line-height: 1.5; padding-left: 20px; position: relative; }
+
+        .detail-point::before { content: '•'; position: absolute; left: 8px; color: #94a3b8; }
+
+        .item-badge { position: absolute; top: -12px; right: 20px; background: #0066CC; color: #ffffff; font-size: 11px; font-weight: 600; padding: 4px 12px; border-radius: 16px; letter-spacing: 0.5px; box-shadow: 0 2px 8px rgba(0, 102, 204, 0.2); }
+
+        .slide-footer {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 50px;
+            padding: 0 53px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-top: 1px solid #e2e8f0;
+            background: #ffffff;
+        }
+
+        .footer-source { font-size: 11px; color: #94a3b8; }
+
+        .footer-page { font-size: 11px; color: #94a3b8; }
+    </style>
+
+
+    <div class="slide">
+        <div class="slide-accent"></div>
+        
+        <div class="slide-content">
+            <div class="slide-header">
+                <h1 class="slide-title">2050 Scenario Comparison: 21× Range</h1>
+                <p class="slide-subtitle">Profound uncertainty in EV adoption, policy stringency, and technology costs</p>
+            </div>
+            
+            <div class="comparison-grid">
+                <div class="comparison-item">
+                    <h3 class="item-header green">OPEC Main</h3>
+                    <div class="item-metric">
+                        <span class="metric-value green">$7.96T</span>
+                    </div>
+                    <div class="item-details">
+                        <div class="detail-point">3.90T liters volume</div>
+                        <div class="detail-point">Slow EV adoption</div>
+                        <div class="detail-point">Non-OECD fleet doubles</div>
+                        <div class="detail-point">+112% vs 2024</div>
+                    </div>
+                </div>
+                
+                <div class="comparison-item highlight">
+                    <h3 class="item-header blue">IEA STEPS</h3>
+                    <div class="item-metric">
+                        <span class="metric-value blue">$5.81T</span>
+                    </div>
+                    <div class="item-details">
+                        <div class="detail-point">2.65T liters volume</div>
+                        <div class="detail-point">Current policies</div>
+                        <div class="detail-point">Moderate EV growth</div>
+                        <div class="detail-point">+54% vs 2024</div>
+                    </div>
+                    <div class="item-badge">MOST LIKELY</div>
+                </div>
+                
+                <div class="comparison-item">
+                    <h3 class="item-header yellow">IEA APS</h3>
+                    <div class="item-metric">
+                        <span class="metric-value yellow">$2.80T</span>
+                    </div>
+                    <div class="item-details">
+                        <div class="detail-point">1.49T liters volume</div>
+                        <div class="detail-point">NDCs fully met</div>
+                        <div class="detail-point">70% EV share by 2040</div>
+                        <div class="detail-point">-26% vs 2024</div>
+                    </div>
+                </div>
+                
+                <div class="comparison-item">
+                    <h3 class="item-header red">IEA Net Zero</h3>
+                    <div class="item-metric">
+                        <span class="metric-value red">$0.38T</span>
+                    </div>
+                    <div class="item-details">
+                        <div class="detail-point">0.20T liters volume</div>
+                        <div class="detail-point">1.5°C pathway</div>
+                        <div class="detail-point">Near-full electrification</div>
+                        <div class="detail-point">-90% vs 2024</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="slide-footer">
+            <div class="footer-source">Source: IEA WEO 2024, OPEC WOO 2025</div>
+            <div class="footer-page">11 / 16</div>
+        </div>
+    </div>
+

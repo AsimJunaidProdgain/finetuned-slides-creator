@@ -1,0 +1,671 @@
+```xml
+<presentation>
+  <metadata>
+    <title>Europe Bakery Market Analysis: EU27 + UK (2019-2029)</title>
+    <report_type>market_analysis</report_type>
+    <total_slides>18</total_slides>
+    <color_scheme>professional_blue</color_scheme>
+    <audience>executive</audience>
+    
+    <typography>
+      <font_family>Montserrat</font_family>
+      <title_hero>52</title_hero>
+      <title_slide>30</title_slide>
+      <title_section>42</title_section>
+      <subtitle>16</subtitle>
+      <body>13</body>
+      <body_large>15</body_large>
+      <bullet_text>13</bullet_text>
+      <label>11</label>
+      <caption>11</caption>
+      <footer>11</footer>
+      <metric_hero>72</metric_hero>
+      <metric_large>52</metric_large>
+      <metric_medium>38</metric_medium>
+      <metric_small>24</metric_small>
+      <callout_title>16</callout_title>
+      <callout_text>13</callout_text>
+    </typography>
+  </metadata>
+
+  <slide number="1" type="title" template="title_gradient_background_v4">
+    <design>
+      <background_color>#0A2540</background_color>
+      <accent_color>#00D4AA</accent_color>
+      <text_color>#FFFFFF</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title color="#FFFFFF">Europe Bakery Market Analysis</title>
+      <subtitle color="rgba(255,255,255,0.85)">EU27 + United Kingdom | 2019-2029</subtitle>
+      <metadata_bar position="bottom">
+        <item>Research Period: 2019-2029</item>
+        <item>Report Date: December 17, 2025</item>
+        <item>Coverage: 28 Countries | 518M Population</item>
+      </metadata_bar>
+    </content>
+  </slide>
+
+  <slide number="2" type="executive_summary" template="exec_summary_dashboard_v5">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0A2540</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>grid</layout>
+    </design>
+    <content>
+      <title>Market at a Glance</title>
+      <section position="top" width="100%">
+        <metric_highlight>
+          <value color="#0A2540">€183.7B</value>
+          <label>2024 Market Value</label>
+          <context>$198.8B USD | 3.0% CAGR (2019-2024)</context>
+        </metric_highlight>
+      </section>
+      <section position="left" width="50%">
+        <bullet_points style="icon_bullets">
+          <point icon="globe">Top 5 markets control 76% of value</point>
+          <point icon="chart">Bread dominates at 43-47% share</point>
+          <point icon="trend_up">Nominal growth masking flat volumes</point>
+          <point icon="alert">Private label at 39% grocery share</point>
+        </bullet_points>
+      </section>
+      <section position="right" width="50%">
+        <callout_box style="info" border_color="#00D4AA">
+          <icon>📈</icon>
+          <title>2029 Outlook</title>
+          <text>Forecast to reach €213B by 2029 (3.0% CAGR). Real volume growth remains subdued at 0.6% annually due to mature demographics and health-driven shifts.</text>
+        </callout_box>
+      </section>
+    </content>
+    <footer>
+      <source>Source: Eurostat HFCE, AIBI, National Statistical Offices</source>
+    </footer>
+  </slide>
+
+  <slide number="3" type="section_divider" template="section_divider_geometric_v3">
+    <design>
+      <background_color>#00D4AA</background_color>
+      <text_color>#0A2540</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number color="#0A2540" opacity="0.2">01</section_number>
+      <title color="#0A2540">Historical Performance</title>
+      <subtitle color="rgba(10,37,64,0.8)">Market trajectory through disruption (2019-2024)</subtitle>
+    </content>
+  </slide>
+
+  <slide number="4" type="data_visualization" template="data_viz_chart_callout_v5">
+    <design>
+      <background_color>#F8FAFB</background_color>
+      <accent_color>#0A2540</accent_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title>Market Evolution: Resilience Through Disruption</title>
+      <subtitle>€158.3B to €183.7B despite pandemic and inflationary shocks</subtitle>
+      <visualization type="area_chart" height="65%" width="92%">
+        <chart_config>
+          <chart_type>area</chart_type>
+          <x_axis>
+            <label>Year</label>
+            <type>time</type>
+          </x_axis>
+          <y_axis>
+            <label>Market Value (EUR Billion)</label>
+            <type>numeric</type>
+            <format>€0B</format>
+            <min>150</min>
+            <max>200</max>
+          </y_axis>
+          <colors>
+            <primary>#0A2540</primary>
+            <secondary>#00D4AA</secondary>
+          </colors>
+          <legend position="none">false</legend>
+          <grid_lines>true</grid_lines>
+        </chart_config>
+        <data_series>
+          <series name="Market Value (EUR)" color="#0A2540" type="area">
+            <point x="2019" y="158.3" label="Baseline"/>
+            <point x="2020" y="159.8"/>
+            <point x="2021" y="163.2"/>
+            <point x="2022" y="171.5" label="Inflation Surge"/>
+            <point x="2023" y="178.6"/>
+            <point x="2024" y="183.7" label="Current"/>
+          </series>
+        </data_series>
+        <annotations>
+          <annotation x="2020" type="vertical_line" color="#FF6B6B">COVID-19</annotation>
+          <annotation x="2022" type="peak">+5.1% YoY</annotation>
+        </annotations>
+      </visualization>
+      <key_insight position="bottom_right" style="badge">
+        <text>3.0% CAGR nominal | 0.2% real volume growth</text>
+      </key_insight>
+    </content>
+    <footer>
+      <source>Source: Eurostat HFCE CP0111, Federal Reserve FX Rates</source>
+    </footer>
+  </slide>
+
+  <slide number="5" type="timeline" template="timeline_horizontal_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0A2540</accent_color>
+      <layout>horizontal</layout>
+    </design>
+    <content>
+      <title>Three Phases of Market Evolution (2019-2024)</title>
+      <subtitle>From pandemic disruption to inflationary shock and stabilization</subtitle>
+      <timeline_items direction="horizontal">
+        <item position="1" status="complete">
+          <date>Phase 1</date>
+          <period>2020-2021</period>
+          <title color="#FF6B6B">COVID Disruption</title>
+          <description>Lockdowns shifted consumption from foodservice to retail. Modest +0.9% growth in 2020 as channels rebalanced. Artisan bakeries faced operational challenges while packaged surged.</description>
+        </item>
+        <item position="2" status="complete">
+          <date>Phase 2</date>
+          <period>2022-2023</period>
+          <title color="#FFA726">Inflation Shock</title>
+          <description>Russia-Ukraine conflict drove wheat prices up 50%+. Bread & cereals HICP rose +14% in 2022. Real volume declined 1.5-2.0% as consumers traded down to private label.</description>
+        </item>
+        <item position="3" status="in_progress">
+          <date>Phase 3</date>
+          <period>2024+</period>
+          <title color="#00D4AA">Stabilization</title>
+          <description>Inflation moderated, commodity prices normalized. Market exhibiting bifurcation: value segments under pressure while premium and health-focused growing.</description>
+        </item>
+      </timeline_items>
+    </content>
+    <footer>
+      <source>Source: Eurostat HICP, Market Analysis</source>
+    </footer>
+  </slide>
+
+  <slide number="6" type="section_divider" template="section_divider_accent_v1">
+    <design>
+      <background_color>#0A2540</background_color>
+      <text_color>#FFFFFF</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number color="#FFFFFF" opacity="0.15">02</section_number>
+      <title color="#FFFFFF">Market Segmentation</title>
+      <subtitle color="rgba(255,255,255,0.75)">Product, geography, and channel analysis</subtitle>
+    </content>
+  </slide>
+
+  <slide number="7" type="data_visualization" template="data_viz_chart_left_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0A2540</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title>Product Category Breakdown</title>
+      <subtitle>Bread dominates but premiumization shifting growth to specialty segments</subtitle>
+      <section position="left" width="55%">
+        <visualization type="donut_chart" height="85%" width="100%">
+          <chart_config>
+            <chart_type>donut</chart_type>
+            <colors>
+              <primary>#0A2540</primary>
+              <secondary>#00D4AA</secondary>
+              <tertiary>#3B82F6</tertiary>
+              <quaternary>#FFA726</quaternary>
+            </colors>
+            <legend position="right">true</legend>
+          </chart_config>
+          <data_series>
+            <series name="Product Mix">
+              <point x="Bread" y="45" label="€79-86B"/>
+              <point x="Cakes & Pastries" y="26" label="€46-51B"/>
+              <point x="Biscuits & Cookies" y="19" label="€33-39B"/>
+              <point x="Morning Goods" y="6" label="€9-13B"/>
+              <point x="Frozen & Savory" y="4" label="€10-16B"/>
+            </series>
+          </data_series>
+        </visualization>
+      </section>
+      <section position="right" width="45%">
+        <bullet_points style="key_facts">
+          <point icon="star">Morning goods growing fastest at 4.5-5.5% CAGR forecast</point>
+          <point icon="trend_up">Specialty bread (sourdough, whole grain) outpacing mainstream white</point>
+          <point icon="alert">Biscuits facing health headwinds; reformulation costs rising</point>
+          <point icon="insight">Frozen bakery enables in-store artisan quality at scale</point>
+        </bullet_points>
+      </section>
+    </content>
+    <footer>
+      <source>Source: Eurostat Production Data, Federation of Bakers, AIBI</source>
+    </footer>
+  </slide>
+
+  <slide number="8" type="data_visualization" template="data_viz_annotated_v8">
+    <design>
+      <background_color>#F8FAFB</background_color>
+      <accent_color>#0A2540</accent_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title>Geographic Concentration: Top 5 Markets</title>
+      <subtitle>Germany, France, UK, Italy, Spain represent 76% of market value</subtitle>
+      <visualization type="bar_chart" height="68%" width="90%">
+        <chart_config>
+          <chart_type>bar</chart_type>
+          <x_axis>
+            <label>Country</label>
+            <type>category</type>
+          </x_axis>
+          <y_axis>
+            <label>Market Value (EUR Billion)</label>
+            <type>numeric</type>
+            <format>€0B</format>
+          </y_axis>
+          <colors>
+            <primary>#0A2540</primary>
+            <secondary>#00D4AA</secondary>
+          </colors>
+          <legend position="none">false</legend>
+        </chart_config>
+        <data_series>
+          <series name="Market Value" color="#0A2540">
+            <point x="Germany" y="40" label="€38-42B" highlight="true"/>
+            <point x="France" y="34" label="€32-36B"/>
+            <point x="UK" y="24.5" label="€23-26B"/>
+            <point x="Italy" y="23.5" label="€22-25B"/>
+            <point x="Spain" y="17.5" label="€16-19B"/>
+            <point x="Other EU22" y="44.2" label="€30-37B"/>
+          </series>
+        </data_series>
+        <annotations>
+          <annotation x="Germany" y="40" type="milestone">21-23% share | €457-505 per capita</annotation>
+          <annotation x="France" y="34" type="milestone">Strongest artisan culture (38-42% artisan share)</annotation>
+        </annotations>
+      </visualization>
+    </content>
+    <footer>
+      <source>Source: Eurostat, Destatis, INSEE, ONS, National Statistical Offices</source>
+    </footer>
+  </slide>
+
+  <slide number="9" type="comparison" template="comparison_three_column_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0A2540</accent_color>
+      <layout>multi_column</layout>
+      <columns>3</columns>
+    </design>
+    <content>
+      <title>Distribution Channel Structure</title>
+      <subtitle>Three distinct routes to market with significant country variation</subtitle>
+      <comparison_grid columns="3">
+        <item position="1">
+          <header color="#0A2540">Packaged/Industrial</header>
+          <metric>
+            <value color="#0A2540">52-57%</value>
+            <label>of Market Value</label>
+          </metric>
+          <details>
+            <point>€96-105 billion estimated</point>
+            <point>Extended shelf life products</point>
+            <point>High private label share (39%+)</point>
+            <point>Dominated by Grupo Bimbo, Lantmännen, Harry-Brot</point>
+            <point>UK highest penetration (~70-75%)</point>
+          </details>
+        </item>
+        <item position="2">
+          <header color="#00D4AA">Artisan/In-Store</header>
+          <metric>
+            <value color="#00D4AA">28-33%</value>
+            <label>of Market Value</label>
+          </metric>
+          <details>
+            <point>€51-61 billion estimated</point>
+            <point>Fresh daily production</point>
+            <point>Premium positioning</point>
+            <point>28,525 enterprises in France alone</point>
+            <point>France/Germany highest share (~38-42%)</point>
+          </details>
+        </item>
+        <item position="3">
+          <header color="#3B82F6">Foodservice</header>
+          <metric>
+            <value color="#3B82F6">13-18%</value>
+            <label>of Market Value</label>
+          </metric>
+          <details>
+            <point>€24-33 billion estimated</point>
+            <point>On-the-go consumption</point>
+            <point>Recovering post-pandemic</point>
+            <point>Greggs (2,546 UK shops), Paul, Starbucks</point>
+            <point>Structural WFH impact limiting full recovery</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+    <footer>
+      <source>Source: Federation of Bakers, INSEE, Destatis, Industry Reports</source>
+    </footer>
+  </slide>
+
+  <slide number="10" type="section_divider" template="section_divider_minimal_v5">
+    <design>
+      <background_color>#F8FAFB</background_color>
+      <accent_color>#0A2540</accent_color>
+      <text_color>#0A2540</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number color="#0A2540" opacity="0.1">03</section_number>
+      <title color="#0A2540">Market Dynamics</title>
+      <subtitle color="rgba(10,37,64,0.7)">Drivers, restraints, and emerging opportunities</subtitle>
+    </content>
+  </slide>
+
+  <slide number="11" type="text_visual" template="text_visual_icon_grid_v4">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#00D4AA</accent_color>
+      <layout>grid</layout>
+    </design>
+    <content>
+      <title>Key Growth Drivers</title>
+      <subtitle>Five forces propelling market expansion despite volume headwinds</subtitle>
+      <icon_grid columns="2">
+        <item>
+          <icon>🏆</icon>
+          <heading color="#0A2540">Premiumization</heading>
+          <text>Consumers trading up to sourdough, ancient grains, and specialty breads with 20-60% price premiums. Artisan appreciation growing despite craft bakery consolidation.</text>
+        </item>
+        <item>
+          <icon>💪</icon>
+          <heading color="#0A2540">Health & Wellness</heading>
+          <text>Whole grain, reduced sugar, clean label, and functional formulations commanding premium prices. Protein-enriched products targeting fitness consumers.</text>
+        </item>
+        <item>
+          <icon>⚡</icon>
+          <heading color="#0A2540">Convenience</heading>
+          <text>On-the-go formats, single-serve portions, and grab-and-go positioning. Morning goods benefiting from breakfast-on-commute occasions.</text>
+        </item>
+        <item>
+          <icon>❄️</icon>
+          <heading color="#0A2540">Frozen Technology</heading>
+          <text>Quality improvements in frozen/par-baked products enabling supermarket in-store bakeries to deliver near-artisan quality at industrial scale.</text>
+        </item>
+      </icon_grid>
+    </content>
+    <footer>
+      <source>Source: Industry Analysis, Consumer Trends Research</source>
+    </footer>
+  </slide>
+
+  <slide number="12" type="text_visual" template="text_visual_split_callout_v3">
+    <design>
+      <background_color>#FFF8F0</background_color>
+      <accent_color>#FF6B6B</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title>Market Restraints & Headwinds</title>
+      <section position="left" width="55%">
+        <bullet_points style="numbered">
+          <point icon="alert">
+            <heading>Mature Demographics</heading>
+            <text>European population growth minimal (+0.2% annually). Aging demographics reduce per-capita bakery consumption. Germany population expected to decline from 2030.</text>
+          </point>
+          <point icon="trend_down">
+            <heading>Carbohydrate Avoidance</heading>
+            <text>Low-carb, keto, and protein-focused diets reducing bread consumption. UK per capita down from 1.5kg to 1.1kg/month over decade.</text>
+          </point>
+          <point icon="money">
+            <heading>Input Cost Volatility</heading>
+            <text>Wheat prices spiked 50%+ in 2022. Energy-intensive baking hit by gas price surge. Labor costs rising with minimum wage increases.</text>
+          </point>
+          <point icon="warning">
+            <heading>Private Label Dominance</heading>
+            <text>39% grocery share, often 50%+ in packaged bread. Mid-tier brands squeezed between value and premium positioning.</text>
+          </point>
+        </bullet_points>
+      </section>
+      <section position="right" width="45%">
+        <callout_box style="warning" border_color="#FF6B6B">
+          <icon>📉</icon>
+          <title>Artisan Structural Decline</title>
+          <text>France lost 2,000+ bakery enterprises (2018-2023). Germany craft bakeries down 15% (10,491 to 8,912) since 2019. Labor shortages, succession crisis, and urban real estate costs driving closures.</text>
+        </callout_box>
+      </section>
+    </content>
+    <footer>
+      <source>Source: Eurostat HICP, INSEE, ZV Bäckerhandwerk</source>
+    </footer>
+  </slide>
+
+  <slide number="13" type="key_insight" template="key_insight_stat_prominent_v8">
+    <design>
+      <background_color>#0A2540</background_color>
+      <accent_color>#00D4AA</accent_color>
+      <text_color>#FFFFFF</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <icon>📊</icon>
+      <title color="#00D4AA">The Value-Volume Paradox</title>
+      <main_text color="#FFFFFF">
+        While the market grew 3.0% CAGR in nominal terms, real volume growth was only 0.2% annually. Price increases and premiumization are masking fundamentally flat consumption—a structural challenge requiring innovation-led growth strategies.
+      </main_text>
+      <supporting_metrics>
+        <metric>
+          <label>Nominal CAGR (2019-2024)</label>
+          <value color="#00D4AA">+3.0%</value>
+        </metric>
+        <metric>
+          <label>Real Volume CAGR</label>
+          <value color="#FF6B6B">+0.2%</value>
+        </metric>
+        <metric>
+          <label>HICP Bread Inflation (2022)</label>
+          <value color="#FFA726">+14.0%</value>
+        </metric>
+      </supporting_metrics>
+    </content>
+  </slide>
+
+  <slide number="14" type="section_divider" template="section_divider_diagonal_v4">
+    <design>
+      <background_color>#00D4AA</background_color>
+      <text_color>#0A2540</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number color="#0A2540" opacity="0.15">04</section_number>
+      <title color="#0A2540">Competitive Landscape</title>
+      <subtitle color="rgba(10,37,64,0.8)">Fragmented market with regional champions</subtitle>
+    </content>
+  </slide>
+
+  <slide number="15" type="table_data" template="table_highlight_v3">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0A2540</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title>Key Industry Players by Revenue</title>
+      <subtitle>No single player holds &gt;5% pan-European share—market remains highly fragmented</subtitle>
+      <data_table style="striped">
+        <columns>
+          <column width="25%" align="left">Company</column>
+          <column width="18%" align="center">Revenue</column>
+          <column width="20%" align="center">HQ</column>
+          <column width="37%" align="left">Key Strengths</column>
+        </columns>
+        <rows>
+          <row>
+            <cell>Grupo Bimbo (EAA)</cell>
+            <cell>~€2.0B</cell>
+            <cell>Mexico</cell>
+            <cell>Multi-country ops (UK, Spain, Romania, Portugal)</cell>
+          </row>
+          <row>
+            <cell>Lantmännen Unibake</cell>
+            <cell>€1.53B</cell>
+            <cell>Sweden</cell>
+            <cell>Bake-off technology leader; Nordics + expansion</cell>
+          </row>
+          <row>
+            <cell>La Lorraine Bakery</cell>
+            <cell>€1.46B</cell>
+            <cell>Belgium</cell>
+            <cell>18 plants; €192M CAPEX; CEE expansion</cell>
+          </row>
+          <row highlight="true">
+            <cell>Harry-Brot</cell>
+            <cell>€1.41B</cell>
+            <cell>Germany</cell>
+            <cell>&gt;40% German SB-bread share; market leader</cell>
+          </row>
+          <row>
+            <cell>Europastry</cell>
+            <cell>€1.35B</cell>
+            <cell>Spain</cell>
+            <cell>Frozen dough specialist; 21 European plants</cell>
+          </row>
+        </rows>
+      </data_table>
+      <callout_box style="info" border_color="#3B82F6">
+        <text>The artisan sector remains significant: Germany has 8,912 craft bakeries generating €17.9B turnover; France maintains 28,525 artisan enterprises.</text>
+      </callout_box>
+    </content>
+    <footer>
+      <source>Source: Company Annual Reports 2023-2024</source>
+    </footer>
+  </slide>
+
+  <slide number="16" type="data_visualization" template="data_viz_dual_chart_v4">
+    <design>
+      <background_color>#F8FAFB</background_color>
+      <accent_color>#0A2540</accent_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title>Market Forecast: Base Case Scenario (2024-2029)</title>
+      <subtitle>€183.7B → €213.0B at 3.0% CAGR | Real volume growth remains muted at 0.6%</subtitle>
+      <visualization type="line_chart" height="70%" width="95%">
+        <chart_config>
+          <chart_type>line</chart_type>
+          <x_axis>
+            <label>Year</label>
+            <type>time</type>
+          </x_axis>
+          <y_axis>
+            <label>Market Value (EUR Billion)</label>
+            <type>numeric</type>
+            <format>€0B</format>
+            <min>180</min>
+            <max>230</max>
+          </y_axis>
+          <colors>
+            <primary>#0A2540</primary>
+            <secondary>#00D4AA</secondary>
+            <tertiary>#FF6B6B</tertiary>
+          </colors>
+          <legend position="bottom">true</legend>
+          <grid_lines>true</grid_lines>
+        </chart_config>
+        <data_series>
+          <series name="Base Case" color="#0A2540" type="line">
+            <point x="2024" y="183.7" label="Current"/>
+            <point x="2025" y="189.0"/>
+            <point x="2026" y="194.5"/>
+            <point x="2027" y="200.3"/>
+            <point x="2028" y="206.5"/>
+            <point x="2029" y="213.0" label="Forecast"/>
+          </series>
+          <series name="Aggressive" color="#00D4AA" type="line">
+            <point x="2024" y="183.7"/>
+            <point x="2025" y="191.5"/>
+            <point x="2026" y="199.8"/>
+            <point x="2027" y="208.5"/>
+            <point x="2028" y="217.8"/>
+            <point x="2029" y="227.5"/>
+          </series>
+          <series name="Conservative" color="#FF6B6B" type="line">
+            <point x="2024" y="183.7"/>
+            <point x="2025" y="186.8"/>
+            <point x="2026" y="190.0"/>
+            <point x="2027" y="193.5"/>
+            <point x="2028" y="197.2"/>
+            <point x="2029" y="201.2"/>
+          </series>
+        </data_series>
+      </visualization>
+      <key_insight position="bottom_center" style="badge">
+        <text>2029 Range: €201B (Conservative) to €228B (Aggressive)</text>
+      </key_insight>
+    </content>
+    <footer>
+      <source>Source: IMF GDP Projections, Eurostat, Market Analysis</source>
+    </footer>
+  </slide>
+
+  <slide number="17" type="recommendations" template="recommendations_cards_v3">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0A2540</accent_color>
+      <layout>grid</layout>
+    </design>
+    <content>
+      <title>Strategic Imperatives</title>
+      <subtitle>Key actions for industry participants navigating market bifurcation</subtitle>
+      <recommendation_list>
+        <recommendation priority="1" badge_color="#FF6B6B">
+          <heading>Navigate Value-Premium Bifurcation</heading>
+          <text>The market is polarizing between private label value-seekers and premium artisan/health segments. Mid-tier brands face existential pressure—invest in differentiation or accept commodity positioning.</text>
+        </recommendation>
+        <recommendation priority="2" badge_color="#FFA726">
+          <heading>Embrace Health-Functional Innovation</heading>
+          <text>Volume growth will come from new consumption occasions. Prioritize protein enrichment (10-15g/serving), digestive health (prebiotics), and blood glucose management for defensible premium positioning.</text>
+        </recommendation>
+        <recommendation priority="3" badge_color="#00D4AA">
+          <heading>Build Sustainability Credentials</heading>
+          <text>EU PPWR mandates recyclable packaging by 2030. Carbon-neutral production (Europastry model), regenerative sourcing, and clean label are transitioning from optional to required for retailer relationships.</text>
+        </recommendation>
+        <recommendation priority="4" badge_color="#3B82F6">
+          <heading>Target CEE Growth Markets</heading>
+          <text>Poland, Czech Republic, Romania offer 4-5.5% CAGR vs. 2-3% in Western Europe. Rising incomes, retail modernization, and less saturated markets present expansion opportunity.</text>
+        </recommendation>
+      </recommendation_list>
+    </content>
+    <footer>
+      <source>Source: Strategic Analysis</source>
+    </footer>
+  </slide>
+
+  <slide number="18" type="closing" template="closing_contact_v3">
+    <design>
+      <background_color>#0A2540</background_color>
+      <accent_color>#00D4AA</accent_color>
+      <text_color>#FFFFFF</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title color="#FFFFFF">Thank You</title>
+      <subtitle color="rgba(255,255,255,0.8)">Europe Bakery Market Analysis</subtitle>
+      <body color="rgba(255,255,255,0.7)">
+        The €213B opportunity in 2029 will be distributed very differently than today's €184B market. Success requires intellectual honesty about mature volumes, private label permanence, and structural health consciousness—winners will innovate accordingly.
+      </body>
+      <metadata_bar position="bottom">
+        <item>EU27 + UK | 28 Countries</item>
+        <item>2019-2029 Analysis</item>
+        <item>December 2025</item>
+      </metadata_bar>
+    </content>
+  </slide>
+
+</presentation>
+```

@@ -1,0 +1,264 @@
+
+
+
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Base Case (STEPS): $5.81T by 2050</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        
+        .slide {
+            width: 1280px;
+            height: 720px;
+            background: #ffffff;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .slide-accent {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 8px;
+            background: linear-gradient(90deg, #0066CC 0%, #3399FF 100%);
+        }
+        
+        .slide-content {
+            padding: 48px 50px 25px 50px;
+            height: calc(100% - 50px);
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .slide-header {
+            margin-bottom: 20px;
+        }
+        
+        .slide-title {
+            font-size: 34px;
+            font-weight: 700;
+            color: #1a1a2e;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 6px;
+        }
+        
+        .slide-title::before {
+            content: '';
+            width: 5px;
+            height: 34px;
+            background: linear-gradient(180deg, #0066CC 0%, #3399FF 100%);
+            border-radius: 3px;
+        }
+        
+        .slide-subtitle {
+            font-size: 18px;
+            color: #64748b;
+            margin-left: 19px;
+        }
+        
+        .chart-container { flex: 1; border-radius: 12px; padding: 24px; position: relative; display: flex; align-items: center; justify-content: center; }
+        
+        .chart-wrapper { width: 85%; height: 65%; position: relative; }
+        
+        .key-insight { position: absolute; bottom: 24px; left: 24px; color: white; padding: 12px 20px; border-radius: 8px; font-size: 14px; font-weight: 600; box-shadow: 0 4px 12px rgba(0, 102, 204, 0.3); display: flex; align-items: center; gap: 10px; }
+        
+        .key-insight::before { content: '💡'; font-size: 16px; }
+        
+        .slide-footer {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 50px;
+            padding: 0 50px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            
+            ;
+        }
+        
+        .footer-source { font-size: 11px; color: #94a3b8; }
+        
+        .footer-page { font-size: 11px; color: #94a3b8; }
+    </style>
+
+
+    <div class="slide">
+        <div class="slide-accent"></div>
+        
+        <div class="slide-content">
+            <div class="slide-header">
+                <h1 class="slide-title">Base Case (STEPS): $5.81T by 2050</h1>
+                <p class="slide-subtitle">Value grows +54% despite 18% volume decline</p>
+            </div>
+            
+            <div class="chart-container">
+                <div class="chart-wrapper">
+                    <canvas id="mainChart"></canvas>
+                </div>
+                <div class="key-insight">
+                    Price rises from $1.11/L (2024) to $2.14/L (2050)
+                </div>
+            </div>
+        </div>
+        
+        <div class="slide-footer">
+            <div class="footer-source">Source: IEA World Energy Outlook 2024 STEPS Scenario</div>
+            <div class="footer-page">10 / 16</div>
+        </div>
+    </div>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const ctx = document.getElementById('mainChart').getContext('2d');
+            
+            const annotationPlugin = {
+                id: 'customAnnotations',
+                afterDatasetsDraw(chart) {
+                    const ctx = chart.ctx;
+                    const meta = chart.getDatasetMeta(0);
+                    
+                    // Annotation for 2030
+                    const point2030 = meta.data[2];
+                    ctx.save();
+                    ctx.font = '12px Montserrat';
+                    ctx.fillStyle = '#374151';
+                    ctx.textAlign = 'center';
+                    ctx.fillText('Volume Peak ~3.3T Liters', point2030.x, point2030.y - 15);
+                    
+                    // Draw arrow
+                    ctx.beginPath();
+                    ctx.moveTo(point2030.x, point2030.y - 10);
+                    ctx.lineTo(point2030.x, point2030.y - 2);
+                    ctx.strokeStyle = '#374151';
+                    ctx.lineWidth = 1;
+                    ctx.stroke();
+                    
+                    // Annotation for 2050
+                    const point2050 = meta.data[6];
+                    ctx.font = 'bold 13px Montserrat';
+                    ctx.fillStyle = '#0066CC';
+                    ctx.fillText('+54% Value Growth', point2050.x - 60, point2050.y - 20);
+                    
+                    // Draw arrow
+                    ctx.beginPath();
+                    ctx.moveTo(point2050.x - 50, point2050.y - 15);
+                    ctx.lineTo(point2050.x - 5, point2050.y - 5);
+                    ctx.strokeStyle = '#0066CC';
+                    ctx.lineWidth = 1.5;
+                    ctx.stroke();
+                    
+                    ctx.restore();
+                }
+            };
+            
+            new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: ['2024', '2025', '2030', '2035', '2040', '2045', '2050'],
+                    datasets: [{
+                        label: 'STEPS Value',
+                        data: [3.76, 3.88, 4.42, 4.64, 4.89, 5.33, 5.81],
+                        borderColor: '#0066CC',
+                        backgroundColor: 'rgba(0, 102, 204, 0.08)',
+                        borderWidth: 3,
+                        fill: true,
+                        tension: 0.3,
+                        pointRadius: 5,
+                        pointBackgroundColor: '#0066CC',
+                        pointBorderColor: '#ffffff',
+                        pointBorderWidth: 2,
+                        pointHoverRadius: 7,
+                        pointStyle: function(context) {
+                            return context.dataIndex === 6 ? 'rectRot' : 'circle';
+                        },
+                        pointRadius: function(context) {
+                            return context.dataIndex === 6 ? 8 : 5;
+                        }
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            max: 7,
+                            grid: { 
+                                color: '#e5e7eb',
+                                drawBorder: false
+                            },
+                            ticks: {
+                                callback: function(value) {
+                                    return '$' + value.toFixed(1) + 'T';
+                                },
+                                font: { 
+                                    family: 'Montserrat', 
+                                    size: 12,
+                                    weight: 500
+                                },
+                                color: '#64748b',
+                                padding: 8
+                            }
+                        },
+                        x: {
+                            grid: { 
+                                display: false,
+                                drawBorder: false
+                            },
+                            ticks: {
+                                font: { 
+                                    family: 'Montserrat', 
+                                    size: 12, 
+                                    weight: 500 
+                                },
+                                color: '#374151',
+                                padding: 8
+                            }
+                        }
+                    },
+                    plugins: {
+                        legend: { 
+                            display: false 
+                        },
+                        tooltip: {
+                            backgroundColor: '#1a1a2e',
+                            titleFont: { 
+                                family: 'Montserrat', 
+                                size: 13,
+                                weight: 600
+                            },
+                            bodyFont: { 
+                                family: 'Montserrat', 
+                                size: 12
+                            },
+                            padding: 12,
+                            cornerRadius: 8,
+                            displayColors: false,
+                            callbacks: {
+                                label: function(context) {
+                                    return 'Value: $' + context.parsed.y.toFixed(2) + 'T';
+                                }
+                            }
+                        }
+                    }
+                },
+                plugins: [annotationPlugin]
+            });
+        });
+    </script>
+

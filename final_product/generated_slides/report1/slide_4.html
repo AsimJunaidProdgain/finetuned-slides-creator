@@ -1,0 +1,257 @@
+
+
+
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Value Pool Journey</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        
+        .slide {
+            width: 1280px;
+            height: 720px;
+            background: #ffffff;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .slide-accent {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 8px;
+            background: linear-gradient(90deg, #0066CC 0%, #3399FF 100%);
+        }
+        
+        .slide-content {
+            padding: 48px 50px 25px 50px;
+            height: calc(100% - 50px);
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .slide-header {
+            margin-bottom: 20px;
+        }
+        
+        .slide-title {
+            font-size: 34px;
+            font-weight: 700;
+            color: #1a1a2e;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 6px;
+        }
+        
+        .slide-title::before {
+            content: '';
+            width: 5px;
+            height: 32px;
+            background: linear-gradient(180deg, #0066CC 0%, #3399FF 100%);
+            border-radius: 3px;
+        }
+        
+        .slide-subtitle {
+            font-size: 18px;
+            color: #64748b;
+            margin-left: 19px;
+        }
+        
+        .chart-container { flex: 1; border-radius: 12px; padding: 24px; position: relative; margin-bottom: 20px; }
+        
+        .chart-wrapper { height: 100%; position: relative; width: 85%; margin: 0 auto; }
+        
+        .key-insight { position: absolute; bottom: 20px; right: 20px; border-radius: 0 12px 12px 0; padding: 16px 20px; max-width: 380px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+        
+        .key-insight-text { font-size: 14px; line-height: 1.6; color: #374151; font-weight: 500; }
+        
+        .slide-footer {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 50px;
+            padding: 0 50px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            
+            ;
+        }
+        
+        .footer-source { font-size: 11px; color: #94a3b8; }
+        
+        .footer-page { font-size: 11px; color: #94a3b8; }
+    </style>
+
+
+    <div class="slide">
+        <div class="slide-accent"></div>
+        
+        <div class="slide-content">
+            <div class="slide-header">
+                <h1 class="slide-title">Value Pool Journey: $1.29T to $3.76T</h1>
+                <p class="slide-subtitle">4.55% CAGR with two major disruptions</p>
+            </div>
+            
+            <div class="chart-container">
+                <div class="chart-wrapper">
+                    <canvas id="mainChart"></canvas>
+                </div>
+                <div class="key-insight">
+                    <p class="key-insight-text">2022 peak driven by crude price spike and post-pandemic demand recovery</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="slide-footer">
+            <div class="footer-source">Source: OPEC ASB 2025, US EIA, IMF Exchange Rates</div>
+            <div class="footer-page">4 / 16</div>
+        </div>
+    </div>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const ctx = document.getElementById('mainChart').getContext('2d');
+            
+            const annotationPlugin = {
+                id: 'customAnnotations',
+                afterDatasetsDraw: function(chart) {
+                    const ctx = chart.ctx;
+                    const meta = chart.getDatasetMeta(0);
+                    
+                    // Oil $147/bbl Peak (2008)
+                    const peak2008 = meta.data[4];
+                    ctx.save();
+                    ctx.fillStyle = '#0066CC';
+                    ctx.font = '600 12px Montserrat';
+                    ctx.textAlign = 'center';
+                    ctx.fillText('Oil $147/bbl Peak', peak2008.x, peak2008.y - 20);
+                    
+                    // Financial Crisis (2009)
+                    const crisis2009 = meta.data[5];
+                    ctx.fillStyle = '#DC3545';
+                    ctx.fillText('Financial Crisis', crisis2009.x, crisis2009.y + 30);
+                    
+                    // COVID-19 (2020)
+                    const covid2020 = meta.data[11];
+                    ctx.fillStyle = '#DC3545';
+                    ctx.fillText('COVID-19', covid2020.x, covid2020.y + 30);
+                    
+                    // Post-Pandemic Spike (2022)
+                    const spike2022 = meta.data[12];
+                    ctx.fillStyle = '#0066CC';
+                    ctx.fillText('Post-Pandemic Spike', spike2022.x, spike2022.y - 20);
+                    
+                    ctx.restore();
+                }
+            };
+            
+            new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: ['2000', '2002', '2004', '2006', '2008', '2009', '2010', '2012', '2014', '2016', '2018', '2020', '2022', '2024'],
+                    datasets: [{
+                        label: 'Total Value',
+                        data: [1.29, 1.20, 1.75, 2.59, 3.34, 2.19, 2.68, 3.57, 3.50, 2.25, 3.04, 2.25, 4.65, 3.76],
+                        borderColor: '#0066CC',
+                        backgroundColor: 'rgba(0, 102, 204, 0.08)',
+                        borderWidth: 3,
+                        fill: true,
+                        tension: 0.3,
+                        pointRadius: 5,
+                        pointBackgroundColor: '#0066CC',
+                        pointBorderColor: '#ffffff',
+                        pointBorderWidth: 2,
+                        pointHoverRadius: 7,
+                        pointStyle: function(context) {
+                            const index = context.dataIndex;
+                            return [4, 11, 12].includes(index) ? 'rectRot' : 'circle';
+                        },
+                        pointRadius: function(context) {
+                            const index = context.dataIndex;
+                            return [4, 11, 12].includes(index) ? 7 : 5;
+                        }
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            max: 5,
+                            grid: { 
+                                color: '#e5e7eb',
+                                drawBorder: false
+                            },
+                            ticks: {
+                                callback: function(value) {
+                                    return '$' + value.toFixed(2) + 'T';
+                                },
+                                font: { 
+                                    family: 'Montserrat', 
+                                    size: 11,
+                                    weight: 500
+                                },
+                                color: '#64748b',
+                                padding: 8
+                            }
+                        },
+                        x: {
+                            grid: { 
+                                display: false,
+                                drawBorder: false
+                            },
+                            ticks: {
+                                font: { 
+                                    family: 'Montserrat', 
+                                    size: 11, 
+                                    weight: 500 
+                                },
+                                color: '#374151',
+                                padding: 8
+                            }
+                        }
+                    },
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: {
+                            backgroundColor: '#1a1a2e',
+                            titleFont: { 
+                                family: 'Montserrat', 
+                                size: 12,
+                                weight: 600
+                            },
+                            bodyFont: { 
+                                family: 'Montserrat', 
+                                size: 11 
+                            },
+                            padding: 12,
+                            cornerRadius: 8,
+                            displayColors: false,
+                            callbacks: {
+                                label: function(context) {
+                                    return 'Value: $' + context.parsed.y.toFixed(2) + 'T';
+                                }
+                            }
+                        }
+                    }
+                },
+                plugins: [annotationPlugin]
+            });
+        });
+    </script>
+

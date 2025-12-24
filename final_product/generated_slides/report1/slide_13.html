@@ -1,0 +1,128 @@
+
+
+
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>The Fundamental Shift</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .slide {
+            width: 1280px;
+            height: 720px;
+            background: #FFFBEB;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .slide-accent {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 8px;
+            background: linear-gradient(90deg, #D97706 0%, #F59E0B 100%);
+        }
+
+        .slide-content {
+            padding: 40px;
+            height: calc(100% - 50px);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .insight-icon { font-size: 96px; margin-bottom: 24px; filter: drop-shadow(0 4px 12px rgba(217, 119, 6, 0.3)); }
+
+        .insight-title { font-size: 42px; font-weight: 800; color: #D97706; margin-bottom: 24px; letter-spacing: -0.5px; }
+
+        .main-text { font-size: 16px; line-height: 1.6; color: #1a1a2e; max-width: 800px; margin-bottom: 40px; font-weight: 500; }
+
+        .metrics-container { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-bottom: 40px; width: 100%; max-width: 900px; }
+
+        .metric-item { border-radius: 12px; padding: 24px; transition: all 0.3s ease; }
+
+        .metric-item:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08); }
+
+        .metric-label { font-size: 12px; color: #64748b; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px; font-weight: 600; }
+
+        .metric-value { font-size: 38px; font-weight: 800; line-height: 1; }
+
+        .metric-value.negative { color: #DC3545; }
+
+        .metric-value.positive { color: #28A745; }
+
+        .metric-value.neutral { color: #0066CC; }
+
+        .callout-box { border-radius: 0 12px 12px 0; padding: 20px 28px; max-width: 900px; }
+
+        .callout-text { font-size: 14px; line-height: 1.6; color: #7c2d12; font-weight: 500; }
+
+        .slide-footer {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 50px;
+            padding: 0 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            
+            ;
+            font-size: 11px;
+            color: #94a3b8;
+        }
+    </style>
+
+
+    <div class="slide">
+        <div class="slide-accent"></div>
+        
+        <div class="slide-content">
+            <div class="insight-icon">💡</div>
+            
+            <h1 class="insight-title">The Fundamental Shift</h1>
+            
+            <p class="main-text">
+                Post-2030, value pool growth will be driven primarily by price increases rather than volume growth—a complete reversal from historical patterns where both volume and price contributed.
+            </p>
+            
+            <div class="metrics-container">
+                <div class="metric-item">
+                    <div class="metric-label">2024-2050 Volume Change</div>
+                    <div class="metric-value negative">-18%</div>
+                </div>
+                <div class="metric-item">
+                    <div class="metric-label">2024-2050 Value Change</div>
+                    <div class="metric-value positive">+54%</div>
+                </div>
+                <div class="metric-item">
+                    <div class="metric-label">Price Growth Driver</div>
+                    <div class="metric-value neutral">2.5%/year</div>
+                </div>
+            </div>
+            
+            <div class="callout-box">
+                <p class="callout-text">
+                    Real price increases reflect carbon pricing, reduced refining economies of scale, and infrastructure cost recovery as station throughput declines.
+                </p>
+            </div>
+        </div>
+        
+        <div class="slide-footer">
+            <div class="footer-source">Source: IEA WEO 2024, Analysis</div>
+        </div>
+    </div>
+

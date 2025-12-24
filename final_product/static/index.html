@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slide Generation & Viewer</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <h1>📊 Slide Generation & Viewer</h1>
+            <div class="header-status">
+                <span id="status-indicator" class="status-dot"></span>
+                <span id="status-text">Connecting...</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Control Panel -->
+        <div class="control-panel">
+            <div class="control-section">
+                <label for="report-select">Select Report:</label>
+                <select id="report-select" class="select-input">
+                    <option value="">Loading reports...</option>
+                </select>
+            </div>
+
+            <div class="control-section">
+                <button id="generate-btn" class="btn btn-primary" disabled>
+                    <span class="btn-icon">🚀</span>
+                    Generate Slides
+                </button>
+                <button id="view-btn" class="btn btn-secondary" disabled>
+                    <span class="btn-icon">👁️</span>
+                    View Slides
+                </button>
+                <button id="refresh-btn" class="btn btn-tertiary">
+                    <span class="btn-icon">🔄</span>
+                    Refresh
+                </button>
+            </div>
+
+            <div id="report-info" class="report-info" style="display: none;">
+                <div class="info-item">
+                    <span class="info-label">Status:</span>
+                    <span id="report-status" class="info-value">-</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Slides:</span>
+                    <span id="report-slides" class="info-value">-</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Progress Section -->
+        <div id="progress-section" class="progress-section" style="display: none;">
+            <div class="progress-header">
+                <h3>Generating Slides</h3>
+                <span id="progress-text">Initializing...</span>
+            </div>
+            <div class="progress-bar-container">
+                <div id="progress-bar" class="progress-bar"></div>
+            </div>
+            <div class="progress-details">
+                <span id="progress-details-text">Parallel processing: 2 slides at a time</span>
+            </div>
+        </div>
+
+        <!-- Slides Container -->
+        <div id="slides-container" class="slides-container">
+            <div class="empty-state">
+                <div class="empty-icon">📑</div>
+                <h2>No Slides Loaded</h2>
+                <p>Select a report and click "View Slides" or "Generate Slides" to get started.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Fullscreen Modal -->
+    <div id="fullscreen-modal" class="modal" style="display: none;">
+        <div class="modal-overlay" id="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close">&times;</button>
+            <div class="modal-nav">
+                <button class="modal-nav-btn" id="prev-slide">❮</button>
+                <span id="modal-slide-number">1 / 12</span>
+                <button class="modal-nav-btn" id="next-slide">❯</button>
+            </div>
+            <div class="modal-slide-container">
+                <iframe id="modal-iframe" frameborder="0" width="1280" height="720"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

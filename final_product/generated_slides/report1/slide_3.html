@@ -1,0 +1,80 @@
+
+
+
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Section Divider - Historical Performance</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .slide {
+            width: 1280px;
+            height: 720px;
+            background: #0066CC;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .geometric-pattern { position: absolute; top: 0; left: 0; right: 0; bottom: 0; }
+
+        .geometric-pattern::before { content: ''; position: absolute; width: 600px; height: 600px; border-radius: 50%; top: -300px; right: -300px; }
+
+        .geometric-pattern::after { content: ''; position: absolute; width: 800px; height: 800px; border-radius: 50%; bottom: -400px; left: -400px; }
+
+        .diagonal-lines { position: absolute; top: 0; left: 0; right: 0; bottom: 0; }
+
+        .diagonal-lines::before { content: ''; position: absolute; width: 2px; height: 100%; left: 25%; top: 0; }
+
+        .diagonal-lines::after { content: ''; position: absolute; width: 2px; height: 100%; right: 25%; top: 0; }
+
+        .section-number { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); font-size: 280px; font-weight: 800; color: rgba(255, 255, 255, 0.25); line-height: 1; z-index: 1; }
+
+        .content-wrapper { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center; z-index: 2; width: 80%; max-width: 900px; }
+
+        .section-title { font-size: 42px; font-weight: 700; color: #FFFFFF; margin-bottom: 16px; letter-spacing: -0.5px; }
+
+        .section-subtitle { font-size: 18px; font-weight: 400; color: rgba(255, 255, 255, 0.8); line-height: 1.6; }
+
+        .decorative-dots { position: absolute; bottom: 60px; left: 50%; transform: translateX(-50%); display: flex; gap: 12px; z-index: 2; }
+
+        .dot { width: 8px; height: 8px; border-radius: 50%; }
+
+        .dot.active { width: 24px; border-radius: 4px; }
+
+        .corner-accent { position: absolute; top: 0; right: 0; width: 120px; height: 120px; }
+
+        .corner-accent::before { content: ''; position: absolute; width: 60px; height: 60px; top: 0; right: 0; }
+
+        .corner-accent::after { content: ''; position: absolute; width: 40px; height: 40px; bottom: 0; left: 0; }
+    </style>
+
+
+    <div class="slide">
+        <div class="geometric-pattern"></div>
+        <div class="diagonal-lines"></div>
+        <div class="corner-accent"></div>
+        
+        <div class="section-number">01</div>
+        
+        <div class="content-wrapper">
+            <h1 class="section-title">Historical Performance</h1>
+            <p class="section-subtitle">24 Years of Growth, Disruption, and Recovery (2000-2024)</p>
+        </div>
+        
+        <div class="decorative-dots">
+            <div class="dot active"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+        </div>
+    </div>
+

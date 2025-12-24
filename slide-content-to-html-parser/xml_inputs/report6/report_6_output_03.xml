@@ -1,0 +1,774 @@
+```xml
+<presentation>
+  <metadata>
+    <title>Italy Small Domestic Appliances Market Analysis (2020-2030)</title>
+    <report_type>market_analysis</report_type>
+    <total_slides>18</total_slides>
+    <color_scheme>professional_blue</color_scheme>
+    <audience>executive</audience>
+    
+    <typography>
+      <font_family>Montserrat</font_family>
+      <title_hero>52</title_hero>
+      <title_slide>34</title_slide>
+      <title_section>44</title_section>
+      <subtitle>18</subtitle>
+      <body>15</body>
+      <body_large>17</body_large>
+      <bullet_text>15</bullet_text>
+      <label>12</label>
+      <caption>11</caption>
+      <footer>11</footer>
+      <metric_hero>68</metric_hero>
+      <metric_large>52</metric_large>
+      <metric_medium>38</metric_medium>
+      <metric_small>26</metric_small>
+      <callout_title>18</callout_title>
+      <callout_text>14</callout_text>
+    </typography>
+  </metadata>
+
+  <slide number="1" type="title" template="title_gradient_background_v4">
+    <design>
+      <background_color>#1E3A5F</background_color>
+      <accent_color>#4ECDC4</accent_color>
+      <text_color>#FFFFFF</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title color="#FFFFFF">Italy Small Domestic Appliances Market Analysis</title>
+      <subtitle color="rgba(255,255,255,0.85)">Comprehensive Market Sizing, Segmentation &amp; Five-Year Forecast</subtitle>
+      <metadata_bar position="bottom">
+        <item>Research Period: 2020-2030</item>
+        <item>Report Date: December 17, 2025</item>
+        <item>Scope: Kitchen, Personal Care, Home Care</item>
+      </metadata_bar>
+    </content>
+  </slide>
+
+  <slide number="2" type="executive_summary" template="exec_summary_three_metrics_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E3A5F</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <text_secondary_color>#4b5563</text_secondary_color>
+      <layout>split_horizontal</layout>
+    </design>
+    <content>
+      <title>Executive Summary: Market at a Glance</title>
+      <section position="top" width="100%">
+        <metric_row>
+          <metric_highlight>
+            <value color="#1E3A5F">€2.10B</value>
+            <label>Market Value 2024</label>
+            <context>18.3 million units sold</context>
+          </metric_highlight>
+          <metric_highlight>
+            <value color="#4ECDC4">+5.4%</value>
+            <label>Forecast CAGR</label>
+            <context>2025-2030 base scenario</context>
+          </metric_highlight>
+          <metric_highlight>
+            <value color="#FF6B6B">€2.69B</value>
+            <label>Projected 2030</label>
+            <context>23.4 million units forecast</context>
+          </metric_highlight>
+        </metric_row>
+      </section>
+      <section position="bottom" width="100%">
+        <bullet_points style="key_facts">
+          <point icon="trend_up">Post-pandemic recovery with premiumization driving value over volume growth</point>
+          <point icon="clock">Replacement cycle peak 2026-2028: 3.2M pandemic-era units entering 5-7 year lifecycle</point>
+          <point icon="lightbulb">Smart appliance penetration expected to reach 20-25% by 2030</point>
+          <point icon="alert">Temporary 2025 correction (-1.9%) before resuming growth trajectory</point>
+        </bullet_points>
+      </section>
+    </content>
+    <footer>
+      <source>Source: GfK retail panel data, APPLiA Italia, IMF GDP projections</source>
+    </footer>
+  </slide>
+
+  <slide number="3" type="section_divider" template="section_divider_accent_v1">
+    <design>
+      <background_color>#1E3A5F</background_color>
+      <accent_color>#4ECDC4</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number color="rgba(255,255,255,0.25)">01</section_number>
+      <title color="#FFFFFF">Historical Performance</title>
+      <subtitle color="rgba(255,255,255,0.8)">Pandemic boom to normalization (2020-2024)</subtitle>
+    </content>
+  </slide>
+
+  <slide number="4" type="data_visualization" template="data_viz_chart_callout_v5">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E3A5F</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title>Market Value Trajectory: €1.75B to €2.10B</title>
+      <subtitle>Four distinct phases shaped market evolution over 2020-2024</subtitle>
+      <visualization type="line_chart" height="65%" width="85%">
+        <chart_config>
+          <chart_type>line</chart_type>
+          <x_axis>
+            <label>Year</label>
+            <type>category</type>
+          </x_axis>
+          <y_axis>
+            <label>Market Value (EUR Million)</label>
+            <type>numeric</type>
+            <format>€#,###M</format>
+            <min>1500</min>
+            <max>2500</max>
+          </y_axis>
+          <colors>
+            <primary>#1E3A5F</primary>
+            <secondary>#4ECDC4</secondary>
+          </colors>
+          <legend position="none">false</legend>
+          <grid_lines>true</grid_lines>
+        </chart_config>
+        <data_series>
+          <series name="Market Value" color="#1E3A5F" type="line">
+            <point x="2020" y="1750" label="€1.75B"/>
+            <point x="2021" y="1950" label="€1.95B"/>
+            <point x="2022" y="2020"/>
+            <point x="2023" y="2030"/>
+            <point x="2024" y="2100" label="€2.10B" highlight="true"/>
+            <point x="2025e" y="2060" label="€2.06B"/>
+          </series>
+        </data_series>
+        <annotations>
+          <annotation x="2020" y="1750" type="milestone">Pandemic Boom +13.9%</annotation>
+          <annotation x="2022" y="2020" type="event">Inflation-Driven Value</annotation>
+          <annotation x="2025e" y="2060" type="drop">Temporary Correction -1.9%</annotation>
+        </annotations>
+      </visualization>
+      <key_insight position="bottom_right" style="callout">
+        <text>CAGR 2020-2024: +4.7% despite 2023 plateau</text>
+      </key_insight>
+    </content>
+    <footer>
+      <source>Source: APPLiA Italia/GfK growth rates applied to 2024 baseline; Eurostat HICP</source>
+    </footer>
+  </slide>
+
+  <slide number="5" type="timeline" template="timeline_horizontal_v1">
+    <design>
+      <background_color>#F8FAFC</background_color>
+      <accent_color>#1E3A5F</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>horizontal</layout>
+    </design>
+    <content>
+      <title>Market Evolution: Four Distinct Phases</title>
+      <subtitle>From pandemic surge to normalization and temporary correction</subtitle>
+      <timeline_items direction="horizontal">
+        <item position="1" status="complete">
+          <date>Phase 1</date>
+          <period>2020-2021</period>
+          <title color="#28A745">Pandemic Boom</title>
+          <description>+13.9% (2020), +11.4% (2021). Work-from-home, home cooking, hygiene awareness drove unprecedented demand. Volume reached 17.3M units.</description>
+        </item>
+        <item position="2" status="complete">
+          <date>Phase 2</date>
+          <period>2022</period>
+          <title color="#FFC107">Inflation-Driven</title>
+          <description>+3.6% value growth. Price increases offset volume moderation. HICP appliances +3.0%. Premium segments remained strong.</description>
+        </item>
+        <item position="3" status="complete">
+          <date>Phase 3</date>
+          <period>2023-2024</period>
+          <title color="#1E3A5F">Normalization</title>
+          <description>+0.5% (2023), +3.4% (2024). Market saturation, weak GDP (+0.7%). First volume decline in 2023 (-1.4%).</description>
+        </item>
+        <item position="4" status="in_progress">
+          <date>Phase 4</date>
+          <period>2025e</period>
+          <title color="#DC3545">Correction</title>
+          <description>-1.9% value despite +6.5% volume. ASP decline from €115 to €106/unit. Consumers trading down ahead of expected stimulus.</description>
+        </item>
+      </timeline_items>
+    </content>
+    <footer>
+      <source>Source: APPLiA Italia, GfK, ISTAT consumer data</source>
+    </footer>
+  </slide>
+
+  <slide number="6" type="data_visualization" template="data_viz_dual_chart_v4">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#4ECDC4</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title>Volume vs. Value: Decoupling Dynamics</title>
+      <subtitle>2025 demonstrates counterintuitive pattern - volume up, value down</subtitle>
+      <section position="left" width="55%">
+        <visualization type="bar_chart" height="90%" width="100%">
+          <chart_config>
+            <chart_type>bar</chart_type>
+            <x_axis>
+              <label>Year</label>
+              <type>category</type>
+            </x_axis>
+            <y_axis>
+              <label>Volume (Million Units)</label>
+              <type>numeric</type>
+            </y_axis>
+            <colors>
+              <primary>#4ECDC4</primary>
+            </colors>
+          </chart_config>
+          <data_series>
+            <series name="Volume" color="#4ECDC4">
+              <point x="2020" y="15.7"/>
+              <point x="2021" y="17.3"/>
+              <point x="2022" y="18.1"/>
+              <point x="2023" y="17.8"/>
+              <point x="2024" y="18.3"/>
+              <point x="2025e" y="19.5" highlight="true"/>
+            </series>
+          </data_series>
+        </visualization>
+      </section>
+      <section position="right" width="45%">
+        <callout_box style="info" border_color="#1E3A5F">
+          <icon>📉</icon>
+          <title>2025 ASP Pressure</title>
+          <text>Average Selling Price declining from ~€115/unit (2024) to ~€106/unit (2025) as consumers trade down and retailers intensify promotions.</text>
+        </callout_box>
+        <bullet_points style="default">
+          <point icon="trend_down">Price/mix pressure from economic uncertainty</point>
+          <point icon="clock">Purchase delays awaiting bonus elettrodomestici</point>
+          <point icon="alert">Promotional intensity increasing across retail</point>
+        </bullet_points>
+      </section>
+    </content>
+    <footer>
+      <source>Source: DDay, APPLiA Italia Q1 2025 indicators</source>
+    </footer>
+  </slide>
+
+  <slide number="7" type="section_divider" template="section_divider_geometric_v2">
+    <design>
+      <background_color>#4ECDC4</background_color>
+      <accent_color>#1E3A5F</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number color="rgba(30,58,95,0.25)">02</section_number>
+      <title color="#1E3A5F">Market Segmentation</title>
+      <subtitle color="rgba(30,58,95,0.8)">Category breakdown and competitive dynamics</subtitle>
+    </content>
+  </slide>
+
+  <slide number="8" type="data_visualization" template="data_viz_chart_left_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E3A5F</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title>Category Distribution: Kitchen Leads at 44%</title>
+      <subtitle>€2.10 billion market segmented across three primary categories (2024)</subtitle>
+      <section position="left" width="50%">
+        <visualization type="pie_chart" height="85%" width="100%">
+          <chart_config>
+            <chart_type>donut</chart_type>
+            <colors>
+              <primary>#1E3A5F</primary>
+              <secondary>#4ECDC4</secondary>
+              <tertiary>#FF6B6B</tertiary>
+            </colors>
+            <legend position="bottom">true</legend>
+          </chart_config>
+          <data_series>
+            <series name="Category Share">
+              <point x="Kitchen Appliances" y="924" label="€924M (44%)"/>
+              <point x="Home Care" y="651" label="€651M (31%)"/>
+              <point x="Personal Care" y="525" label="€525M (25%)"/>
+            </series>
+          </data_series>
+        </visualization>
+      </section>
+      <section position="right" width="50%">
+        <bullet_points style="icon_bullets">
+          <point icon="☕">
+            <heading color="#1E3A5F">Kitchen (44%)</heading>
+            <text>Coffee machines, air fryers, food processors. +4.9% YoY driven by Italian espresso culture and cooking innovation.</text>
+          </point>
+          <point icon="🏠">
+            <heading color="#4ECDC4">Home Care (31%)</heading>
+            <text>Vacuums (including robots), irons, steam cleaners. +1.6% YoY with premiumization from robot vacuums.</text>
+          </point>
+          <point icon="💇">
+            <heading color="#FF6B6B">Personal Care (25%)</heading>
+            <text>Hair dryers, shavers, electric toothbrushes. +3.3% recovery from 2023 decline. Mature category.</text>
+          </point>
+        </bullet_points>
+      </section>
+    </content>
+    <footer>
+      <source>Source: APPLiA Italia/GfK 2023 category growth rates</source>
+    </footer>
+  </slide>
+
+  <slide number="9" type="data_visualization" template="data_viz_annotated_v8">
+    <design>
+      <background_color>#F8FAFC</background_color>
+      <accent_color>#1E3A5F</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title>Category Evolution 2020-2025: Kitchen Gains Share</title>
+      <subtitle>Share shift from Personal Care (-1pp) to Kitchen (+2pp) reflects structural preferences</subtitle>
+      <visualization type="stacked_bar_chart" height="70%" width="90%">
+        <chart_config>
+          <chart_type>stacked_bar</chart_type>
+          <x_axis>
+            <label>Year</label>
+            <type>category</type>
+          </x_axis>
+          <y_axis>
+            <label>Market Value (EUR Million)</label>
+            <type>numeric</type>
+            <format>€#,###M</format>
+          </y_axis>
+          <colors>
+            <primary>#1E3A5F</primary>
+            <secondary>#4ECDC4</secondary>
+            <tertiary>#FF6B6B</tertiary>
+          </colors>
+          <legend position="top">true</legend>
+        </chart_config>
+        <data_series>
+          <series name="Kitchen" color="#1E3A5F">
+            <point x="2020" y="735"/>
+            <point x="2021" y="819"/>
+            <point x="2022" y="859"/>
+            <point x="2023" y="881"/>
+            <point x="2024" y="924"/>
+            <point x="2025e" y="906"/>
+          </series>
+          <series name="Home Care" color="#4ECDC4">
+            <point x="2020" y="560"/>
+            <point x="2021" y="624"/>
+            <point x="2022" y="636"/>
+            <point x="2023" y="641"/>
+            <point x="2024" y="651"/>
+            <point x="2025e" y="639"/>
+          </series>
+          <series name="Personal Care" color="#FF6B6B">
+            <point x="2020" y="455"/>
+            <point x="2021" y="507"/>
+            <point x="2022" y="525"/>
+            <point x="2023" y="508"/>
+            <point x="2024" y="525"/>
+            <point x="2025e" y="515"/>
+          </series>
+        </data_series>
+      </visualization>
+    </content>
+    <footer>
+      <source>Source: APPLiA Italia/GfK published growth rates</source>
+    </footer>
+  </slide>
+
+  <slide number="10" type="text_visual" template="text_visual_split_v3">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E3A5F</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title>Kitchen Category Deep Dive: Coffee Culture Advantage</title>
+      <section position="left" width="55%">
+        <subtitle>Structural strength from Italian espresso heritage</subtitle>
+        <bullet_points style="key_facts">
+          <point icon="☕">
+            <heading>80%+ household penetration</heading>
+            <text>Moka pots, capsule machines, and espresso machines considered essential household items, not discretionary purchases.</text>
+          </point>
+          <point icon="trend_up">
+            <heading>Coffee machines +4.6% value (2023)</heading>
+            <text>Sustained momentum as premiumization trend shifts from moka pots (€20-40) to fully automatic machines (€300-1,200).</text>
+          </point>
+          <point icon="star">
+            <heading>Air fryers emerging disruptor</heading>
+            <text>+8.1% value growth in 2023. Multi-cooker integration and health-conscious cooking driving adoption.</text>
+          </point>
+          <point icon="lightbulb">
+            <heading>Smart connectivity gaining traction</heading>
+            <text>App-controlled brewing, personalized profiles, remote scheduling commanding 15-30% price premiums.</text>
+          </point>
+        </bullet_points>
+      </section>
+      <section position="right" width="45%">
+        <callout_box style="success" border_color="#28A745">
+          <icon>🏆</icon>
+          <title>De'Longhi Dominance</title>
+          <text>62.3% of De'Longhi revenues from coffee segment. Italian heritage and engineering reputation create structural competitive moat in this market.</text>
+        </callout_box>
+        <metric_highlight>
+          <value color="#1E3A5F">€924M</value>
+          <label>Kitchen Category 2024</label>
+          <context>44% of total market value</context>
+        </metric_highlight>
+      </section>
+    </content>
+    <footer>
+      <source>Source: De'Longhi Annual Report 2024, APPLiA Italia</source>
+    </footer>
+  </slide>
+
+  <slide number="11" type="comparison" template="comparison_card_grid_v4">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E3A5F</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>multi_column</layout>
+      <columns>4</columns>
+    </design>
+    <content>
+      <title>Competitive Landscape: Key Players by Revenue</title>
+      <subtitle>Mix of global multinationals, European specialists, and Italian heritage brands</subtitle>
+      <comparison_grid columns="4">
+        <item position="1" highlight="true">
+          <header color="#1E3A5F">De'Longhi Group</header>
+          <metric>
+            <value color="#1E3A5F">€3.50B</value>
+            <label>Global 2024</label>
+          </metric>
+          <details>
+            <point>Italy: Dominant Kitchen (coffee)</point>
+            <point>Brands: De'Longhi, Kenwood, Braun, Ariete</point>
+            <point>Europe: 61.6% of revenue</point>
+          </details>
+          <badge color="#28A745">MARKET LEADER</badge>
+        </item>
+        <item position="2">
+          <header color="#4ECDC4">Groupe SEB</header>
+          <metric>
+            <value color="#4ECDC4">€8.3B</value>
+            <label>Global 2024</label>
+          </metric>
+          <details>
+            <point>Italy sites: Omegna, Gradisca</point>
+            <point>Brands: Rowenta, Tefal, Moulinex, Lagostina</point>
+            <point>Strong in Home Care (irons)</point>
+          </details>
+        </item>
+        <item position="3">
+          <header color="#FF6B6B">Versuni (Philips)</header>
+          <metric>
+            <value color="#FF6B6B">€2.9B</value>
+            <label>Global 2023</label>
+          </metric>
+          <details>
+            <point>Dominant Personal Care</point>
+            <point>Shavers, oral hygiene</point>
+            <point>Owned by Hillhouse Capital</point>
+          </details>
+        </item>
+        <item position="4">
+          <header color="#FFC107">Dyson</header>
+          <metric>
+            <value color="#FFC107">£6.6B</value>
+            <label>Global 2024</label>
+          </metric>
+          <details>
+            <point>Ultra-premium positioning</point>
+            <point>Vacuums €300-600, Hair €300-500</point>
+            <point>Drives premiumization</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+    <footer>
+      <source>Source: Company Annual Reports and filings 2024</source>
+    </footer>
+  </slide>
+
+  <slide number="12" type="text_visual" template="text_visual_icon_list_v2">
+    <design>
+      <background_color>#F8FAFC</background_color>
+      <accent_color>#1E3A5F</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>grid</layout>
+    </design>
+    <content>
+      <title>Market Dynamics: Five Key Growth Drivers</title>
+      <subtitle>Structural factors shaping Italian SDA market trajectory</subtitle>
+      <icon_grid columns="2">
+        <item>
+          <icon size="48">💎</icon>
+          <heading color="#1E3A5F">Premiumization</heading>
+          <text>ASP growth +1.5-2.5% annually. Smart appliances commanding 15-30% premiums. Italian preference for design and quality brands (De'Longhi, Smeg, Dyson) supports value migration.</text>
+        </item>
+        <item>
+          <icon size="48">🔄</icon>
+          <heading color="#1E3A5F">Replacement Cycle Peak</heading>
+          <text>3.2M pandemic-era units (2020-2021) entering 5-7 year replacement window. Estimated 300-400K additional replacement units annually during 2026-2028.</text>
+        </item>
+        <item>
+          <icon size="48">🛒</icon>
+          <heading color="#1E3A5F">E-commerce Acceleration</heading>
+          <text>Online penetration grew 10.4% (2021) to 13.2% (2024), projected 18-20% by 2030. Omnichannel behavior dominant - research online, purchase hybrid.</text>
+        </item>
+        <item>
+          <icon size="48">🌱</icon>
+          <heading color="#1E3A5F">Sustainability Focus</heading>
+          <text>EU energy labeling drives A+++ purchases. Italy collected 358K tons RAEE in 2024 (+2.5%). Right-to-repair (July 2026) will transform product design.</text>
+        </item>
+      </icon_grid>
+    </content>
+    <footer>
+      <source>Source: UpTradeBiz, CdC RAEE, Eurostat</source>
+    </footer>
+  </slide>
+
+  <slide number="13" type="key_insight" template="key_insight_stat_prominent_v8">
+    <design>
+      <background_color>#1E3A5F</background_color>
+      <accent_color>#4ECDC4</accent_color>
+      <text_color>#FFFFFF</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <icon>⚡</icon>
+      <metric_highlight>
+        <value color="#4ECDC4">20-25%</value>
+        <label color="#FFFFFF">Smart Appliance Penetration by 2030</label>
+      </metric_highlight>
+      <main_text color="#FFFFFF">
+        IoT-enabled appliances will drive the next wave of premiumization. Robot vacuums with AI navigation, connected coffee machines with personalized profiles, and app-controlled air fryers are reshaping consumer expectations—and commanding significant price premiums.
+      </main_text>
+      <supporting_metrics>
+        <metric>
+          <label color="rgba(255,255,255,0.7)">Current Penetration (2024)</label>
+          <value color="#4ECDC4">8-10%</value>
+        </metric>
+        <metric>
+          <label color="rgba(255,255,255,0.7)">Premium vs. Conventional</label>
+          <value color="#4ECDC4">+15-30%</value>
+        </metric>
+        <metric>
+          <label color="rgba(255,255,255,0.7)">EU IoT Device Users (2024)</label>
+          <value color="#4ECDC4">70%</value>
+        </metric>
+      </supporting_metrics>
+    </content>
+    <footer>
+      <source color="rgba(255,255,255,0.6)">Source: Eurostat IoT statistics, industry analysis</source>
+    </footer>
+  </slide>
+
+  <slide number="14" type="section_divider" template="section_divider_minimal_v3">
+    <design>
+      <background_color>#FF6B6B</background_color>
+      <accent_color>#FFFFFF</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number color="rgba(255,255,255,0.25)">03</section_number>
+      <title color="#FFFFFF">Market Forecast</title>
+      <subtitle color="rgba(255,255,255,0.85)">Three scenarios for 2026-2030 growth trajectory</subtitle>
+    </content>
+  </slide>
+
+  <slide number="15" type="data_visualization" template="data_viz_chart_hero_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E3A5F</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title>Forecast Scenarios: €2.34B to €3.03B Range by 2030</title>
+      <subtitle>Base case projects €2.69B (+5.4% CAGR) with significant scenario variance</subtitle>
+      <visualization type="line_chart" height="68%" width="90%">
+        <chart_config>
+          <chart_type>line</chart_type>
+          <x_axis>
+            <label>Year</label>
+            <type>category</type>
+          </x_axis>
+          <y_axis>
+            <label>Market Value (EUR Million)</label>
+            <type>numeric</type>
+            <format>€#,###M</format>
+            <min>2000</min>
+            <max>3200</max>
+          </y_axis>
+          <colors>
+            <primary>#1E3A5F</primary>
+            <secondary>#4ECDC4</secondary>
+            <tertiary>#FF6B6B</tertiary>
+          </colors>
+          <legend position="top">true</legend>
+          <grid_lines>true</grid_lines>
+        </chart_config>
+        <data_series>
+          <series name="Optimistic (+8.1% CAGR)" color="#28A745" type="line">
+            <point x="2025e" y="2060"/>
+            <point x="2026" y="2250"/>
+            <point x="2027" y="2415"/>
+            <point x="2028" y="2600"/>
+            <point x="2029" y="2805"/>
+            <point x="2030" y="3030" label="€3.03B"/>
+          </series>
+          <series name="Base Case (+5.4% CAGR)" color="#1E3A5F" type="line">
+            <point x="2025e" y="2060"/>
+            <point x="2026" y="2165"/>
+            <point x="2027" y="2280"/>
+            <point x="2028" y="2405"/>
+            <point x="2029" y="2540"/>
+            <point x="2030" y="2685" label="€2.69B" highlight="true"/>
+          </series>
+          <series name="Conservative (+2.6% CAGR)" color="#DC3545" type="line">
+            <point x="2025e" y="2060"/>
+            <point x="2026" y="2080"/>
+            <point x="2027" y="2145"/>
+            <point x="2028" y="2210"/>
+            <point x="2029" y="2275"/>
+            <point x="2030" y="2340" label="€2.34B"/>
+          </series>
+        </data_series>
+        <annotations>
+          <annotation x="2027" type="vertical_line" color="#FFC107">Replacement Peak</annotation>
+        </annotations>
+      </visualization>
+    </content>
+    <footer>
+      <source>Source: Multi-factor forecast model using IMF GDP, Eurostat HICP, replacement cycle analysis</source>
+    </footer>
+  </slide>
+
+  <slide number="16" type="comparison" template="comparison_three_column_v2">
+    <design>
+      <background_color>#F8FAFC</background_color>
+      <accent_color>#1E3A5F</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>multi_column</layout>
+      <columns>3</columns>
+    </design>
+    <content>
+      <title>Scenario Analysis: Key Assumptions &amp; Triggers</title>
+      <subtitle>Understanding the drivers behind each forecast pathway</subtitle>
+      <comparison_grid columns="3">
+        <item position="1">
+          <header color="#DC3545">Conservative</header>
+          <metric>
+            <value color="#DC3545">€2.34B</value>
+            <label>CAGR +2.6%</label>
+          </metric>
+          <details>
+            <point>GDP growth 0.5% vs 0.7% forecast</point>
+            <point>Smart adoption limited to &lt;15%</point>
+            <point>Lifespans extend to 8-10 years</point>
+            <point>No bonus elettrodomestici</point>
+            <point>Chinese brands suppress ASPs</point>
+          </details>
+        </item>
+        <item position="2" highlight="true">
+          <header color="#1E3A5F">Base Case</header>
+          <metric>
+            <value color="#1E3A5F">€2.69B</value>
+            <label>CAGR +5.4%</label>
+          </metric>
+          <details>
+            <point>GDP +0.7% CAGR per IMF</point>
+            <point>Smart penetration 20-25%</point>
+            <point>Normal 5-7 year lifecycles</point>
+            <point>Premiumization +2.5% annually</point>
+            <point>Replacement peak 2026-2028</point>
+          </details>
+          <badge color="#1E3A5F">MOST LIKELY</badge>
+        </item>
+        <item position="3">
+          <header color="#28A745">Optimistic</header>
+          <metric>
+            <value color="#28A745">€3.03B</value>
+            <label>CAGR +8.1%</label>
+          </metric>
+          <details>
+            <point>GDP recovery +1.0-1.2%</point>
+            <point>Smart adoption 30%+</point>
+            <point>Bonus stimulus €300-500M</point>
+            <point>Premiumization +3.5%</point>
+            <point>Western brands maintain pricing</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+    <footer>
+      <source>Source: IMF WEO, scenario modeling based on historical patterns</source>
+    </footer>
+  </slide>
+
+  <slide number="17" type="takeaways" template="takeaways_numbered_list_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E3A5F</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>centered_list</layout>
+    </design>
+    <content>
+      <title>Strategic Implications &amp; Recommendations</title>
+      <takeaway_list style="numbered_highlights">
+        <takeaway number="1" icon="📅">
+          <heading color="#1E3A5F">Target 2026-2027 for Major Launches</heading>
+          <text>Replacement cycle peak offers 2-3 year window of elevated demand. Position new products as smart upgrades with energy efficiency benefits to capture replacement volume.</text>
+        </takeaway>
+        <takeaway number="2" icon="🔌">
+          <heading color="#1E3A5F">Invest in Smart/IoT Capabilities</heading>
+          <text>20-25% smart penetration by 2030 will drive premiumization. Focus on ease-of-use for older demographics (40%+ of population over 50) to unlock mainstream adoption.</text>
+        </takeaway>
+        <takeaway number="3" icon="🛠️">
+          <heading color="#1E3A5F">Build Repair Service Networks</heading>
+          <text>EU Right-to-Repair (July 2026 implementation) makes service capability a competitive advantage. Brands with authorized repair networks and spare parts availability will gain consumer trust.</text>
+        </takeaway>
+        <takeaway number="4" icon="🌐">
+          <heading color="#1E3A5F">Excel in Omnichannel</heading>
+          <text>Online penetration reaching 18-20% by 2030, but physical retail remains dominant. Seamless online-offline experiences critical; D2C investment captures margin and brand control.</text>
+        </takeaway>
+        <takeaway number="5" icon="☕">
+          <heading color="#1E3A5F">Leverage Italian Coffee Heritage</heading>
+          <text>Kitchen category's structural strength (44% share, +4.9% YoY) rooted in espresso culture provides insulation from economic cycles. Premium coffee machines offer growth runway.</text>
+        </takeaway>
+      </takeaway_list>
+    </content>
+  </slide>
+
+  <slide number="18" type="closing" template="closing_contact_v2">
+    <design>
+      <background_color>#1E3A5F</background_color>
+      <accent_color>#4ECDC4</accent_color>
+      <text_color>#FFFFFF</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title color="#FFFFFF">Thank You</title>
+      <subtitle color="rgba(255,255,255,0.85)">Italy SDA Market: €2.10B Today → €2.69B by 2030</subtitle>
+      <body color="rgba(255,255,255,0.7)">
+        Questions &amp; Discussion
+      </body>
+      <metadata_bar position="bottom">
+        <item>Confidence Score: 70/100</item>
+        <item>Primary Sources: GfK, APPLiA Italia, Eurostat, IMF</item>
+      </metadata_bar>
+    </content>
+  </slide>
+
+</presentation>
+```

@@ -1,0 +1,613 @@
+```xml
+<presentation>
+  <metadata>
+    <title>Recent Trends in Snacking Category – Saudi Arabia</title>
+    <report_type>market_analysis</report_type>
+    <total_slides>16</total_slides>
+    <color_scheme>vibrant_multi</color_scheme>
+    <audience>executive</audience>
+    
+    <typography>
+      <font_family>Inter</font_family>
+      <title_hero>52</title_hero>
+      <title_slide>30</title_slide>
+      <title_section>38</title_section>
+      <subtitle>16</subtitle>
+      <body>13</body>
+      <body_large>15</body_large>
+      <bullet_text>13</bullet_text>
+      <label>11</label>
+      <caption>11</caption>
+      <footer>11</footer>
+      <metric_hero>60</metric_hero>
+      <metric_large>44</metric_large>
+      <metric_medium>32</metric_medium>
+      <metric_small>22</metric_small>
+      <callout_title>16</callout_title>
+      <callout_text>13</callout_text>
+    </typography>
+  </metadata>
+
+  <slide number="1" type="title" template="title_gradient_background_v4">
+    <design>
+      <background_color>#1E3A5F</background_color>
+      <accent_color>#F59E0B</accent_color>
+      <text_color>#FFFFFF</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title color="#FFFFFF">Recent Trends in Snacking Category</title>
+      <subtitle color="rgba(255,255,255,0.85)">Saudi Arabia Market Analysis 2023-2025</subtitle>
+      <metadata_bar position="bottom">
+        <item>Research Period: 2023-2025</item>
+        <item>Report Date: December 17, 2025</item>
+        <item>Scope: Consumer Behavior, Innovation, Distribution, Pricing</item>
+      </metadata_bar>
+    </content>
+  </slide>
+
+  <slide number="2" type="executive_summary" template="exec_summary_three_metrics_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E3A5F</accent_color>
+      <text_color>#1F2937</text_color>
+      <text_secondary_color>#4B5563</text_secondary_color>
+      <layout>split_horizontal</layout>
+    </design>
+    <content>
+      <title>Market at a Glance: Seven Defining Trends</title>
+      <section position="top" width="100%">
+        <metric_highlight>
+          <value color="#1E3A5F">62%</value>
+          <label>Consider Health in Food Choices</label>
+        </metric_highlight>
+        <metric_highlight>
+          <value color="#059669">+45%</value>
+          <label>E-commerce YoY Growth</label>
+        </metric_highlight>
+        <metric_highlight>
+          <value color="#F59E0B">78%</value>
+          <label>Actively Seek Promotions</label>
+        </metric_highlight>
+      </section>
+      <section position="bottom" width="100%">
+        <bullet_points style="icon_bullets">
+          <point icon="trend_up">Health-conscious consumption rising with regulatory support (SFDA trans-fat ban, menu disclosure)</point>
+          <point icon="lightbulb">Product innovation accelerating: high-protein, localized flavors, functional formats</point>
+          <point icon="globe">E-commerce and quick commerce expanding premium/niche snack access</point>
+          <point icon="money">Premiumization coexisting with value-seeking: dual consumer tracks</point>
+          <point icon="calendar">Ramadan drives 53% of consumers to increase spending by >50%</point>
+        </bullet_points>
+      </section>
+    </content>
+    <footer>
+      <source>Source: PwC Voice of Consumer 2024, NielsenIQ via Argaam, Steady Pace Consultancy</source>
+    </footer>
+  </slide>
+
+  <slide number="3" type="section_divider" template="section_divider_accent_v1">
+    <design>
+      <background_color>#1E3A5F</background_color>
+      <accent_color>#F59E0B</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number color="rgba(255,255,255,0.25)">01</section_number>
+      <title color="#FFFFFF">Consumer Behavior Trends</title>
+      <subtitle color="rgba(255,255,255,0.75)">Young demographics, health consciousness, and seasonal patterns</subtitle>
+    </content>
+  </slide>
+
+  <slide number="4" type="data_visualization" template="data_viz_chart_left_v2">
+    <design>
+      <background_color>#F9FAFB</background_color>
+      <accent_color>#1E3A5F</accent_color>
+      <text_color>#1F2937</text_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title>Consumer Behavior Indicators</title>
+      <subtitle>Health awareness and value consciousness drive purchasing decisions</subtitle>
+      <section position="left" width="55%">
+        <visualization type="bar_chart" height="85%" width="100%">
+          <chart_config>
+            <chart_type>bar</chart_type>
+            <x_axis>
+              <label>Behavior Indicator</label>
+              <type>category</type>
+            </x_axis>
+            <y_axis>
+              <label>% of Respondents</label>
+              <type>percentage</type>
+              <format>0%</format>
+              <max>100</max>
+            </y_axis>
+            <colors>
+              <primary>#1E3A5F</primary>
+              <secondary>#F59E0B</secondary>
+            </colors>
+            <legend position="none">false</legend>
+            <grid_lines>true</grid_lines>
+          </chart_config>
+          <data_series>
+            <series name="Percentage" color="#1E3A5F">
+              <point x="Consider Personal Health" y="62"/>
+              <point x="Read Nutritional Info" y="48"/>
+              <point x="Seek Promotions" y="78"/>
+              <point x="Pay More for Quality" y="71"/>
+              <point x="Ramadan Spend +50%" y="53"/>
+            </series>
+          </data_series>
+        </visualization>
+      </section>
+      <section position="right" width="45%">
+        <bullet_points style="key_facts">
+          <point icon="users">71% under 35 years old – digitally fluent, on-the-go snacking occasions</point>
+          <point icon="check">49% visit physical stores daily/weekly but demand convenience technologies</point>
+          <point icon="trend_up">Premium/luxury items account for ~25% of FMCG spending</point>
+        </bullet_points>
+        <callout_box style="info" border_color="#1E3A5F">
+          <icon>💡</icon>
+          <title>Dual Behavior</title>
+          <text>Consumers trade up for indulgence (chocolate, nuts) while hunting deals on everyday snacks (chips).</text>
+        </callout_box>
+      </section>
+    </content>
+    <footer>
+      <source>Source: PwC Voice of Consumer 2024, GASTAT Census 2022, NielsenIQ via Argaam</source>
+    </footer>
+  </slide>
+
+  <slide number="5" type="key_insight" template="key_insight_comparison_v9">
+    <design>
+      <background_color>#FEF3C7</background_color>
+      <accent_color>#F59E0B</accent_color>
+      <text_color>#1F2937</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <icon>🌙</icon>
+      <title color="#92400E">Ramadan: The Snacking Superbowl</title>
+      <main_text>
+        53% of Saudi consumers increase spending by more than 50% during Ramadan. Large stores preferred by 48% of respondents for extensive promotional offers including discounts and BOGO deals.
+      </main_text>
+      <supporting_metrics>
+        <metric>
+          <label>Start Shopping Early</label>
+          <value color="#F59E0B">39% in last week, 35% two weeks prior</value>
+        </metric>
+        <metric>
+          <label>Key Categories</label>
+          <value color="#1E3A5F">Dates, maamoul, premium chocolates, gifting assortments</value>
+        </metric>
+      </supporting_metrics>
+    </content>
+    <footer>
+      <source>Source: Steady Pace Consultancy Ramadan Consumer Study, February 2025</source>
+    </footer>
+  </slide>
+
+  <slide number="6" type="section_divider" template="section_divider_minimal_v2">
+    <design>
+      <background_color>#059669</background_color>
+      <accent_color>#FFFFFF</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number color="rgba(255,255,255,0.25)">02</section_number>
+      <title color="#FFFFFF">Product Innovation Trends</title>
+      <subtitle color="rgba(255,255,255,0.8)">Health reformulation, localized flavors, and functional formats</subtitle>
+    </content>
+  </slide>
+
+  <slide number="7" type="comparison" template="comparison_card_grid_v4">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#059669</accent_color>
+      <text_color>#1F2937</text_color>
+      <layout>grid</layout>
+      <columns>4</columns>
+    </design>
+    <content>
+      <title>Innovation Themes Shaping the Market</title>
+      <subtitle>Brands reformulating and innovating to meet evolving consumer demands</subtitle>
+      <comparison_grid columns="4">
+        <item position="1">
+          <header color="#059669">Health-Forward</header>
+          <icon>🥗</icon>
+          <details>
+            <point>Forno baked chips (Tomato & Herbs, Cheese Onion)</point>
+            <point>Reduced sugar formulations</point>
+            <point>Clean label positioning – natural ingredients</point>
+            <point>Portion control formats (48g, 90g single-serve)</point>
+          </details>
+        </item>
+        <item position="2">
+          <header color="#F59E0B">Localized Flavors</header>
+          <icon>🌍</icon>
+          <details>
+            <point>Lay's Labneh & Mint, Lebanese Mix</point>
+            <point>Al Batal Chili Lime regional spices</point>
+            <point>Galaxy Pistachio Kunafa fusion</point>
+            <point>Cultural resonance driving differentiation</point>
+          </details>
+        </item>
+        <item position="3">
+          <header color="#1E3A5F">Functional Snacking</header>
+          <icon>💪</icon>
+          <details>
+            <point>Barebells, FULFIL, Think protein bars</point>
+            <point>15-20g protein per bar, low sugar</point>
+            <point>Targeting gym-goers and fitness enthusiasts</point>
+            <point>Premium pricing: ~62 SAR/100g</point>
+          </details>
+        </item>
+        <item position="4">
+          <header color="#DC2626">Traditional Fusion</header>
+          <icon>🌴</icon>
+          <details>
+            <point>Tamrah dates-in-chocolate</point>
+            <point>Stuffed dates with almonds, pistachios</point>
+            <point>Modern packaging for gifting</point>
+            <point>Strong Ramadan/Eid performance</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+    <footer>
+      <source>Source: Carrefour KSA, Danube, Noon product listings, December 2025</source>
+    </footer>
+  </slide>
+
+  <slide number="8" type="text_visual" template="text_visual_split_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E3A5F</accent_color>
+      <text_color>#1F2937</text_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title>Pack Architecture: Pricing Segmentation Strategy</title>
+      <section position="left" width="50%">
+        <subtitle>Chips Pack Sizes</subtitle>
+        <bullet_points style="default">
+          <point icon="check">48g single-serve: 7.29 SAR/100g – on-the-go, convenience premium</point>
+          <point icon="check">90g small: 7.22 SAR/100g – personal consumption</point>
+          <point icon="check">155-180g standard: 3.06-3.55 SAR/100g – home sharing</point>
+          <point icon="check">190g promo: 2.11 SAR/100g – bulk value play</point>
+        </bullet_points>
+        <callout_box style="warning" border_color="#F59E0B">
+          <icon>📊</icon>
+          <title>Convenience Premium</title>
+          <text>Consumers pay 2.0-2.4x more per 100g for single-serve formats vs. promotional large packs.</text>
+        </callout_box>
+      </section>
+      <section position="right" width="50%">
+        <subtitle>Chocolate Pack Sizes</subtitle>
+        <bullet_points style="default">
+          <point icon="check">36g single bar: 10.97 SAR/100g – impulse, checkout</point>
+          <point icon="check">80-100g standard: 10.63-16.00 SAR/100g – personal treat</point>
+          <point icon="check">24-bar multipack: 9.16-9.66 SAR/100g – family, workplace</point>
+          <point icon="check">900g sharing box: ~10-11 SAR/100g – gatherings, Ramadan</point>
+        </bullet_points>
+        <callout_box style="info" border_color="#1E3A5F">
+          <icon>🎁</icon>
+          <title>Multi-tier Strategy</title>
+          <text>Brands capture both convenience-seekers and value-hunters through format differentiation.</text>
+        </callout_box>
+      </section>
+    </content>
+    <footer>
+      <source>Source: Carrefour KSA, Lulu Hypermarket pricing, December 2025</source>
+    </footer>
+  </slide>
+
+  <slide number="9" type="section_divider" template="section_divider_geometric_v3">
+    <design>
+      <background_color>#7C3AED</background_color>
+      <accent_color>#FFFFFF</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number color="rgba(255,255,255,0.25)">03</section_number>
+      <title color="#FFFFFF">Distribution & Competitive Landscape</title>
+      <subtitle color="rgba(255,255,255,0.8)">Channel evolution and market dynamics</subtitle>
+    </content>
+  </slide>
+
+  <slide number="10" type="process_flow" template="process_horizontal_v1">
+    <design>
+      <background_color>#F9FAFB</background_color>
+      <accent_color>#7C3AED</accent_color>
+      <text_color>#1F2937</text_color>
+      <layout>horizontal</layout>
+    </design>
+    <content>
+      <title>Distribution Channel Evolution</title>
+      <subtitle>Physical retail dominates but digital channels growing rapidly</subtitle>
+      <process_steps direction="horizontal" connector="arrow">
+        <step number="1" color="#1E3A5F">
+          <icon>🏪</icon>
+          <title>Hypermarkets</title>
+          <description>Carrefour, Lulu, Danube – 100+ SKUs, heavy promotions, broadest assortment</description>
+        </step>
+        <step number="2" color="#059669">
+          <icon>🛒</icon>
+          <title>Supermarkets</title>
+          <description>Tamimi, Panda – regional presence, convenience locations</description>
+        </step>
+        <step number="3" color="#F59E0B">
+          <icon>📱</icon>
+          <title>E-commerce</title>
+          <description>~5% of FMCG but +45% YoY growth – premium/niche focus</description>
+        </step>
+        <step number="4" color="#DC2626">
+          <icon>⚡</icon>
+          <title>Quick Commerce</title>
+          <description>Nana, Jahez – 15-30 min delivery, protein bars, specialty items</description>
+        </step>
+      </process_steps>
+      <callout_box style="info" border_color="#7C3AED">
+        <icon>🚀</icon>
+        <title>Quick Commerce Opportunity</title>
+        <text>Addresses evening cravings, Ramadan suhoor, and last-minute gifting – popular among urban youth.</text>
+      </callout_box>
+    </content>
+    <footer>
+      <source>Source: NielsenIQ via Argaam, retailer observations, December 2025</source>
+    </footer>
+  </slide>
+
+  <slide number="11" type="comparison" template="comparison_versus_v5">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E3A5F</accent_color>
+      <text_color>#1F2937</text_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title>Competitive Dynamics: Global vs Local</title>
+      <subtitle>Local brands leverage price and cultural resonance to compete</subtitle>
+      <comparison_grid columns="2">
+        <item position="1">
+          <header color="#1E3A5F">Multinational Giants</header>
+          <metric>
+            <value color="#1E3A5F">7.29 SAR/100g</value>
+            <label>Lay's 48g pricing</label>
+          </metric>
+          <details>
+            <point>PepsiCo: Lay's, Doritos, Cheetos – dominant shelf presence</point>
+            <point>Mars: Galaxy, Snickers, Twix – premium sub-lines (Fusion, Kunafa)</point>
+            <point>Mondelēz: Cadbury, Oreo – strong biscuit/chocolate presence</point>
+            <point>Strategy: Localized flavors (Labneh & Mint), heavy promotions</point>
+          </details>
+        </item>
+        <item position="2">
+          <header color="#059669">Local & Regional Brands</header>
+          <metric>
+            <value color="#059669">3.55 SAR/100g</value>
+            <label>Al Batal 155g pricing</label>
+          </metric>
+          <details>
+            <point>Al Batal, Tasali: 51% price advantage vs. Lay's at full price</point>
+            <point>Forno: Baked chips capturing health-conscious segment</point>
+            <point>Al Rifai: Premium nuts heritage (19.59 SAR/100g)</point>
+            <point>Patchi, Tamrah: Regional premiumization in gifting/traditional</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+    <footer>
+      <source>Source: Carrefour KSA, Lulu, Danube product listings, December 2025</source>
+    </footer>
+  </slide>
+
+  <slide number="12" type="data_visualization" template="data_viz_chart_hero_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E3A5F</accent_color>
+      <text_color>#1F2937</text_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title>Price Tier Architecture: Chips vs Chocolate</title>
+      <subtitle>Clear segmentation enables targeting diverse consumer segments (SAR/100g, December 2025)</subtitle>
+      <visualization type="bar_chart" height="70%" width="95%">
+        <chart_config>
+          <chart_type>bar</chart_type>
+          <x_axis>
+            <label>Product Tier</label>
+            <type>category</type>
+          </x_axis>
+          <y_axis>
+            <label>Price (SAR/100g)</label>
+            <type>currency</type>
+            <format>0.00</format>
+            <max>45</max>
+          </y_axis>
+          <colors>
+            <primary>#1E3A5F</primary>
+            <secondary>#F59E0B</secondary>
+            <tertiary>#059669</tertiary>
+            <quaternary>#DC2626</quaternary>
+          </colors>
+          <legend position="bottom">true</legend>
+          <grid_lines>true</grid_lines>
+        </chart_config>
+        <data_series>
+          <series name="Price per 100g" color="#1E3A5F">
+            <point x="Chips - Value (Promo)" y="1.77" label="Tasali"/>
+            <point x="Chips - Mainstream" y="3.06" label="Lay's 155g"/>
+            <point x="Chips - Convenience" y="7.29" label="Lay's 48g"/>
+            <point x="Chocolate - Core" y="10.63" label="Galaxy 80g"/>
+            <point x="Chocolate - Premium Sub-line" y="16.00" label="Galaxy Fusion"/>
+            <point x="Chocolate - Imported Premium" y="31.95" label="Lindt"/>
+            <point x="Chocolate - Ultra-Premium" y="40.87" label="Patchi"/>
+          </series>
+        </data_series>
+        <annotations>
+          <annotation x="Chocolate - Ultra-Premium" y="40.87" type="peak">3.8x vs Core Galaxy</annotation>
+        </annotations>
+      </visualization>
+      <key_insight position="bottom_right" style="callout">
+        <text>Premium willingness: 71% pay more for quality; 25% of FMCG spend on premium/luxury</text>
+      </key_insight>
+    </content>
+    <footer>
+      <source>Source: Carrefour KSA, Lulu, Patchi pricing, December 2025</source>
+    </footer>
+  </slide>
+
+  <slide number="13" type="data_visualization" template="data_viz_annotated_v8">
+    <design>
+      <background_color>#FEF2F2</background_color>
+      <accent_color>#DC2626</accent_color>
+      <text_color>#1F2937</text_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title>Promotional Intensity: Deep Discounting Prevalent</title>
+      <subtitle>Carrefour "Crazy Deals" – 48-52% off list prices on mainstream chips</subtitle>
+      <visualization type="bar_chart" height="65%" width="90%">
+        <chart_config>
+          <chart_type>stacked_bar</chart_type>
+          <x_axis>
+            <label>Product</label>
+            <type>category</type>
+          </x_axis>
+          <y_axis>
+            <label>Price (SAR/100g)</label>
+            <type>currency</type>
+            <format>0.00</format>
+          </y_axis>
+          <colors>
+            <primary>#DC2626</primary>
+            <secondary>#D1D5DB</secondary>
+          </colors>
+          <legend position="bottom">true</legend>
+          <grid_lines>true</grid_lines>
+        </chart_config>
+        <data_series>
+          <series name="Promotional Price" color="#DC2626">
+            <point x="Tasali 155g" y="1.77"/>
+            <point x="Cheetos 190g" y="2.11"/>
+            <point x="Lay's 155g" y="3.06"/>
+            <point x="Doritos 12x21g" y="3.15"/>
+            <point x="Forno 160g" y="2.66"/>
+          </series>
+          <series name="Regular Price" color="#D1D5DB">
+            <point x="Tasali 155g" y="1.94"/>
+            <point x="Cheetos 190g" y="2.10"/>
+            <point x="Lay's 155g" y="3.07"/>
+            <point x="Doritos 12x21g" y="3.15"/>
+            <point x="Forno 160g" y="2.72"/>
+          </series>
+        </data_series>
+      </visualization>
+      <callout_box style="warning" border_color="#DC2626">
+        <icon>⚠️</icon>
+        <title>Margin Pressure</title>
+        <text>Heavy discounting trains consumers to wait for deals, compressing full-price sales and potentially undermining brand equity over time.</text>
+      </callout_box>
+    </content>
+    <footer>
+      <source>Source: Carrefour KSA "Crazy Deals" promotional data, December 2025</source>
+    </footer>
+  </slide>
+
+  <slide number="14" type="takeaways" template="takeaways_icon_grid_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E3A5F</accent_color>
+      <text_color>#1F2937</text_color>
+      <layout>grid</layout>
+    </design>
+    <content>
+      <title>Category-Specific Highlights</title>
+      <subtitle>Key dynamics across savory, sweet, healthy, and traditional segments</subtitle>
+      <icon_grid columns="2">
+        <item>
+          <icon>🥔</icon>
+          <heading>Savory Snacks</heading>
+          <text>Baked variants rising (Forno), localized flavors (Labneh & Mint), promotional warfare (48-52% off). Local brands (Al Batal at 3.55 SAR/100g) challenge multinationals.</text>
+        </item>
+        <item>
+          <icon>🍫</icon>
+          <heading>Sweet Snacks</heading>
+          <text>Galaxy multi-tier strategy (10.63 to 39.94 SAR/100g). Premium imports (Lindt, Godiva) expanding. Dates-chocolate hybrids (Tamrah) bridge tradition and modernity.</text>
+        </item>
+        <item>
+          <icon>💪</icon>
+          <heading>Healthy/BFY Snacks</heading>
+          <text>Protein bars entering via quick-commerce (61.89 SAR/100g). Premium nuts (Al Rifai 19.59 SAR/100g). SFDA regulations favor reformulated products.</text>
+        </item>
+        <item>
+          <icon>🌴</icon>
+          <heading>Traditional Snacks</heading>
+          <text>Dates, maamoul, halva with Ramadan/Eid peaks. Premium packaging innovation for gifting. Fusion products (Galaxy Pistachio Kunafa) modernizing tradition.</text>
+        </item>
+      </icon_grid>
+    </content>
+    <footer>
+      <source>Source: Retailer category observations, Carrefour, Danube, Lulu, December 2025</source>
+    </footer>
+  </slide>
+
+  <slide number="15" type="recommendations" template="recommendations_priority_v1">
+    <design>
+      <background_color>#F0FDF4</background_color>
+      <accent_color>#059669</accent_color>
+      <text_color>#1F2937</text_color>
+      <layout>centered_list</layout>
+    </design>
+    <content>
+      <title>Future Outlook: 10 Trends to Watch</title>
+      <recommendation_list>
+        <recommendation priority="1" badge_color="#DC2626">
+          <heading>Health Reformulation Acceleration</heading>
+          <text>SFDA regulations (trans-fat ban, menu disclosure) intensify demand for reduced-sugar, high-protein, clean-label snacks. Brands with transparent labeling gain advantage.</text>
+        </recommendation>
+        <recommendation priority="2" badge_color="#F59E0B">
+          <heading>E-commerce & Quick Commerce Maturation</heading>
+          <text>+45% YoY growth continues. Optimize for online discovery, develop digital-first SKUs, subscription packs. Quick commerce expands into premium/niche segments.</text>
+        </recommendation>
+        <recommendation priority="3" badge_color="#059669">
+          <heading>Dual-Track Consumer Strategy</heading>
+          <text>Deploy portfolio spanning multiple price tiers. Premium sub-brands for indulgence categories; aggressive promotions for everyday snacks. Pack-size ladders critical.</text>
+        </recommendation>
+        <recommendation priority="4" badge_color="#1E3A5F">
+          <heading>Flavor Localization Imperative</heading>
+          <text>Beyond novelty – Za'atar, Labneh, Kunafa become strategic differentiators. Collaborate with local culinary experts; time limited editions to festivals.</text>
+        </recommendation>
+        <recommendation priority="5" badge_color="#7C3AED">
+          <heading>Ramadan Optimization</heading>
+          <text>Earlier assortment introductions (3-4 weeks pre-Ramadan). Limited-edition packaging, bundled gift sets, enhanced digital campaigns targeting seasonal search trends.</text>
+        </recommendation>
+      </recommendation_list>
+    </content>
+    <footer>
+      <source>Source: Trend analysis based on 2023-2025 market observations</source>
+    </footer>
+  </slide>
+
+  <slide number="16" type="closing" template="closing_contact_v2">
+    <design>
+      <background_color>#1E3A5F</background_color>
+      <accent_color>#F59E0B</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title color="#FFFFFF">Thank You</title>
+      <subtitle color="rgba(255,255,255,0.85)">Questions &amp; Discussion</subtitle>
+      <callout_box style="info" border_color="#F59E0B">
+        <title color="#FFFFFF">Key Takeaway</title>
+        <text color="rgba(255,255,255,0.9)">Saudi Arabia's snacking market is bifurcating: health-conscious, premium-seeking segments coexist with value-driven, promotion-responsive consumers. Success requires dual capability – innovation for urban youth, cultural relevance for mass-market reach.</text>
+      </callout_box>
+    </content>
+    <footer>
+      <source>Confidence Score: 80/100 | Research Period: 2023-2025</source>
+    </footer>
+  </slide>
+
+</presentation>
+```

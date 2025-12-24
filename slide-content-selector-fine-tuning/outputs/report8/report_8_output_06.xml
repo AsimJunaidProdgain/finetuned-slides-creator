@@ -1,0 +1,687 @@
+```xml
+<presentation>
+  <metadata>
+    <title>Global Public Transit Fleet & Infrastructure Market</title>
+    <report_type>market_analysis</report_type>
+    <total_slides>16</total_slides>
+    <color_scheme>professional_blue</color_scheme>
+    <audience>executive</audience>
+    
+    <typography>
+      <font_family>Montserrat</font_family>
+      <title_hero>48</title_hero>
+      <title_slide>30</title_slide>
+      <title_section>38</title_section>
+      <subtitle>16</subtitle>
+      <body>13</body>
+      <body_large>15</body_large>
+      <bullet_text>13</bullet_text>
+      <label>11</label>
+      <caption>11</caption>
+      <footer>11</footer>
+      <metric_hero>60</metric_hero>
+      <metric_large>44</metric_large>
+      <metric_medium>32</metric_medium>
+      <metric_small>22</metric_small>
+      <callout_title>16</callout_title>
+      <callout_text>13</callout_text>
+    </typography>
+  </metadata>
+
+  <slide number="1" type="title" template="title_gradient_background_v4">
+    <design>
+      <background_color>#0A2540</background_color>
+      <accent_color>#00D4AA</accent_color>
+      <text_color>#FFFFFF</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title color="#FFFFFF">Global Public Transit Fleet &amp; Infrastructure Market</title>
+      <subtitle color="rgba(255,255,255,0.85)">Urban Transit CAPEX Analysis: Buses, Rail Vehicles &amp; Fixed Infrastructure</subtitle>
+      <metadata_bar position="bottom">
+        <item>Research Period: 2020-2030</item>
+        <item>Report Date: December 17, 2025</item>
+        <item>Scope: Global Market Sizing</item>
+      </metadata_bar>
+    </content>
+  </slide>
+
+  <slide number="2" type="executive_summary" template="exec_summary_dashboard_v5">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0066CC</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>grid</layout>
+    </design>
+    <content>
+      <title>Executive Summary: $182.5B Market in 2024</title>
+      <section position="top" width="100%">
+        <metric_highlight>
+          <value color="#0066CC">$182.5B</value>
+          <label>Global Market Size 2024</label>
+          <context>Growing at 5.3% CAGR from $148.2B in 2020</context>
+        </metric_highlight>
+      </section>
+      <section position="left" width="50%">
+        <bullet_points style="icon_bullets">
+          <point icon="chart">Infrastructure CAPEX dominates at $117.3B (64.3% of market)</point>
+          <point icon="globe">Asia-Pacific leads with 49% market share ($89.4B)</point>
+          <point icon="trend_up">Metro/Subway segment largest at 47.8% ($87.3B)</point>
+        </bullet_points>
+      </section>
+      <section position="right" width="50%">
+        <callout_box style="success" border_color="#28A745">
+          <icon>📈</icon>
+          <title>2030 Forecast</title>
+          <text>Market projected to reach $257.8B by 2030, representing 5.9% CAGR acceleration driven by decarbonization mandates and metro expansions.</text>
+        </callout_box>
+      </section>
+    </content>
+    <footer>
+      <source>Source: World Bank, FTA, OEM Annual Reports, EIB/ADB Project Databases</source>
+    </footer>
+  </slide>
+
+  <slide number="3" type="section_divider" template="section_divider_accent_v1">
+    <design>
+      <background_color>#0066CC</background_color>
+      <accent_color>#00D4AA</accent_color>
+      <text_color>#FFFFFF</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number color="rgba(255,255,255,0.3)">01</section_number>
+      <title color="#FFFFFF">Historical Analysis</title>
+      <subtitle color="rgba(255,255,255,0.8)">Market Evolution 2020-2024</subtitle>
+    </content>
+  </slide>
+
+  <slide number="4" type="data_visualization" template="data_viz_chart_callout_v5">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0066CC</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title>Market Growth Trajectory: $148.2B to $182.5B</title>
+      <subtitle>5.3% CAGR through COVID recovery and government stimulus programs</subtitle>
+      <visualization type="stacked_bar" height="65%" width="85%">
+        <chart_config>
+          <chart_type>stacked_bar</chart_type>
+          <x_axis>
+            <label>Year</label>
+            <type>category</type>
+          </x_axis>
+          <y_axis>
+            <label>Market Size (USD Billion)</label>
+            <type>numeric</type>
+            <format>$0B</format>
+          </y_axis>
+          <colors>
+            <primary>#0066CC</primary>
+            <secondary>#00D4AA</secondary>
+          </colors>
+          <legend position="top">true</legend>
+        </chart_config>
+        <data_series>
+          <series name="Fleet CAPEX" color="#00D4AA">
+            <point x="2020" y="52.8"/>
+            <point x="2021" y="55.3"/>
+            <point x="2022" y="59.1"/>
+            <point x="2023" y="62.4"/>
+            <point x="2024" y="65.2"/>
+          </series>
+          <series name="Infrastructure CAPEX" color="#0066CC">
+            <point x="2020" y="95.4"/>
+            <point x="2021" y="99.7"/>
+            <point x="2022" y="106.2"/>
+            <point x="2023" y="112.8"/>
+            <point x="2024" y="117.3"/>
+          </series>
+        </data_series>
+        <annotations>
+          <annotation x="2020" type="event">Pandemic Impact: -8.3% YoY</annotation>
+          <annotation x="2022" type="milestone">Stimulus Acceleration: +6.6%</annotation>
+        </annotations>
+      </visualization>
+      <key_insight position="bottom_right" style="badge">
+        <text>Infrastructure consistently 64-65% of total market value</text>
+      </key_insight>
+    </content>
+    <footer>
+      <source>Source: World Bank, FTA Awards, OEM Annual Reports (Alstom, Siemens, Stadler, NFI, BYD)</source>
+    </footer>
+  </slide>
+
+  <slide number="5" type="comparison" template="comparison_two_column_v1">
+    <design>
+      <background_color>#F8F9FA</background_color>
+      <accent_color>#0066CC</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title>Market Composition: Fleet vs Infrastructure (2024)</title>
+      <subtitle>Infrastructure dominates with capital-intensive metro construction</subtitle>
+      <comparison_grid columns="2">
+        <item position="1">
+          <header color="#00D4AA">Fleet CAPEX</header>
+          <metric>
+            <value color="#00D4AA">$65.2B</value>
+            <label>35.7% of Total</label>
+          </metric>
+          <details>
+            <point>Buses: $28.4B (43.6% of fleet)</point>
+            <point>Metro Rolling Stock: $24.7B (37.9%)</point>
+            <point>Light Rail Vehicles: $8.3B (12.7%)</point>
+            <point>Commuter Rail: $3.8B (5.8%)</point>
+          </details>
+        </item>
+        <item position="2">
+          <header color="#0066CC">Infrastructure CAPEX</header>
+          <metric>
+            <value color="#0066CC">$117.3B</value>
+            <label>64.3% of Total</label>
+          </metric>
+          <details>
+            <point>Rail Civil Works: $58.2B (49.6%)</point>
+            <point>Stations &amp; Terminals: $28.9B (24.6%)</point>
+            <point>Signaling Systems: $12.8B (10.9%)</point>
+            <point>Power &amp; Fare Systems: $17.4B (14.9%)</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+    <footer>
+      <source>Source: World Bank, EIB, ADB Project Component Breakdowns</source>
+    </footer>
+  </slide>
+
+  <slide number="6" type="data_visualization" template="data_viz_chart_left_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0066CC</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <section position="left" width="55%">
+        <title>Regional Market Distribution (2024)</title>
+        <visualization type="bar" height="80%" width="100%">
+          <chart_config>
+            <chart_type>bar</chart_type>
+            <x_axis>
+              <label>Region</label>
+              <type>category</type>
+            </x_axis>
+            <y_axis>
+              <label>Market Size (USD Billion)</label>
+              <type>numeric</type>
+              <format>$0B</format>
+            </y_axis>
+            <colors>
+              <primary>#0066CC</primary>
+            </colors>
+            <legend position="none">false</legend>
+          </chart_config>
+          <data_series>
+            <series name="Market Size" color="#0066CC">
+              <point x="Asia-Pacific" y="89.4" highlight="true"/>
+              <point x="Europe" y="42.6"/>
+              <point x="North America" y="34.5"/>
+              <point x="Latin America" y="10.2"/>
+              <point x="MEA" y="5.8"/>
+            </series>
+          </data_series>
+        </visualization>
+      </section>
+      <section position="right" width="45%">
+        <subtitle>Regional Share Analysis</subtitle>
+        <bullet_points style="key_facts">
+          <point icon="globe">Asia-Pacific: 49.0% ($89.4B) - China &amp; India metro expansions drive growth</point>
+          <point icon="chart">Europe: 23.3% ($42.6B) - Rail modernization &amp; green mobility policies</point>
+          <point icon="money">North America: 18.9% ($34.5B) - US IIJA funding boost</point>
+          <point icon="trend_up">Latin America: 5.6% ($10.2B) - BRT &amp; metro in Brazil, Colombia, Mexico</point>
+          <point icon="target">MEA: 3.2% ($5.8B) - Emerging Gulf &amp; African urban networks</point>
+        </bullet_points>
+      </section>
+    </content>
+    <footer>
+      <source>Source: FTA, EIB, World Bank, ADB Infrastructure Project Approvals</source>
+    </footer>
+  </slide>
+
+  <slide number="7" type="data_visualization" template="data_viz_dual_chart_v4">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0066CC</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title>Modal Breakdown: Metro Dominates at 47.8%</title>
+      <subtitle>Total Market $182.5B across four transit modes</subtitle>
+      <visualization type="pie" height="65%" width="70%" position="center">
+        <chart_config>
+          <chart_type>donut</chart_type>
+          <colors>
+            <primary>#0066CC</primary>
+            <secondary>#00D4AA</secondary>
+            <tertiary>#FF6B35</tertiary>
+            <quaternary>#FFC107</quaternary>
+          </colors>
+          <legend position="right">true</legend>
+        </chart_config>
+        <data_series>
+          <series name="Modal Split">
+            <point x="Metro/Subway" y="87.3" label="$87.3B (47.8%)"/>
+            <point x="Bus Fleet &amp; Infra" y="58.7" label="$58.7B (32.2%)"/>
+            <point x="Light Rail/Tram" y="24.8" label="$24.8B (13.6%)"/>
+            <point x="Commuter Rail" y="11.7" label="$11.7B (6.4%)"/>
+          </series>
+        </data_series>
+      </visualization>
+      <key_insight position="bottom_center" style="callout">
+        <text>Metro civil works average $95M-$1.7B per km; CBTC signaling adds $3.6M-$9M per km</text>
+      </key_insight>
+    </content>
+    <footer>
+      <source>Source: Transit Costs Project, World Bank Project Databases</source>
+    </footer>
+  </slide>
+
+  <slide number="8" type="section_divider" template="section_divider_geometric_v3">
+    <design>
+      <background_color>#1a1a2e</background_color>
+      <accent_color>#00D4AA</accent_color>
+      <text_color>#FFFFFF</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number color="rgba(255,255,255,0.25)">02</section_number>
+      <title color="#FFFFFF">Technology Transformation</title>
+      <subtitle color="rgba(255,255,255,0.75)">Electrification &amp; Digitalization</subtitle>
+    </content>
+  </slide>
+
+  <slide number="9" type="text_visual" template="text_visual_split_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#28A745</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title>Bus Electrification: 8% to 26% BEV Share (2020-2024)</title>
+      <section position="left" width="55%">
+        <table_data style="clean">
+          <columns>
+            <column width="35%" align="left">Propulsion</column>
+            <column width="20%" align="center">2020</column>
+            <column width="20%" align="center">2024</column>
+            <column width="25%" align="right">2024 ASP</column>
+          </columns>
+          <rows>
+            <row>
+              <cell>Diesel</cell>
+              <cell>54%</cell>
+              <cell>38%</cell>
+              <cell>$560K</cell>
+            </row>
+            <row>
+              <cell>CNG</cell>
+              <cell>23%</cell>
+              <cell>22%</cell>
+              <cell>$600K</cell>
+            </row>
+            <row>
+              <cell>Hybrid</cell>
+              <cell>15%</cell>
+              <cell>12%</cell>
+              <cell>$1.19M</cell>
+            </row>
+            <row highlight="true">
+              <cell>Battery Electric</cell>
+              <cell>8%</cell>
+              <cell>26%</cell>
+              <cell>$1.00M</cell>
+            </row>
+            <row>
+              <cell>Hydrogen FCEV</cell>
+              <cell>&lt;1%</cell>
+              <cell>2%</cell>
+              <cell>$1.30M</cell>
+            </row>
+          </rows>
+        </table_data>
+      </section>
+      <section position="right" width="45%">
+        <callout_box style="info" border_color="#0066CC">
+          <icon>⚡</icon>
+          <title>Electrification Economics</title>
+          <text>BEV buses at $1M vs diesel at $560K represent +79% vehicle premium. Total CAPEX including charging infrastructure reaches ~$1.35M per bus (+141% vs diesel).</text>
+        </callout_box>
+        <bullet_points style="key_facts">
+          <point icon="insight">TCO increasingly favors BEV on high-utilization routes due to lower energy and maintenance costs over 12-15 year lifespan</point>
+          <point icon="alert">Hydrogen remains niche for long-range/heavy-duty applications</point>
+        </bullet_points>
+      </section>
+    </content>
+    <footer>
+      <source>Source: US GAO 2024, FTA NTD, APTA, India FAME-II, UK ZEBRA, OEM Disclosures</source>
+    </footer>
+  </slide>
+
+  <slide number="10" type="key_insight" template="key_insight_stat_prominent_v8">
+    <design>
+      <background_color>#0A2540</background_color>
+      <accent_color>#00D4AA</accent_color>
+      <text_color>#FFFFFF</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <icon>🚇</icon>
+      <title color="#00D4AA">Rail Automation: CBTC Becoming Standard</title>
+      <main_text color="#FFFFFF">
+        Communications-Based Train Control (CBTC) and Automatic Train Operation (ATO) enable 30-40% capacity increase through headway reduction from 120s to 90s or lower.
+      </main_text>
+      <supporting_metrics>
+        <metric>
+          <label color="rgba(255,255,255,0.7)">CBTC Cost per Route-km</label>
+          <value color="#00D4AA">$3.6M-$9M</value>
+        </metric>
+        <metric>
+          <label color="rgba(255,255,255,0.7)">Retrofit Premium</label>
+          <value color="#FF6B35">30-50%</value>
+        </metric>
+        <metric>
+          <label color="rgba(255,255,255,0.7)">NYC Queens Blvd Line</label>
+          <value color="#00D4AA">$4.8M/km</value>
+        </metric>
+      </supporting_metrics>
+    </content>
+    <footer>
+      <source color="rgba(255,255,255,0.6)">Source: Siemens, Thales, Transit Costs Project</source>
+    </footer>
+  </slide>
+
+  <slide number="11" type="table_data" template="table_highlight_v3">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0066CC</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title>Competitive Landscape: Rail OEM Backlogs</title>
+      <subtitle>European "Big Five" dominate global rail markets</subtitle>
+      <data_table style="striped">
+        <columns>
+          <column width="22%" align="left">OEM</column>
+          <column width="20%" align="center">Backlog (2024)</column>
+          <column width="18%" align="center">Revenue</column>
+          <column width="40%" align="left">Notable 2024 Wins</column>
+        </columns>
+        <rows>
+          <row highlight="true">
+            <cell>Alstom (France)</cell>
+            <cell>€94.96B</cell>
+            <cell>€18.49B</cell>
+            <cell>Cologne S-Bahn €3.6B; Hamburg €670M</cell>
+          </row>
+          <row>
+            <cell>Siemens (Germany)</cell>
+            <cell>€48B</cell>
+            <cell>€11.4B</cell>
+            <cell>Austria trains ~€1.3B; US LRT €0.4B</cell>
+          </row>
+          <row>
+            <cell>Stadler (Switzerland)</cell>
+            <cell>CHF 29.2B</cell>
+            <cell>CHF 3.26B</cell>
+            <cell>MARTA CBTC $500M; US CITYLINK trams</cell>
+          </row>
+          <row>
+            <cell>CAF (Spain)</cell>
+            <cell>€14.7B</cell>
+            <cell>€4.21B</cell>
+            <cell>Regional rail and metro orders</cell>
+          </row>
+          <row>
+            <cell>Hitachi Rail (Japan/UK)</cell>
+            <cell>~€39B</cell>
+            <cell>¥1,683B</cell>
+            <cell>Thales GTS acquisition (May 2024)</cell>
+          </row>
+        </rows>
+      </data_table>
+    </content>
+    <footer>
+      <source>Source: Company Annual Reports and Investor Presentations (FY2024)</source>
+    </footer>
+  </slide>
+
+  <slide number="12" type="section_divider" template="section_divider_minimal_v5">
+    <design>
+      <background_color>#00D4AA</background_color>
+      <accent_color>#0A2540</accent_color>
+      <text_color>#0A2540</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number color="rgba(10,37,64,0.3)">03</section_number>
+      <title color="#0A2540">Market Forecast</title>
+      <subtitle color="rgba(10,37,64,0.8)">2025-2030 Projections</subtitle>
+    </content>
+  </slide>
+
+  <slide number="13" type="data_visualization" template="data_viz_annotated_v8">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0066CC</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title>Base Case Forecast: $257.8B by 2030</title>
+      <subtitle>5.9% CAGR driven by decarbonization and metro expansions</subtitle>
+      <visualization type="line" height="60%" width="85%">
+        <chart_config>
+          <chart_type>line</chart_type>
+          <x_axis>
+            <label>Year</label>
+            <type>time</type>
+          </x_axis>
+          <y_axis>
+            <label>Total Market (USD Billion)</label>
+            <type>numeric</type>
+            <format>$0B</format>
+            <min>150</min>
+            <max>280</max>
+          </y_axis>
+          <colors>
+            <primary>#0066CC</primary>
+          </colors>
+          <legend position="none">false</legend>
+          <grid_lines>true</grid_lines>
+        </chart_config>
+        <data_series>
+          <series name="Total Market" color="#0066CC" type="line">
+            <point x="2024" y="182.5" label="Current"/>
+            <point x="2025" y="194.9"/>
+            <point x="2026" y="207.5"/>
+            <point x="2027" y="219.9"/>
+            <point x="2028" y="231.9"/>
+            <point x="2029" y="243.6"/>
+            <point x="2030" y="257.8" label="Forecast" highlight="true"/>
+          </series>
+        </data_series>
+        <annotations>
+          <annotation x="2026" type="milestone">IIJA Funding Peak</annotation>
+          <annotation x="2030" y="257.8" type="peak">+41% from 2024</annotation>
+        </annotations>
+      </visualization>
+      <callout_box style="info" border_color="#0066CC">
+        <title>Key Assumptions</title>
+        <text>Policy continuity (US IIJA reauthorization, Canada CPTF $3B/year, EU CEF disbursement); BEV bus ASPs decline 2-3% annually; major metro projects enter commissioning 2025-2028.</text>
+      </callout_box>
+    </content>
+    <footer>
+      <source>Source: Synthesis of OEM Backlogs, MDB Pipelines, Policy Commitments</source>
+    </footer>
+  </slide>
+
+  <slide number="14" type="comparison" template="comparison_feature_matrix_v9">
+    <design>
+      <background_color>#F8F9FA</background_color>
+      <accent_color>#0066CC</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>multi_column</layout>
+      <columns>5</columns>
+    </design>
+    <content>
+      <title>Regional Forecast: APAC Maintains 51% Share by 2030</title>
+      <comparison_grid columns="5">
+        <item position="1" highlight="true">
+          <header color="#0066CC">Asia-Pacific</header>
+          <metric>
+            <value color="#0066CC">$131.2B</value>
+            <label>2030</label>
+          </metric>
+          <details>
+            <point>6.6% CAGR</point>
+            <point>India metro expansion</point>
+            <point>SE Asia urbanization</point>
+          </details>
+        </item>
+        <item position="2">
+          <header color="#28A745">Europe</header>
+          <metric>
+            <value>$57.9B</value>
+            <label>2030</label>
+          </metric>
+          <details>
+            <point>5.3% CAGR</point>
+            <point>CBTC retrofits</point>
+            <point>Green Deal modal shift</point>
+          </details>
+        </item>
+        <item position="3">
+          <header color="#FF6B35">North America</header>
+          <metric>
+            <value>$45.8B</value>
+            <label>2030</label>
+          </metric>
+          <details>
+            <point>4.8% CAGR</point>
+            <point>IIJA legacy projects</point>
+            <point>ZEB mandates</point>
+          </details>
+        </item>
+        <item position="4">
+          <header color="#FFC107">Latin America</header>
+          <metric>
+            <value>$13.6B</value>
+            <label>2030</label>
+          </metric>
+          <details>
+            <point>4.9% CAGR</point>
+            <point>Brazil/Mexico metros</point>
+            <point>BRT expansions</point>
+          </details>
+        </item>
+        <item position="5">
+          <header color="#DC3545">MEA</header>
+          <metric>
+            <value>$9.3B</value>
+            <label>2030</label>
+          </metric>
+          <details>
+            <point>8.2% CAGR</point>
+            <point>Gulf expansions</point>
+            <point>African urban mobility</point>
+          </details>
+          <badge color="#DC3545">Highest Growth</badge>
+        </item>
+      </comparison_grid>
+    </content>
+    <footer>
+      <source>Source: World Bank, ADB, MDB Approval Trends, National Programs</source>
+    </footer>
+  </slide>
+
+  <slide number="15" type="takeaways" template="takeaways_cards_v3">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0066CC</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>grid</layout>
+    </design>
+    <content>
+      <title>Investment Opportunities: $30B+ Addressable Market</title>
+      <takeaway_list style="cards">
+        <takeaway number="1" icon="⚡">
+          <heading color="#28A745">EV Charging &amp; H2 Infrastructure</heading>
+          <text>$2.3B (2024) → $8.5B (2030). Depot charging buildout for 150,000+ electric buses globally. Opportunity in Charging-as-a-Service models and smart charging systems.</text>
+        </takeaway>
+        <takeaway number="2" icon="🚇">
+          <heading color="#0066CC">CBTC/ATO Retrofits</heading>
+          <text>$12.8B (2024) → $19.2B (2030). Legacy metro systems in NA, Europe, Asia upgrading for capacity and safety. Siemens, Hitachi Rail, Alstom duopoly.</text>
+        </takeaway>
+        <takeaway number="3" icon="💳">
+          <heading color="#FF6B35">Fare Collection Modernization</heading>
+          <text>$4.2B (2024) → $6.8B (2030). Account-Based Ticketing replacing legacy smart cards. Recurring revenue shift to O&amp;M and software subscriptions.</text>
+        </takeaway>
+      </takeaway_list>
+    </content>
+    <footer>
+      <source>Source: Market Analysis, OEM Disclosures, Project Pipeline Analysis</source>
+    </footer>
+  </slide>
+
+  <slide number="16" type="recommendations" template="recommendations_priority_v1">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#0066CC</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>centered_list</layout>
+    </design>
+    <content>
+      <title>Key Challenges &amp; Strategic Considerations</title>
+      <recommendation_list>
+        <recommendation priority="1" badge_color="#DC3545">
+          <heading>Supply Chain Constraints</heading>
+          <text>Battery materials (lithium, cobalt) price volatility impacting BEV economics. Semiconductor shortages affecting signaling systems. Rail vehicle delivery 24-48 months; CBTC installation 3-5 years.</text>
+        </recommendation>
+        <recommendation priority="2" badge_color="#FFC107">
+          <heading>Project Execution Risks</heading>
+          <text>Infrastructure cost overruns common: NYC SAS ~$1.7B/km vs global average $95M-300M/km. Grand Paris Express delays beyond 2024-2027 targets. Cebu BRT rated "unsatisfactory" implementation.</text>
+        </recommendation>
+        <recommendation priority="3" badge_color="#0066CC">
+          <heading>Policy &amp; Funding Uncertainty</heading>
+          <text>US IIJA expires 2026 with reauthorization levels uncertain. Local fiscal stress constraining capital match requirements. Technology standards lack global harmonization.</text>
+        </recommendation>
+      </recommendation_list>
+    </content>
+    <footer>
+      <source>Source: Transit Costs Project, NFI, Stadler, World Bank Project Ratings</source>
+    </footer>
+  </slide>
+
+  <slide number="17" type="closing" template="closing_contact_v3">
+    <design>
+      <background_color>#0A2540</background_color>
+      <accent_color>#00D4AA</accent_color>
+      <text_color>#FFFFFF</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title color="#FFFFFF">Thank You</title>
+      <subtitle color="rgba(255,255,255,0.85)">Questions &amp; Discussion</subtitle>
+      <body color="rgba(255,255,255,0.7)">Global Public Transit Fleet &amp; Infrastructure Market Analysis | December 2025</body>
+    </content>
+  </slide>
+
+</presentation>
+```

@@ -1,0 +1,856 @@
+```xml
+<presentation>
+  <metadata>
+    <title>Road Marking Paint Industry Market Size in India</title>
+    <report_type>market_analysis</report_type>
+    <total_slides>16</total_slides>
+    <color_scheme>vibrant_multi</color_scheme>
+    <audience>executive</audience>
+    
+    <typography>
+      <font_family>Inter</font_family>
+      <title_hero>52</title_hero>
+      <title_slide>30</title_slide>
+      <title_section>38</title_section>
+      <subtitle>16</subtitle>
+      <body>13</body>
+      <body_large>15</body_large>
+      <bullet_text>13</bullet_text>
+      <label>11</label>
+      <caption>11</caption>
+      <footer>11</footer>
+      <metric_hero>60</metric_hero>
+      <metric_large>44</metric_large>
+      <metric_medium>32</metric_medium>
+      <metric_small>22</metric_small>
+      <callout_title>16</callout_title>
+      <callout_text>13</callout_text>
+    </typography>
+  </metadata>
+
+  <slide number="1" type="title" template="title_gradient_background_v4">
+    <design>
+      <background_color>#1E3A5F</background_color>
+      <accent_color>#F7B731</accent_color>
+      <text_color>#FFFFFF</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title color="#FFFFFF">Road Marking Paint Industry</title>
+      <subtitle color="rgba(255,255,255,0.85)">Market Size Analysis in India</subtitle>
+      <metadata_bar position="bottom">
+        <item>Research Period: 2020-2029</item>
+        <item>Historical: 2020-2024 | Forecast: 2025-2029</item>
+        <item>Report Date: December 17, 2025</item>
+      </metadata_bar>
+    </content>
+  </slide>
+
+  <slide number="2" type="executive_summary" template="exec_summary_dashboard_v5">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E3A5F</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <text_secondary_color>#4b5563</text_secondary_color>
+      <layout>grid</layout>
+    </design>
+    <content>
+      <title>Market at a Glance: 2024</title>
+      <section position="top" width="100%">
+        <metric_grid columns="3">
+          <metric_highlight>
+            <value color="#1E3A5F">35,400</value>
+            <label>Tonnes Volume</label>
+            <context>5.6% CAGR (2020-24)</context>
+          </metric_highlight>
+          <metric_highlight>
+            <value color="#E74C3C">₹451.4 Cr</value>
+            <label>Market Value (INR)</label>
+            <context>9.6% Value CAGR</context>
+          </metric_highlight>
+          <metric_highlight>
+            <value color="#27AE60">$53.9M</value>
+            <label>Market Value (USD)</label>
+            <context>6.3% USD CAGR</context>
+          </metric_highlight>
+        </metric_grid>
+      </section>
+      <section position="bottom" width="100%">
+        <bullet_points style="icon_bullets">
+          <point icon="chart">Thermoplastic dominates with 70% market share driven by MoRTH specifications for National Highways requiring durable, high-retroreflectivity materials</point>
+          <point icon="trend_up">Value growth outpaces volume at 3.8% annual ASP inflation due to crude-derived input costs and quality upgrades</point>
+          <point icon="target">Forecast momentum: Market projected to reach 46,200 tonnes / ₹698.9 Cr / $80.7M by 2029</point>
+          <point icon="users">Concentrated supply: Top 3 manufacturers control 55-75% of market volume through vertical integration</point>
+        </bullet_points>
+      </section>
+    </content>
+    <footer>
+      <source>Source: MoRTH National Highway data, NHAI Annual Reports, Industry Analysis</source>
+    </footer>
+  </slide>
+
+  <slide number="3" type="section_divider" template="section_divider_geometric_v3">
+    <design>
+      <background_color>#E74C3C</background_color>
+      <accent_color>#FFFFFF</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number color="rgba(255,255,255,0.3)">01</section_number>
+      <title color="#FFFFFF">Historical Market Analysis</title>
+      <subtitle color="rgba(255,255,255,0.8)">Volume and Value Performance 2020-2024</subtitle>
+    </content>
+  </slide>
+
+  <slide number="4" type="data_visualization" template="data_viz_chart_left_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E3A5F</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title>Volume Growth: Recovery Trajectory (2020-2024)</title>
+      <subtitle>Market rebounded strongly after COVID-19 disruption</subtitle>
+      <section position="left" width="62%">
+        <visualization type="bar_chart" height="85%" width="100%">
+          <chart_config>
+            <chart_type>stacked_bar</chart_type>
+            <x_axis>
+              <label>Year</label>
+              <type>category</type>
+            </x_axis>
+            <y_axis>
+              <label>Volume (Tonnes)</label>
+              <type>numeric</type>
+              <format>#,###</format>
+            </y_axis>
+            <colors>
+              <primary>#1E3A5F</primary>
+              <secondary>#3498DB</secondary>
+              <tertiary>#85C1E9</tertiary>
+            </colors>
+            <legend position="bottom">true</legend>
+          </chart_config>
+          <data_series>
+            <series name="Thermoplastic" color="#1E3A5F">
+              <point x="2020" y="19950"/>
+              <point x="2021" y="22960"/>
+              <point x="2022" y="21420"/>
+              <point x="2023" y="21840"/>
+              <point x="2024" y="24780"/>
+            </series>
+            <series name="Water-based" color="#3498DB">
+              <point x="2020" y="5700"/>
+              <point x="2021" y="6560"/>
+              <point x="2022" y="6120"/>
+              <point x="2023" y="6240"/>
+              <point x="2024" y="7080"/>
+            </series>
+            <series name="Solvent-based" color="#85C1E9">
+              <point x="2020" y="2850"/>
+              <point x="2021" y="3280"/>
+              <point x="2022" y="3060"/>
+              <point x="2023" y="3120"/>
+              <point x="2024" y="3540"/>
+            </series>
+          </data_series>
+        </visualization>
+      </section>
+      <section position="right" width="35%">
+        <callout_box style="info" border_color="#1E3A5F">
+          <title>5.6% CAGR</title>
+          <text>Volume grew from 28,500 to 35,400 tonnes despite 2022 normalization dip</text>
+        </callout_box>
+        <bullet_points style="key_facts">
+          <point icon="trend_up">2021: Sharp +15.1% recovery as GDP surged 9.7%</point>
+          <point icon="trend_down">2022: -6.7% normalization as NH construction slowed</point>
+          <point icon="trend_up">2024: Strong +13.5% on Bharatmala completions</point>
+        </bullet_points>
+      </section>
+    </content>
+    <footer>
+      <source>Source: Volume estimates from MoRTH/NHAI construction data, MoRTH Clause 803 specifications</source>
+    </footer>
+  </slide>
+
+  <slide number="5" type="data_visualization" template="data_viz_annotated_v8">
+    <design>
+      <background_color>#F8F9FA</background_color>
+      <accent_color>#27AE60</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title>Market Value Performance (2020-2024)</title>
+      <subtitle>Value CAGR 9.6% (INR) outpaced volume growth due to ASP inflation</subtitle>
+      <visualization type="line_chart" height="70%" width="95%">
+        <chart_config>
+          <chart_type>combo</chart_type>
+          <x_axis>
+            <label>Year</label>
+            <type>category</type>
+          </x_axis>
+          <y_axis>
+            <label>Value (USD Million)</label>
+            <type>currency</type>
+            <format>$0.0M</format>
+          </y_axis>
+          <y_axis_secondary>
+            <label>ASP (₹/kg)</label>
+            <type>numeric</type>
+          </y_axis_secondary>
+          <colors>
+            <primary>#27AE60</primary>
+            <secondary>#E74C3C</secondary>
+          </colors>
+          <legend position="top">true</legend>
+        </chart_config>
+        <data_series>
+          <series name="USD Million" color="#27AE60" type="bar">
+            <point x="2020" y="42.1"/>
+            <point x="2021" y="50.2" highlight="true"/>
+            <point x="2022" y="47.1"/>
+            <point x="2023" y="47.1"/>
+            <point x="2024" y="53.9" highlight="true"/>
+          </series>
+          <series name="Weighted ASP (₹/kg)" color="#E74C3C" type="line" axis="secondary">
+            <point x="2020" y="109.5"/>
+            <point x="2021" y="113.1"/>
+            <point x="2022" y="121.0"/>
+            <point x="2023" y="124.6"/>
+            <point x="2024" y="127.5"/>
+          </series>
+        </data_series>
+        <annotations>
+          <annotation x="2021" y="50.2" type="peak">Peak recovery $50.2M</annotation>
+          <annotation x="2024" y="53.9" type="milestone">Record $53.9M</annotation>
+        </annotations>
+      </visualization>
+      <key_insight position="bottom_right" style="badge">
+        <text>ASP rose 16.4% (₹109.5 → ₹127.5/kg) on commodity costs</text>
+      </key_insight>
+    </content>
+    <footer>
+      <source>Source: NHAI tender rates, Federal Reserve FX data, IMF WEO</source>
+    </footer>
+  </slide>
+
+  <slide number="6" type="text_visual" template="text_visual_icon_right_v4">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#9B59B6</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title>Growth Narrative: Key Market Events</title>
+      <section position="left" width="55%">
+        <bullet_points style="default">
+          <point icon="alert">
+            <heading>2020: COVID-19 Impact</heading>
+            <text>Volume contracted to 28,500 tonnes as GDP declined -5.8%. Construction slowdowns and labor disruptions caused deferred maintenance activities across the network.</text>
+          </point>
+          <point icon="trend_up">
+            <heading>2021: Sharp Recovery</heading>
+            <text>Strong rebound to 32,800 tonnes (+15.1% YoY). FY2020-21 construction completions of 13,327 km (highest in period) drove peak calendar year demand.</text>
+          </point>
+          <point icon="chart">
+            <heading>2022-2023: Normalization</heading>
+            <text>Volume moderated then stabilized at ~31,000 tonnes. NH construction slowed to 10,300-10,400 km but lane augmentation (8,233 lane-km) added incremental demand.</text>
+          </point>
+          <point icon="success">
+            <heading>2024: Strong Momentum</heading>
+            <text>Volume surged to 35,400 tonnes (+13.5%) driven by NH acceleration to 12,349 km and robust lane augmentation of 9,642 lane-km.</text>
+          </point>
+        </bullet_points>
+      </section>
+      <section position="right" width="42%">
+        <callout_box style="warning" border_color="#F7B731">
+          <icon>📊</icon>
+          <title>Price Pass-Through</title>
+          <text>ASP inflation of 3.8% annually (2020-2024) driven by crude-derived input costs and quality specification upgrades under MoRTH Clause 803 compliance requirements.</text>
+        </callout_box>
+      </section>
+    </content>
+    <footer>
+      <source>Source: IMF WEO GDP data, MoRTH Annual Reports 2021-24</source>
+    </footer>
+  </slide>
+
+  <slide number="7" type="section_divider" template="section_divider_split_v2">
+    <design>
+      <background_color>#27AE60</background_color>
+      <accent_color>#FFFFFF</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number color="rgba(255,255,255,0.3)">02</section_number>
+      <title color="#FFFFFF">Product Segmentation</title>
+      <subtitle color="rgba(255,255,255,0.8)">Thermoplastic, Water-based, and Solvent-based Analysis</subtitle>
+    </content>
+  </slide>
+
+  <slide number="8" type="comparison" template="comparison_card_grid_v4">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E3A5F</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>multi_column</layout>
+      <columns>3</columns>
+    </design>
+    <content>
+      <title>Product Mix by Volume (2024)</title>
+      <subtitle>Thermoplastic dominates due to government highway specifications</subtitle>
+      <comparison_grid columns="3">
+        <item position="1" highlight="true">
+          <header color="#1E3A5F">Thermoplastic</header>
+          <metric>
+            <value color="#1E3A5F">70%</value>
+            <label>Market Share</label>
+          </metric>
+          <details>
+            <point>24,780 tonnes volume</point>
+            <point>Hot-applied at 2.5mm thickness</point>
+            <point>3-5 year lifespan</point>
+            <point>ASP: ₹95-110/kg</point>
+            <point>National Highways, Expressways</point>
+          </details>
+          <badge color="#1E3A5F">DOMINANT</badge>
+        </item>
+        <item position="2">
+          <header color="#3498DB">Water-based</header>
+          <metric>
+            <value color="#3498DB">20%</value>
+            <label>Market Share</label>
+          </metric>
+          <details>
+            <point>7,080 tonnes volume</point>
+            <point>Low VOC emissions</point>
+            <point>12-18 month lifespan</point>
+            <point>ASP: ₹140-165/kg</point>
+            <point>Urban roads, parking lots</point>
+          </details>
+        </item>
+        <item position="3">
+          <header color="#85C1E9">Solvent-based</header>
+          <metric>
+            <value color="#85C1E9">10%</value>
+            <label>Market Share</label>
+          </metric>
+          <details>
+            <point>3,540 tonnes volume</point>
+            <point>Higher VOC emissions</point>
+            <point>12-24 month lifespan</point>
+            <point>ASP: ₹150-175/kg</point>
+            <point>Legacy/niche applications</point>
+          </details>
+          <badge color="#E74C3C">DECLINING</badge>
+        </item>
+      </comparison_grid>
+    </content>
+    <footer>
+      <source>Source: MoRTH Clause 803 specifications, manufacturer portfolio analysis</source>
+    </footer>
+  </slide>
+
+  <slide number="9" type="section_divider" template="section_divider_minimal_v5">
+    <design>
+      <background_color>#3498DB</background_color>
+      <accent_color>#FFFFFF</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number color="rgba(255,255,255,0.3)">03</section_number>
+      <title color="#FFFFFF">Key Demand Drivers</title>
+      <subtitle color="rgba(255,255,255,0.8)">Infrastructure Expansion and Policy Framework</subtitle>
+    </content>
+  </slide>
+
+  <slide number="10" type="data_visualization" template="data_viz_chart_right_v3">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#E74C3C</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title>National Highway Expansion Drives Demand</title>
+      <subtitle>146,195 km network by 2024, Bharatmala Phase-I at 50% completion</subtitle>
+      <section position="left" width="40%">
+        <bullet_points style="key_facts">
+          <point icon="globe">
+            <heading>Network Growth</heading>
+            <text>NH network expanded from 132,500 km (2020) to 146,195 km (2024) under Bharatmala Pariyojana targeting 34,800 km development.</text>
+          </point>
+          <point icon="chart">
+            <heading>Construction Pace</heading>
+            <text>Averaging 10,000-13,000 km annually. FY23-24 achieved 12,349 km centerline construction.</text>
+          </point>
+          <point icon="trend_up">
+            <heading>Lane Augmentation</heading>
+            <text>9,642 lane-km added in FY23-24, up from 8,233 in FY22-23, adding capacity to existing highways.</text>
+          </point>
+        </bullet_points>
+        <callout_box style="info" border_color="#E74C3C">
+          <title>Material Demand</title>
+          <text>Each km generates 240 kg/lane-km for new installations plus recurring 144 kg/lane-km for maintenance cycles.</text>
+        </callout_box>
+      </section>
+      <section position="right" width="57%">
+        <visualization type="bar_chart" height="90%" width="100%">
+          <chart_config>
+            <chart_type>bar</chart_type>
+            <x_axis>
+              <label>Financial Year</label>
+              <type>category</type>
+            </x_axis>
+            <y_axis>
+              <label>Kilometers</label>
+              <type>numeric</type>
+              <format>#,###</format>
+            </y_axis>
+            <colors>
+              <primary>#E74C3C</primary>
+              <secondary>#F7B731</secondary>
+            </colors>
+            <legend position="bottom">true</legend>
+          </chart_config>
+          <data_series>
+            <series name="NH Construction (km)" color="#E74C3C">
+              <point x="FY20-21" y="13327" label="Peak"/>
+              <point x="FY21-22" y="10457"/>
+              <point x="FY22-23" y="10331"/>
+              <point x="FY23-24" y="12349"/>
+            </series>
+            <series name="Lane Augmentation (lane-km)" color="#F7B731">
+              <point x="FY20-21" y="0"/>
+              <point x="FY21-22" y="0"/>
+              <point x="FY22-23" y="8233"/>
+              <point x="FY23-24" y="9642"/>
+            </series>
+          </data_series>
+        </visualization>
+      </section>
+    </content>
+    <footer>
+      <source>Source: MoRTH Annual Report 2023-24, PIB Year End Review December 2024</source>
+    </footer>
+  </slide>
+
+  <slide number="11" type="text_visual" template="text_visual_split_equal_v2">
+    <design>
+      <background_color>#F8F9FA</background_color>
+      <accent_color>#9B59B6</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title>Policy and Regulatory Framework</title>
+      <section position="left" width="48%">
+        <subtitle>MoRTH Specifications</subtitle>
+        <bullet_points style="default">
+          <point icon="check">
+            <heading>MoRTH Clause 803</heading>
+            <text>Sets technical standards: minimum 2.5mm thickness, 30-40% glass beads by weight, skid resistance ≥45 BPN. Effectively mandates thermoplastic for highways.</text>
+          </point>
+          <point icon="check">
+            <heading>IRC:35-2015 Guidelines</heading>
+            <text>Code of Practice for Road Markings emphasizing uniformity, retroreflectivity, and lifecycle maintenance requirements.</text>
+          </point>
+          <point icon="check">
+            <heading>NABL Certification</heading>
+            <text>Compliance verification through accredited labs creates entry barriers, favoring established manufacturers.</text>
+          </point>
+        </bullet_points>
+      </section>
+      <section position="right" width="48%">
+        <subtitle>Safety Initiatives</subtitle>
+        <bullet_points style="default">
+          <point icon="alert">
+            <heading>Road Safety Focus</heading>
+            <text>~150,000 annual traffic fatalities drive policy focus on infrastructure safety measures including retroreflective markings.</text>
+          </point>
+          <point icon="globe">
+            <heading>International Standards</heading>
+            <text>World Bank/ADB project conditionalities include specific road marking quality covenants, driving specification adherence.</text>
+          </point>
+          <point icon="lightbulb">
+            <heading>Environmental Shift</heading>
+            <text>National Clean Air Programme momentum supports low-VOC water-based paints, potentially eroding solvent-based share.</text>
+          </point>
+        </bullet_points>
+      </section>
+    </content>
+    <footer>
+      <source>Source: MoRTH Clause 803, IRC:35-2015, MoRTH Road Accident Reports</source>
+    </footer>
+  </slide>
+
+  <slide number="12" type="comparison" template="comparison_highlight_one_v7">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E3A5F</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>multi_column</layout>
+      <columns>4</columns>
+    </design>
+    <content>
+      <title>Competitive Landscape: Top Manufacturers</title>
+      <subtitle>Oligopolistic structure - Top 3 control 55-75% of market volume</subtitle>
+      <comparison_grid columns="4">
+        <item position="1" highlight="true">
+          <header color="#1E3A5F">Automark Industries</header>
+          <metric>
+            <value color="#1E3A5F">30-40%</value>
+            <label>Est. Market Share</label>
+          </metric>
+          <details>
+            <point>₹253.5 Cr revenue (FY24)</point>
+            <point>Capacity: 8,000+ MT/month</point>
+            <point>Integrated supply-and-apply model</point>
+            <point>Brands: Specsmark, Reflectomark</point>
+          </details>
+          <badge color="#27AE60">LEADER</badge>
+        </item>
+        <item position="2">
+          <header color="#3498DB">STP Limited</header>
+          <metric>
+            <value color="#3498DB">15-25%</value>
+            <label>Est. Market Share</label>
+          </metric>
+          <details>
+            <point>₹362.7 Cr total revenue (FY24)</point>
+            <point>Diversified coatings portfolio</point>
+            <point>Brand: ShaliMark</point>
+            <point>Road marking one segment</point>
+          </details>
+        </item>
+        <item position="3">
+          <header color="#9B59B6">Kataline Limited</header>
+          <metric>
+            <value color="#9B59B6">10-20%</value>
+            <label>Est. Market Share</label>
+          </metric>
+          <details>
+            <point>Specialized thermoplastic focus</point>
+            <point>Strong South India presence</point>
+            <point>Brand: Traffix series</point>
+            <point>Premium positioning</point>
+          </details>
+        </item>
+        <item position="4">
+          <header color="#E74C3C">Others</header>
+          <metric>
+            <value color="#E74C3C">25-35%</value>
+            <label>Combined Share</label>
+          </metric>
+          <details>
+            <point>Asian Paints PPG: 10-15%</point>
+            <point>ITS Coatings: 5-10%</point>
+            <point>Regional SMEs</point>
+            <point>Fragmented liquid segment</point>
+          </details>
+        </item>
+      </comparison_grid>
+    </content>
+    <footer>
+      <source>Source: CRISIL Rating Reports, ICRA, Company disclosures, Industry analysis</source>
+    </footer>
+  </slide>
+
+  <slide number="13" type="section_divider" template="section_divider_accent_v1">
+    <design>
+      <background_color>#F7B731</background_color>
+      <accent_color>#1E3A5F</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <section_number color="rgba(30,58,95,0.3)">04</section_number>
+      <title color="#1E3A5F">Market Forecast 2025-2029</title>
+      <subtitle color="rgba(30,58,95,0.8)">Volume and Value Projections with Scenario Analysis</subtitle>
+    </content>
+  </slide>
+
+  <slide number="14" type="data_visualization" template="data_viz_progression_v9">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#27AE60</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>chart_dominant</layout>
+    </design>
+    <content>
+      <title>Volume Forecast: 5.4% CAGR to 46,200 Tonnes by 2029</title>
+      <subtitle>Sustained growth driven by Bharatmala Phase-I completion and Phase-II pipeline</subtitle>
+      <visualization type="line_chart" height="68%" width="95%">
+        <chart_config>
+          <chart_type>area</chart_type>
+          <x_axis>
+            <label>Year</label>
+            <type>category</type>
+          </x_axis>
+          <y_axis>
+            <label>Volume (Tonnes)</label>
+            <type>numeric</type>
+            <format>#,###</format>
+            <min>25000</min>
+            <max>50000</max>
+          </y_axis>
+          <colors>
+            <primary>#27AE60</primary>
+          </colors>
+          <legend position="none">false</legend>
+          <grid_lines>true</grid_lines>
+        </chart_config>
+        <data_series>
+          <series name="Volume" color="#27AE60">
+            <point x="2020" y="28500"/>
+            <point x="2021" y="32800"/>
+            <point x="2022" y="30600"/>
+            <point x="2023" y="31200"/>
+            <point x="2024" y="35400" label="Current"/>
+            <point x="2025F" y="37500"/>
+            <point x="2026F" y="39300"/>
+            <point x="2027F" y="41500"/>
+            <point x="2028F" y="43800"/>
+            <point x="2029F" y="46200" label="Forecast"/>
+          </series>
+        </data_series>
+        <annotations>
+          <annotation x="2024" type="vertical_line" color="#1E3A5F">Historical | Forecast</annotation>
+          <annotation x="2029F" y="46200" type="milestone">+30% vs 2024</annotation>
+        </annotations>
+      </visualization>
+      <key_insight position="bottom_left" style="callout">
+        <text>Product mix stable at 70/20/10: Thermoplastic 32,340T | Water-based 9,240T | Solvent 4,620T by 2029</text>
+      </key_insight>
+    </content>
+    <footer>
+      <source>Source: IMF GDP projections (6.2-6.6% annually), Bharatmala pipeline analysis</source>
+    </footer>
+  </slide>
+
+  <slide number="15" type="data_visualization" template="data_viz_dual_chart_v4">
+    <design>
+      <background_color>#F8F9FA</background_color>
+      <accent_color>#E74C3C</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>split_vertical</layout>
+    </design>
+    <content>
+      <title>Value Forecast: ₹698.9 Cr / $80.7M by 2029</title>
+      <subtitle>9.3% INR CAGR | 8.5% USD CAGR driven by volume + ASP inflation</subtitle>
+      <section position="left" width="48%">
+        <visualization type="bar_chart" height="85%" width="100%">
+          <chart_config>
+            <chart_type>bar</chart_type>
+            <x_axis>
+              <label>Year</label>
+              <type>category</type>
+            </x_axis>
+            <y_axis>
+              <label>Value (₹ Crores)</label>
+              <type>currency</type>
+              <format>₹#,###</format>
+            </y_axis>
+            <colors>
+              <primary>#E74C3C</primary>
+            </colors>
+          </chart_config>
+          <data_series>
+            <series name="INR Crores" color="#E74C3C">
+              <point x="2024" y="451.4"/>
+              <point x="2025F" y="492.8"/>
+              <point x="2026F" y="535.1"/>
+              <point x="2027F" y="585.2"/>
+              <point x="2028F" y="639.5"/>
+              <point x="2029F" y="698.9"/>
+            </series>
+          </data_series>
+        </visualization>
+      </section>
+      <section position="right" width="48%">
+        <visualization type="line_chart" height="85%" width="100%">
+          <chart_config>
+            <chart_type>line</chart_type>
+            <x_axis>
+              <label>Year</label>
+              <type>category</type>
+            </x_axis>
+            <y_axis>
+              <label>Value (USD Million)</label>
+              <type>currency</type>
+              <format>$#.#M</format>
+            </y_axis>
+            <colors>
+              <primary>#27AE60</primary>
+            </colors>
+          </chart_config>
+          <data_series>
+            <series name="USD Million" color="#27AE60">
+              <point x="2024" y="53.9"/>
+              <point x="2025F" y="58.5"/>
+              <point x="2026F" y="63.1"/>
+              <point x="2027F" y="68.5"/>
+              <point x="2028F" y="74.4"/>
+              <point x="2029F" y="80.7"/>
+            </series>
+          </data_series>
+        </visualization>
+      </section>
+    </content>
+    <footer>
+      <source>Source: IMF CPI projections, FX trend extrapolation (0.7% annual depreciation)</source>
+    </footer>
+  </slide>
+
+  <slide number="16" type="comparison" template="comparison_three_column_v2">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E3A5F</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>multi_column</layout>
+      <columns>3</columns>
+    </design>
+    <content>
+      <title>2029 Scenario Analysis: $67M - $93M Range</title>
+      <subtitle>High sensitivity to infrastructure execution and macroeconomic variables</subtitle>
+      <comparison_grid columns="3">
+        <item position="1">
+          <header color="#E74C3C">Conservative</header>
+          <metric>
+            <value color="#E74C3C">$67.2M</value>
+            <label>2029 Value</label>
+          </metric>
+          <details>
+            <point>Volume CAGR: 4.0%</point>
+            <point>ASP CAGR: 2.5%</point>
+            <point>FX: 90 INR/USD</point>
+            <point>42,900 tonnes volume</point>
+            <point>₹605 Cr INR value</point>
+          </details>
+          <callout_box style="warning" border_color="#E74C3C">
+            <text>Phase-II delays, fiscal constraints, competitive pressure limits pass-through</text>
+          </callout_box>
+        </item>
+        <item position="2" highlight="true">
+          <header color="#1E3A5F">Base Case</header>
+          <metric>
+            <value color="#1E3A5F">$80.7M</value>
+            <label>2029 Value</label>
+          </metric>
+          <details>
+            <point>Volume CAGR: 5.4%</point>
+            <point>ASP CAGR: 3.6%</point>
+            <point>FX: 86.6 INR/USD</point>
+            <point>46,200 tonnes volume</point>
+            <point>₹698.9 Cr INR value</point>
+          </details>
+          <badge color="#27AE60">MOST LIKELY</badge>
+        </item>
+        <item position="3">
+          <header color="#27AE60">Optimistic</header>
+          <metric>
+            <value color="#27AE60">$93.0M</value>
+            <label>2029 Value</label>
+          </metric>
+          <details>
+            <point>Volume CAGR: 6.5%</point>
+            <point>ASP CAGR: 5.0%</point>
+            <point>FX: 84 INR/USD</point>
+            <point>49,800 tonnes volume</point>
+            <point>₹781 Cr INR value</point>
+          </details>
+          <callout_box style="success" border_color="#27AE60">
+            <text>Phase-II early start, infrastructure stimulus, aggressive input cost pass-through</text>
+          </callout_box>
+        </item>
+      </comparison_grid>
+    </content>
+    <footer>
+      <source>Source: Scenario modeling based on IMF projections, Bharatmala timeline analysis</source>
+    </footer>
+  </slide>
+
+  <slide number="17" type="key_insight" template="key_insight_stat_prominent_v8">
+    <design>
+      <background_color>#1E3A5F</background_color>
+      <accent_color>#F7B731</accent_color>
+      <text_color>#FFFFFF</text_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title color="#F7B731">Data Confidence Assessment</title>
+      <metric_highlight>
+        <value color="#F7B731">58/100</value>
+        <label color="#FFFFFF">Overall Confidence Score</label>
+        <context color="rgba(255,255,255,0.8)">Medium confidence due to proxy-based methodologies</context>
+      </metric_highlight>
+      <supporting_metrics>
+        <metric>
+          <label color="rgba(255,255,255,0.7)">NH Construction Data</label>
+          <value color="#27AE60">100/100</value>
+        </metric>
+        <metric>
+          <label color="rgba(255,255,255,0.7)">Volume Estimates</label>
+          <value color="#F7B731">60/100</value>
+        </metric>
+        <metric>
+          <label color="rgba(255,255,255,0.7)">ASP Estimates</label>
+          <value color="#E74C3C">55/100</value>
+        </metric>
+      </supporting_metrics>
+      <main_text color="rgba(255,255,255,0.9)">
+        Key limitations: No direct production/consumption data from industry associations. Non-NH demand (45% of market) is estimated, not measured. ASP derived from tender back-calculation with ±20% uncertainty. Forecast assumes Bharatmala Phase-II execution commences 2027.
+      </main_text>
+    </content>
+  </slide>
+
+  <slide number="18" type="takeaways" template="takeaways_cards_v3">
+    <design>
+      <background_color>#FFFFFF</background_color>
+      <accent_color>#1E3A5F</accent_color>
+      <text_color>#1a1a2e</text_color>
+      <layout>grid</layout>
+    </design>
+    <content>
+      <title>Key Takeaways</title>
+      <takeaway_list style="cards">
+        <takeaway number="1" icon="📈">
+          <heading color="#1E3A5F">Resilient Growth Market</heading>
+          <text>₹451 Cr ($54M) market in 2024 with 9.6% value CAGR, projected to reach ₹699 Cr ($81M) by 2029 despite volume growth moderation to 5.4% CAGR.</text>
+        </takeaway>
+        <takeaway number="2" icon="🏗️">
+          <heading color="#1E3A5F">Infrastructure-Dependent</heading>
+          <text>Bharatmala programme drives demand. Phase-I at 50% completion with ~9,000 km remaining through 2027. Phase-II planning adds long-term visibility but execution timing uncertain.</text>
+        </takeaway>
+        <takeaway number="3" icon="🏭">
+          <heading color="#1E3A5F">Concentrated Supply</heading>
+          <text>Oligopolistic market with top 3 players (Automark, STP, Kataline) controlling 55-75% share. Vertical integration into supply-and-apply creates switching costs and barriers.</text>
+        </takeaway>
+        <takeaway number="4" icon="⚠️">
+          <heading color="#1E3A5F">Forecast Uncertainty</heading>
+          <text>58/100 confidence score. 2029 range: $67-93M. Key risks include Phase-II delays, fiscal constraints, commodity price volatility, and FX movements.</text>
+        </takeaway>
+      </takeaway_list>
+    </content>
+    <footer>
+      <source>Source: Consolidated analysis from MoRTH, NHAI, IMF, company disclosures</source>
+    </footer>
+  </slide>
+
+  <slide number="19" type="closing" template="closing_contact_v3">
+    <design>
+      <background_color>#1E3A5F</background_color>
+      <accent_color>#F7B731</accent_color>
+      <layout>centered</layout>
+    </design>
+    <content>
+      <title color="#FFFFFF">Thank You</title>
+      <subtitle color="rgba(255,255,255,0.85)">Questions &amp; Discussion</subtitle>
+      <body color="rgba(255,255,255,0.7)">Road Marking Paint Industry Market Size in India | 2020-2029</body>
+    </content>
+  </slide>
+
+</presentation>
+```

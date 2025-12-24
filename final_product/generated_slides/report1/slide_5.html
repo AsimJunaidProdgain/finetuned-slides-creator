@@ -1,0 +1,169 @@
+
+
+
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Four Distinct Growth Phases</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .slide {
+            width: 1280px;
+            height: 720px;
+            background: #F8F9FA;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .slide-accent {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 8px;
+            background: linear-gradient(90deg, #0066CC 0%, #3399FF 100%);
+        }
+
+        .slide-content {
+            padding: 40px 53px 25px 53px;
+            height: calc(100% - 50px);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .slide-header {
+            margin-bottom: 24px;
+        }
+
+        .slide-title {
+            font-size: 34px;
+            font-weight: 700;
+            color: #1a1a2e;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 6px;
+        }
+
+        .slide-title::before {
+            content: '';
+            width: 5px;
+            height: 34px;
+            background: linear-gradient(180deg, #0066CC 0%, #3399FF 100%);
+            border-radius: 3px;
+        }
+
+        .slide-subtitle {
+            font-size: 18px;
+            color: #64748b;
+            margin-left: 19px;
+        }
+
+        .timeline-container { flex: 1; display: flex; align-items: center; justify-content: center; padding: 10px 0; }
+
+        .timeline-track { position: absolute; top: 50%; left: 80px; right: 80px; height: 4px; transform: translateY(-50%); }
+
+        .timeline-items { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; width: 100%; position: relative; z-index: 2; }
+
+        .timeline-item { border-radius: 12px; padding: 24px; position: relative; transition: all 0.3s ease; }
+
+        .timeline-item:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+
+        .timeline-marker { position: absolute; top: -36px; left: 50%; transform: translateX(-50%); width: 20px; height: 20px; border-radius: 50%; border: 4px solid #ffffff; z-index: 3; }
+
+        .timeline-date { font-size: 12px; font-weight: 600; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px; }
+
+        .timeline-phase-title { font-size: 18px; font-weight: 700; margin-bottom: 10px; line-height: 1.2; }
+
+        .phase-green { color: #28A745; }
+
+        .phase-yellow { color: #FFC107; }
+
+        .phase-blue { color: #17A2B8; }
+
+        .phase-red { color: #DC3545; }
+
+        .timeline-description { font-size: 13px; line-height: 1.6; color: #4b5563; }
+
+        .slide-footer {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 50px;
+            padding: 0 53px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            
+            ;
+            font-size: 11px;
+            color: #94a3b8;
+        }
+
+        .decorative-dots { position: absolute; right: -100px; top: -100px; width: 300px; height: 300px; border-radius: 50%; }
+
+        .decorative-dots-2 { position: absolute; left: -150px; bottom: -150px; width: 400px; height: 400px; border-radius: 50%; }
+    </style>
+
+
+    <div class="slide">
+        <div class="slide-accent"></div>
+        <div class="decorative-dots"></div>
+        <div class="decorative-dots-2"></div>
+        
+        <div class="slide-content">
+            <div class="slide-header">
+                <h1 class="slide-title">Four Distinct Growth Phases</h1>
+                <p class="slide-subtitle">Market evolution shaped by global economic cycles</p>
+            </div>
+            
+            <div class="timeline-container">
+                <div class="timeline-track"></div>
+                <div class="timeline-items">
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-date">2000-2008</div>
+                        <h3 class="timeline-phase-title phase-green">Rapid Expansion</h3>
+                        <p class="timeline-description">12.6% CAGR driven by emerging market GDP growth (China, India), rising crude prices ($25→$100/bbl), limited EV competition. Volume growth averaged 1.8%/year.</p>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-date">2009-2014</div>
+                        <h3 class="timeline-phase-title phase-yellow">Recovery &amp; Volatility</h3>
+                        <p class="timeline-description">Financial crisis trough followed by rapid recovery. Crude stabilized at $90-110/bbl. OECD volumes plateaued while emerging markets resumed growth.</p>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-date">2015-2019</div>
+                        <h3 class="timeline-phase-title phase-blue">Stabilization</h3>
+                        <p class="timeline-description">Oil price collapse compressed value pool. Volume growth +1.0% CAGR but price moderation limited expansion. Pre-COVID peak at $2.94T in 2019.</p>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-date">2020-2024</div>
+                        <h3 class="timeline-phase-title phase-red">Disruption &amp; Reset</h3>
+                        <p class="timeline-description">Pandemic caused -8.7% volume decline. 2021-22: Historic price spike. 2023-24 normalization to $3.76T establishing new baseline.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="slide-footer">
+            <div class="footer-source">Source: OPEC ASB, IEA WEO, Historical Analysis</div>
+            <div class="footer-page">5 / 16</div>
+        </div>
+    </div>
+

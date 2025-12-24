@@ -1,0 +1,49 @@
+SLIDE GENERATION PIPELINE - USAGE GUIDE
+========================================
+
+SETUP
+-----
+1. Install dependencies:
+   pip install -r requirements.txt
+
+2. Ensure .env file has OPENAI_API_KEY set (already configured)
+
+USAGE
+-----
+
+Single Report Processing:
+-------------------------
+python generate_slides.py <report_name>
+
+Examples:
+  python generate_slides.py report1
+  python generate_slides.py report2.md
+
+Batch Processing (All Reports):
+-------------------------------
+python batch_generate.py
+
+OUTPUT
+------
+Generated slides are saved to:
+  final_product/generated_slides/<report_name>/
+    ├── slides.xml          (Full XML output from Model 1)
+    ├── slide_1.html        (HTML slide 1)
+    ├── slide_2.html        (HTML slide 2)
+    └── ...
+
+PIPELINE STAGES
+---------------
+Stage 1: Report MD → XML Slides
+  Model: ft:gpt-4.1-2025-04-14:prodgain:slide-content-director:Cpqx8P4G
+  Input: Report markdown file
+  Output: XML with multiple slides
+
+Stage 2: XML → HTML Slides
+  Model: ft:gpt-4.1-2025-04-14:prodgain:slide-xml-to-html:CqDrRflM
+  Input: Individual slide XML (with metadata)
+  Output: Production-ready HTML file (1280×720)
+
+AVAILABLE REPORTS
+----------------
+report1.md through report10.md in reports_10/
